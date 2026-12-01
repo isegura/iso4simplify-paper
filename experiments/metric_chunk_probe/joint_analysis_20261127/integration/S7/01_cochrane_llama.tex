@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Automatic screening indicators for Llama~3.1~8B on Cochrane.}
+\label{tab:screening_cochrane_llama}
+\begin{tabular}{llrrrr}
+\toprule
+Prompt & Strategy & Preamble & Lists & Acronyms & Endings \\
+\midrule
+Baseline & zero & 0.0 & 15.2 & 38.4 & 0.0 \\
+Baseline & one & 0.0 $\pm$ 0.0 & 1.3 $\pm$ 1.2 & 22.7 $\pm$ 3.2 & 0.0 $\pm$ 0.0 \\
+Baseline & few-random & 0.0 $\pm$ 0.0 & 0.8 $\pm$ 0.0 & 25.6 $\pm$ 3.2 & 0.0 $\pm$ 0.0 \\
+Baseline & few-metric & 0.0 & 2.4 & 24.0 & 0.0 \\
+Baseline & few-retrieval & 0.0 & 1.6 & 29.6 & 0.0 \\
+\midrule
+ISO & zero & 12.0 & 30.4 & 51.2 & 0.8 \\
+ISO & one & 0.3 $\pm$ 0.5 & 13.9 $\pm$ 3.2 & 45.9 $\pm$ 4.8 & 0.3 $\pm$ 0.5 \\
+ISO & few-random & 0.3 $\pm$ 0.5 & 7.2 $\pm$ 3.2 & 39.5 $\pm$ 2.4 & 0.3 $\pm$ 0.5 \\
+ISO & few-metric & 0.0 & 13.6 & 45.6 & 0.0 \\
+ISO & few-retrieval & 4.0 & 1.6 & 55.2 & 0.0 \\
+\midrule
+ISO+examples & zero & 1.6 & 18.4 & 72.0 & 2.4 \\
+ISO+examples & one & 0.3 $\pm$ 0.5 & 16.5 $\pm$ 3.3 & 56.8 $\pm$ 4.2 & 0.5 $\pm$ 0.5 \\
+ISO+examples & few-random & 2.9 $\pm$ 4.4 & 14.7 $\pm$ 2.8 & 58.4 $\pm$ 1.4 & 0.5 $\pm$ 0.5 \\
+ISO+examples & few-metric & 1.6 & 20.0 & 59.2 & 1.6 \\
+ISO+examples & few-retrieval & 2.4 & 12.0 & 70.4 & 0.8 \\
+\bottomrule
+\end{tabular}
+\end{table}

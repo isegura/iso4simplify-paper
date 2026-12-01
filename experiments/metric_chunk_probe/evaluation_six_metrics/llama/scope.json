@@ -1,0 +1,16 @@
+{
+  "metrics": [
+    "SARI",
+    "BLEU",
+    "BERTScore-F1",
+    "MeaningBERT",
+    "FKGL",
+    "FRE"
+  ],
+  "descriptive_only": true,
+  "bertscore_scale": "0-1; multiply by 100 for paper tables",
+  "historical_values": "Saved per-item scores, except BLEU recomputed as corpus BLEU",
+  "predictions_unchanged": true,
+  "historical_results_unchanged": true,
+  "note": "No joint statistical reanalysis. Runtime and demonstration changes are confounded."
+}

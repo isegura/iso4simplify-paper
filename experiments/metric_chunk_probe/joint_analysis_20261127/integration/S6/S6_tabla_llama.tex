@@ -1,0 +1,38 @@
+\begin{table}[!htbp]
+\centering
+\caption{Outputs reaching the 512-token generation limit for Llama~3.1~8B.}
+\label{tab:supp_truncation_llama_nonzero}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{|l|l|l|c|}
+\hline
+Dataset & Prompt type & Configuration & Truncated outputs / total \\
+\hline
+Cochrane & ISO & one (seed=42) & 2/125 \\
+Cochrane & ISO & one (seed=44) & 2/125 \\
+Cochrane & ISO & one (seed=46) & 1/125 \\
+Cochrane & ISO & few-random (seed=42) & 1/125 \\
+Cochrane & ISO & few-retrieval & 2/125 \\
+Cochrane & ISO+examples & zero & 5/125 \\
+Cochrane & ISO+examples & one (seed=42) & 4/125 \\
+Cochrane & ISO+examples & one (seed=44) & 3/125 \\
+Cochrane & ISO+examples & one (seed=46) & 1/125 \\
+Cochrane & ISO+examples & few-random (seed=42) & 3/125 \\
+Cochrane & ISO+examples & few-random (seed=44) & 1/125 \\
+Cochrane & ISO+examples & few-metric & 1/125 \\
+Cochrane & ISO+examples & few-retrieval & 5/125 \\
+\hline
+PLABA & Baseline & few-retrieval & 3/148 \\
+PLABA & ISO & one (seed=46) & 1/148 \\
+PLABA & ISO & few-metric & 1/148 \\
+PLABA & ISO & few-retrieval & 8/148 \\
+PLABA & ISO+examples & one (seed=42) & 1/148 \\
+PLABA & ISO+examples & one (seed=44) & 1/148 \\
+PLABA & ISO+examples & one (seed=46) & 6/148 \\
+PLABA & ISO+examples & few-random (seed=46) & 1/148 \\
+PLABA & ISO+examples & few-retrieval & 4/148 \\
+\hline
+Total & -- & -- & 57/10,071 \\
+\hline
+\end{tabular}
+\end{table}

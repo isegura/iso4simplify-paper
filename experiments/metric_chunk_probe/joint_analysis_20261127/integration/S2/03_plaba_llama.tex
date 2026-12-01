@@ -1,0 +1,33 @@
+\begin{table}[p]
+\centering
+\caption{Results on the PLABA test set for Llama~3.1~8B ($n=148$). Bold values indicate the best score for each metric (lowest for FKGL, highest for the others).}
+\label{tab:plaba_llama}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrr}
+\toprule
+Prompt type & Strategy & BLEU & SARI & BERTScore-F1 & MeaningBERT & FKGL & FRE \\
+\midrule
+\multirow{5}{*}{Baseline} & zero & 6.07 & 33.81 & 87.57 & 61.81 & \textbf{9.28} & \textbf{59.08} \\
+ & \rev{one} & \rev{6.04 $\pm$ 1.81} & \rev{33.73 $\pm$ 1.80} & \rev{87.47 $\pm$ 0.76} & \rev{61.90 $\pm$ 4.90} & \rev{9.65 $\pm$ 0.87} & \rev{56.86 $\pm$ 3.80} \\
+ & \rev{few-random} & \rev{7.86 $\pm$ 0.68} & \rev{35.88 $\pm$ 0.52} & \rev{88.51 $\pm$ 0.12} & \rev{68.30 $\pm$ 0.38} & \rev{10.50 $\pm$ 0.25} & \rev{52.72 $\pm$ 0.83} \\
+ & few-metric & \rev{7.42} & \rev{35.51} & \rev{88.43} & \rev{67.45} & \rev{10.53} & \rev{52.12} \\
+ & \rev{few-retrieval} & \rev{8.72} & \rev{36.36} & \rev{88.45} & \rev{67.23} & \rev{10.48} & \rev{52.14} \\
+ \midrule
+\multirow{5}{*}{ISO} & zero & 9.06 & 36.30 & 87.44 & 68.19 & 10.08 & 51.52 \\
+ & \rev{one} & \rev{10.02 $\pm$ 3.02} & \rev{36.02 $\pm$ 2.01} & \rev{87.67 $\pm$ 0.95} & \rev{67.89 $\pm$ 8.27} & \rev{10.83 $\pm$ 1.07} & \rev{48.04 $\pm$ 5.37} \\
+ & \rev{few-random} & \rev{11.59 $\pm$ 1.59} & \rev{37.57 $\pm$ 0.67} & \textbf{\rev{88.80}} \rev{$\pm$ 0.20} & \rev{73.91 $\pm$ 2.74} & \rev{11.05 $\pm$ 0.42} & \rev{47.37 $\pm$ 2.66} \\
+ & few-metric & \rev{10.96} & \rev{37.14} & \rev{88.75} & \rev{73.50} & \rev{10.93} & \rev{49.02} \\
+ & \rev{few-retrieval} & \rev{12.01} & \rev{37.22} & \rev{88.22} & \rev{69.53} & \rev{11.23} & \rev{46.91} \\
+ \midrule
+\multirow{5}{*}{ISO+examples} & zero & 10.87 & 36.68 & 88.13 & 73.15 & 10.55 & 48.53 \\
+ & \rev{one} & \rev{11.75 $\pm$ 2.78} & \rev{36.71 $\pm$ 1.61} & \rev{87.72 $\pm$ 0.94} & \rev{68.15 $\pm$ 8.23} & \rev{10.55 $\pm$ 1.09} & \rev{49.17 $\pm$ 5.32} \\
+ & \rev{few-random} & \rev{13.13 $\pm$ 1.97} & \rev{37.97 $\pm$ 0.87} & \rev{88.55 $\pm$ 0.22} & \rev{73.02 $\pm$ 2.96} & \rev{10.99 $\pm$ 0.78} & \rev{47.14 $\pm$ 4.46} \\
+ & few-metric & \rev{11.57} & \rev{36.84} & \rev{88.47} & \rev{71.49} & 10.68 & \rev{49.60} \\
+ & \rev{few-retrieval} & \textbf{\rev{14.85}} & \textbf{\rev{38.97}} & \rev{88.64} & \textbf{\rev{74.87}} & \rev{11.15} & \rev{45.50} \\
+ \bottomrule
+\end{tabular}%
+}
+\end{table}
+\clearpage

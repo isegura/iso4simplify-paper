@@ -1,0 +1,178 @@
+{
+  "dataset": "cochrane",
+  "selected_ids": [
+    "CD012292",
+    "CD013478",
+    "CD004986"
+  ],
+  "candidate_pool_size": 800,
+  "objective": "maximize sum of notebook selection scores",
+  "score_sum": 2.4477280070449883,
+  "diversity": "all source cosine similarities strictly below 0.85; no fallback",
+  "context": "all 125 test inputs x 3 prompt types x 2 models <=7616 input tokens",
+  "certificate": {
+    "ranks": [
+      1,
+      2,
+      12
+    ],
+    "checked": 11,
+    "popped": 11,
+    "best_first_certificate": true,
+    "next_frontier_mean_bound": 0.8155021756673669,
+    "mean_selection_score": 0.8159093356816628
+  },
+  "attempts": [
+    {
+      "ids": [
+        "CD012292",
+        "CD013478",
+        "CD007207"
+      ],
+      "score_sum": 2.5052215054686484,
+      "maximum_source_cosine": 0.4323538541793823,
+      "outcome": "context_rejected",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "test_row": 90,
+      "input_tokens": 8057
+    },
+    {
+      "ids": [
+        "CD012292",
+        "CD013478",
+        "CD006034"
+      ],
+      "score_sum": 2.469114591686801,
+      "maximum_source_cosine": 0.4323538541793823,
+      "outcome": "context_rejected",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "test_row": 90,
+      "input_tokens": 7713
+    },
+    {
+      "ids": [
+        "CD012292",
+        "CD013478",
+        "CD012188"
+      ],
+      "score_sum": 2.46532137559618,
+      "maximum_source_cosine": 0.4323538541793823,
+      "outcome": "context_rejected",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "test_row": 90,
+      "input_tokens": 7933
+    },
+    {
+      "ids": [
+        "CD012292",
+        "CD013478",
+        "CD005493"
+      ],
+      "score_sum": 2.454213711044369,
+      "maximum_source_cosine": 0.4323538541793823,
+      "outcome": "context_rejected",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "test_row": 90,
+      "input_tokens": 7702
+    },
+    {
+      "ids": [
+        "CD012292",
+        "CD013478",
+        "CD010929"
+      ],
+      "score_sum": 2.453610277703283,
+      "maximum_source_cosine": 0.4323538541793823,
+      "outcome": "context_rejected",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "test_row": 90,
+      "input_tokens": 7727
+    },
+    {
+      "ids": [
+        "CD012292",
+        "CD013478",
+        "CD003539"
+      ],
+      "score_sum": 2.4518433741216272,
+      "maximum_source_cosine": 0.5893440246582031,
+      "outcome": "context_rejected",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "test_row": 90,
+      "input_tokens": 8170
+    },
+    {
+      "ids": [
+        "CD012292",
+        "CD013478",
+        "CD003036"
+      ],
+      "score_sum": 2.450047942279001,
+      "maximum_source_cosine": 0.4323538541793823,
+      "outcome": "context_rejected",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "test_row": 90,
+      "input_tokens": 8260
+    },
+    {
+      "ids": [
+        "CD012292",
+        "CD013478",
+        "CD003499"
+      ],
+      "score_sum": 2.4490444793577746,
+      "maximum_source_cosine": 0.4323538541793823,
+      "outcome": "context_rejected",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "test_row": 90,
+      "input_tokens": 7852
+    },
+    {
+      "ids": [
+        "CD012292",
+        "CD013478",
+        "CD006996"
+      ],
+      "score_sum": 2.4481780194719605,
+      "maximum_source_cosine": 0.4323538541793823,
+      "outcome": "context_rejected",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "test_row": 90,
+      "input_tokens": 7722
+    },
+    {
+      "ids": [
+        "CD012292",
+        "CD007207",
+        "CD006034"
+      ],
+      "score_sum": 2.447779070187467,
+      "maximum_source_cosine": 0.4647997319698334,
+      "outcome": "context_rejected",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "test_row": 90,
+      "input_tokens": 7885
+    },
+    {
+      "ids": [
+        "CD012292",
+        "CD013478",
+        "CD004986"
+      ],
+      "score_sum": 2.4477280070449883,
+      "maximum_source_cosine": 0.4323538541793823,
+      "outcome": "accepted"
+    }
+  ],
+  "inference_executed": false
+}

@@ -1,0 +1,29 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Output characteristics for Llama~3.1~8B on TSAR~2025.}
+\label{tab:descriptors_tsar2025_llama}
+\begin{tabular}{llrrr}
+\toprule
+Prompt & Strategy & Words & Compression & Lexical overlap (\%) \\
+\midrule
+Baseline & zero & 65.8 & 0.754 & 68.7 \\
+Baseline & one & 69.1 $\pm$ 2.0 & 0.792 $\pm$ 0.023 & 71.0 $\pm$ 0.5 \\
+Baseline & few-random & 73.0 $\pm$ 2.4 & 0.835 $\pm$ 0.029 & 69.7 $\pm$ 1.2 \\
+Baseline & few-metric & 72.3 & 0.825 & 65.2 \\
+Baseline & few-retrieval & 71.6 & 0.818 & 68.6 \\
+\midrule
+ISO & zero & 79.1 & 0.933 & 67.5 \\
+ISO & one & 69.7 $\pm$ 4.2 & 0.799 $\pm$ 0.049 & 73.6 $\pm$ 2.6 \\
+ISO & few-random & 72.0 $\pm$ 2.4 & 0.824 $\pm$ 0.027 & 74.2 $\pm$ 2.3 \\
+ISO & few-metric & 68.4 & 0.782 & 68.6 \\
+ISO & few-retrieval & 68.6 & 0.788 & 72.8 \\
+\midrule
+ISO+examples & zero & 69.1 & 0.789 & 75.4 \\
+ISO+examples & one & 69.1 $\pm$ 3.3 & 0.791 $\pm$ 0.038 & 75.3 $\pm$ 1.5 \\
+ISO+examples & few-random & 75.7 $\pm$ 3.8 & 0.865 $\pm$ 0.040 & 73.8 $\pm$ 1.5 \\
+ISO+examples & few-metric & 72.1 & 0.834 & 67.3 \\
+ISO+examples & few-retrieval & 72.8 & 0.829 & 70.7 \\
+\bottomrule
+\end{tabular}
+\end{table}

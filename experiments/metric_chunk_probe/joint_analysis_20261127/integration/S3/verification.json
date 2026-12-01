@@ -1,0 +1,1570 @@
+{
+  "status": "numeric_values_and_labels_verified",
+  "rows": {
+    "global_contrasts": 14,
+    "local_contrasts": 78,
+    "Wald_tests": 15
+  },
+  "displayed_numeric_cells": 336,
+  "changed_display_cells": 176,
+  "intervals": "pointwise percentile source-group bootstrap",
+  "preserved_labels": [
+    "tab:unified_global_sari",
+    "tab:unified_local_sari",
+    "tab:unified_omnibus_sari"
+  ],
+  "original_results_unchanged": true,
+  "original_results_sha256": {
+    "experiments/joint_analysis_all_pairs/results/all_scalar_contrasts.csv": "e6985d41a6a05743a578e3e8b2ad348e208da3c8630ea0e3a780444a484a8598",
+    "experiments/joint_analysis_all_pairs/results/bootstrap_contrasts.npy": "85089522f5ca68330c5b7ff0494ca2f79f840a95140a06487ec22725110725fd",
+    "experiments/joint_analysis_all_pairs/results/complete.json": "ed6e890f47e2551b99589084c25e2a5c78978086de3ac8f5c6d72090d6a37432",
+    "experiments/joint_analysis_all_pairs/results/global_sari.csv": "b5e0ddf9811753415cd35b3f1a8afb546865d44a46968727c213bcf7a2ee3cd7",
+    "experiments/joint_analysis_all_pairs/results/local_sari.csv": "70e6d4674c65f11953f51e2de5069ecabc8af634429ac9eb1cbb7c930350a5cd",
+    "experiments/joint_analysis_all_pairs/results/omnibus_sari.csv": "e8222fb6472adf24eb54812ac64bfa34e44c5cc007359b9911dbc259c1603200",
+    "experiments/joint_analysis_all_pairs/results/shared_contrast_reconciliation.csv": "f4c075c129d88b8dfa32825ab4674888f74838250a23219ac89860d3109e280f"
+  },
+  "new_completion_sha256": "2175f0c942a52d53e12e8bae34a9b4615c3dea42399361b6db7217dbbcbd4fb3",
+  "table_checks": [
+    {
+      "table": "01_global_sari.tex",
+      "identifier": "iso_minus_baseline",
+      "fields": [
+        "-0.126",
+        "[-0.344, +0.087]",
+        "0.300"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "01_global_sari.tex",
+      "identifier": "iso_examples_minus_baseline",
+      "fields": [
+        "+0.128",
+        "[-0.156, +0.415]",
+        "0.412"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "01_global_sari.tex",
+      "identifier": "iso_examples_minus_iso",
+      "fields": [
+        "+0.254",
+        "[+0.061, +0.446]",
+        "0.016"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "01_global_sari.tex",
+      "identifier": "one_minus_zero",
+      "fields": [
+        "+0.820",
+        "[+0.596, +1.048]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "01_global_sari.tex",
+      "identifier": "few_random_minus_zero",
+      "fields": [
+        "+1.517",
+        "[+1.267, +1.763]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "01_global_sari.tex",
+      "identifier": "few_metric_minus_zero",
+      "fields": [
+        "+1.021",
+        "[+0.727, +1.318]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "table": "01_global_sari.tex",
+      "identifier": "few_retrieval_minus_zero",
+      "fields": [
+        "+1.555",
+        "[+1.241, +1.876]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "01_global_sari.tex",
+      "identifier": "few_random_minus_one",
+      "fields": [
+        "+0.696",
+        "[+0.543, +0.853]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "01_global_sari.tex",
+      "identifier": "few_metric_minus_one",
+      "fields": [
+        "+0.200",
+        "[-0.027, +0.432]",
+        "0.110"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "01_global_sari.tex",
+      "identifier": "few_retrieval_minus_one",
+      "fields": [
+        "+0.734",
+        "[+0.476, +0.993]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "01_global_sari.tex",
+      "identifier": "few_metric_minus_few_random",
+      "fields": [
+        "-0.496",
+        "[-0.729, -0.264]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "table": "01_global_sari.tex",
+      "identifier": "few_retrieval_minus_few_random",
+      "fields": [
+        "+0.038",
+        "[-0.205, +0.282]",
+        "0.764"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "01_global_sari.tex",
+      "identifier": "few_retrieval_minus_few_metric",
+      "fields": [
+        "+0.534",
+        "[+0.244, +0.831]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "table": "01_global_sari.tex",
+      "identifier": "mixtral_minus_llama",
+      "fields": [
+        "+0.681",
+        "[+0.221, +1.109]",
+        "0.005"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_minus_baseline/llama/cochrane",
+      "fields": [
+        "+0.826",
+        "[+0.435, +1.214]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_examples_minus_baseline/llama/cochrane",
+      "fields": [
+        "+0.817",
+        "[+0.191, +1.460]",
+        "0.023"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_examples_minus_iso/llama/cochrane",
+      "fields": [
+        "-0.009",
+        "[-0.394, +0.387]",
+        "0.965"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "one_minus_zero/llama/cochrane",
+      "fields": [
+        "-0.107",
+        "[-0.480, +0.283]",
+        "0.630"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_random_minus_zero/llama/cochrane",
+      "fields": [
+        "+0.065",
+        "[-0.397, +0.548]",
+        "0.799"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_zero/llama/cochrane",
+      "fields": [
+        "-0.216",
+        "[-0.637, +0.214]",
+        "0.408"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_zero/llama/cochrane",
+      "fields": [
+        "+0.581",
+        "[+0.059, +1.125]",
+        "0.064"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_random_minus_one/llama/cochrane",
+      "fields": [
+        "+0.173",
+        "[-0.117, +0.466]",
+        "0.338"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_one/llama/cochrane",
+      "fields": [
+        "-0.108",
+        "[-0.439, +0.230]",
+        "0.604"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_one/llama/cochrane",
+      "fields": [
+        "+0.688",
+        "[+0.234, +1.185]",
+        "0.011"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_few_random/llama/cochrane",
+      "fields": [
+        "-0.281",
+        "[-0.677, +0.101]",
+        "0.219"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_few_random/llama/cochrane",
+      "fields": [
+        "+0.515",
+        "[+0.056, +0.999]",
+        "0.065"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_few_metric/llama/cochrane",
+      "fields": [
+        "+0.796",
+        "[+0.316, +1.301]",
+        "0.005"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_minus_baseline/llama/plaba",
+      "fields": [
+        "+1.793",
+        "[+1.346, +2.253]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_examples_minus_baseline/llama/plaba",
+      "fields": [
+        "+2.375",
+        "[+1.771, +2.977]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_examples_minus_iso/llama/plaba",
+      "fields": [
+        "+0.582",
+        "[+0.227, +0.951]",
+        "0.005"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "one_minus_zero/llama/plaba",
+      "fields": [
+        "-0.106",
+        "[-0.532, +0.321]",
+        "0.672"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_random_minus_zero/llama/plaba",
+      "fields": [
+        "+1.546",
+        "[+1.079, +2.009]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_zero/llama/plaba",
+      "fields": [
+        "+0.902",
+        "[+0.387, +1.409]",
+        "0.002"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_zero/llama/plaba",
+      "fields": [
+        "+1.921",
+        "[+1.289, +2.573]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_random_minus_one/llama/plaba",
+      "fields": [
+        "+1.652",
+        "[+1.314, +1.994]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_one/llama/plaba",
+      "fields": [
+        "+1.008",
+        "[+0.549, +1.471]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_one/llama/plaba",
+      "fields": [
+        "+2.027",
+        "[+1.501, +2.570]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_few_random/llama/plaba",
+      "fields": [
+        "-0.644",
+        "[-1.090, -0.193]",
+        "0.015"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_few_random/llama/plaba",
+      "fields": [
+        "+0.375",
+        "[-0.125, +0.888]",
+        "0.215"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_few_metric/llama/plaba",
+      "fields": [
+        "+1.019",
+        "[+0.345, +1.677]",
+        "0.008"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_minus_baseline/llama/tsar2025",
+      "fields": [
+        "-0.240",
+        "[-0.832, +0.385]",
+        "0.544"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_examples_minus_baseline/llama/tsar2025",
+      "fields": [
+        "-0.725",
+        "[-1.487, +0.065]",
+        "0.122"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_examples_minus_iso/llama/tsar2025",
+      "fields": [
+        "-0.485",
+        "[-0.982, +0.000]",
+        "0.098"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "one_minus_zero/llama/tsar2025",
+      "fields": [
+        "+0.982",
+        "[+0.490, +1.493]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_random_minus_zero/llama/tsar2025",
+      "fields": [
+        "+1.676",
+        "[+1.079, +2.309]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_zero/llama/tsar2025",
+      "fields": [
+        "+0.599",
+        "[-0.179, +1.394]",
+        "0.203"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_zero/llama/tsar2025",
+      "fields": [
+        "+0.750",
+        "[-0.055, +1.568]",
+        "0.122"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_random_minus_one/llama/tsar2025",
+      "fields": [
+        "+0.694",
+        "[+0.326, +1.073]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_one/llama/tsar2025",
+      "fields": [
+        "-0.382",
+        "[-1.054, +0.270]",
+        "0.338"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_one/llama/tsar2025",
+      "fields": [
+        "-0.231",
+        "[-0.958, +0.508]",
+        "0.605"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_few_random/llama/tsar2025",
+      "fields": [
+        "-1.077",
+        "[-1.709, -0.461]",
+        "0.003"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_few_random/llama/tsar2025",
+      "fields": [
+        "-0.926",
+        "[-1.609, -0.261]",
+        "0.016"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_few_metric/llama/tsar2025",
+      "fields": [
+        "+0.151",
+        "[-0.555, +0.856]",
+        "0.708"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_minus_baseline/mixtral/cochrane",
+      "fields": [
+        "-0.943",
+        "[-1.266, -0.628]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_examples_minus_baseline/mixtral/cochrane",
+      "fields": [
+        "-1.327",
+        "[-1.810, -0.855]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_examples_minus_iso/mixtral/cochrane",
+      "fields": [
+        "-0.384",
+        "[-0.765, -0.017]",
+        "0.086"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "one_minus_zero/mixtral/cochrane",
+      "fields": [
+        "+1.166",
+        "[+0.637, +1.728]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_random_minus_zero/mixtral/cochrane",
+      "fields": [
+        "+1.299",
+        "[+0.741, +1.868]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_zero/mixtral/cochrane",
+      "fields": [
+        "+0.934",
+        "[+0.267, +1.586]",
+        "0.012"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_zero/mixtral/cochrane",
+      "fields": [
+        "+1.014",
+        "[+0.344, +1.686]",
+        "0.008"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_random_minus_one/mixtral/cochrane",
+      "fields": [
+        "+0.133",
+        "[-0.201, +0.485]",
+        "0.544"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_one/mixtral/cochrane",
+      "fields": [
+        "-0.232",
+        "[-0.665, +0.204]",
+        "0.379"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_one/mixtral/cochrane",
+      "fields": [
+        "-0.151",
+        "[-0.650, +0.344]",
+        "0.614"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_few_random/mixtral/cochrane",
+      "fields": [
+        "-0.365",
+        "[-0.873, +0.081]",
+        "0.203"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_few_random/mixtral/cochrane",
+      "fields": [
+        "-0.284",
+        "[-0.791, +0.204]",
+        "0.338"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_few_metric/mixtral/cochrane",
+      "fields": [
+        "+0.080",
+        "[-0.501, +0.674]",
+        "0.799"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_minus_baseline/mixtral/plaba",
+      "fields": [
+        "-0.591",
+        "[-0.989, -0.188]",
+        "0.011"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_examples_minus_baseline/mixtral/plaba",
+      "fields": [
+        "-0.180",
+        "[-0.693, +0.325]",
+        "0.570"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_examples_minus_iso/mixtral/plaba",
+      "fields": [
+        "+0.411",
+        "[-0.095, +0.924]",
+        "0.184"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "one_minus_zero/mixtral/plaba",
+      "fields": [
+        "+1.294",
+        "[+0.745, +1.825]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_random_minus_zero/mixtral/plaba",
+      "fields": [
+        "+2.484",
+        "[+1.851, +3.123]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_zero/mixtral/plaba",
+      "fields": [
+        "+1.659",
+        "[+0.981, +2.349]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_zero/mixtral/plaba",
+      "fields": [
+        "+2.330",
+        "[+1.616, +3.049]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_random_minus_one/mixtral/plaba",
+      "fields": [
+        "+1.190",
+        "[+0.815, +1.569]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_one/mixtral/plaba",
+      "fields": [
+        "+0.365",
+        "[-0.182, +0.896]",
+        "0.257"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_one/mixtral/plaba",
+      "fields": [
+        "+1.036",
+        "[+0.489, +1.573]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_few_random/mixtral/plaba",
+      "fields": [
+        "-0.825",
+        "[-1.395, -0.279]",
+        "0.011"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_few_random/mixtral/plaba",
+      "fields": [
+        "-0.153",
+        "[-0.677, +0.357]",
+        "0.622"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_few_metric/mixtral/plaba",
+      "fields": [
+        "+0.672",
+        "[+0.022, +1.337]",
+        "0.088"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_minus_baseline/mixtral/tsar2025",
+      "fields": [
+        "-1.600",
+        "[-2.332, -0.859]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_examples_minus_baseline/mixtral/tsar2025",
+      "fields": [
+        "-0.193",
+        "[-1.015, +0.651]",
+        "0.687"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "iso_examples_minus_iso/mixtral/tsar2025",
+      "fields": [
+        "+1.407",
+        "[+0.820, +1.988]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "one_minus_zero/mixtral/tsar2025",
+      "fields": [
+        "+1.695",
+        "[+1.019, +2.381]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_random_minus_zero/mixtral/tsar2025",
+      "fields": [
+        "+2.032",
+        "[+1.380, +2.709]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_zero/mixtral/tsar2025",
+      "fields": [
+        "+2.247",
+        "[+1.459, +3.036]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_zero/mixtral/tsar2025",
+      "fields": [
+        "+2.731",
+        "[+1.830, +3.685]",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_random_minus_one/mixtral/tsar2025",
+      "fields": [
+        "+0.337",
+        "[-0.116, +0.783]",
+        "0.215"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_one/mixtral/tsar2025",
+      "fields": [
+        "+0.552",
+        "[-0.086, +1.193]",
+        "0.156"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_one/mixtral/tsar2025",
+      "fields": [
+        "+1.036",
+        "[+0.331, +1.769]",
+        "0.013"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_metric_minus_few_random/mixtral/tsar2025",
+      "fields": [
+        "+0.215",
+        "[-0.373, +0.829]",
+        "0.570"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_few_random/mixtral/tsar2025",
+      "fields": [
+        "+0.699",
+        "[+0.018, +1.428]",
+        "0.102"
+      ],
+      "changed_at_display_precision": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "02_local_sari.tex",
+      "identifier": "few_retrieval_minus_few_metric/mixtral/tsar2025",
+      "fields": [
+        "+0.484",
+        "[-0.310, +1.297]",
+        "0.333"
+      ],
+      "changed_at_display_precision": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "table": "03_omnibus_sari.tex",
+      "identifier": "dataset",
+      "fields": [
+        "207.478",
+        "2",
+        "334",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "03_omnibus_sari.tex",
+      "identifier": "model",
+      "fields": [
+        "8.859",
+        "1",
+        "334",
+        "0.003"
+      ],
+      "changed_at_display_precision": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "03_omnibus_sari.tex",
+      "identifier": "prompt",
+      "fields": [
+        "3.812",
+        "2",
+        "334",
+        "0.023"
+      ],
+      "changed_at_display_precision": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "03_omnibus_sari.tex",
+      "identifier": "condition",
+      "fields": [
+        "41.614",
+        "4",
+        "334",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "03_omnibus_sari.tex",
+      "identifier": "dataset*model",
+      "fields": [
+        "7.206",
+        "2",
+        "334",
+        "0.001"
+      ],
+      "changed_at_display_precision": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "03_omnibus_sari.tex",
+      "identifier": "dataset*prompt",
+      "fields": [
+        "9.561",
+        "4",
+        "334",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "03_omnibus_sari.tex",
+      "identifier": "dataset*condition",
+      "fields": [
+        "7.926",
+        "8",
+        "334",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "03_omnibus_sari.tex",
+      "identifier": "model*prompt",
+      "fields": [
+        "40.813",
+        "2",
+        "334",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "03_omnibus_sari.tex",
+      "identifier": "model*condition",
+      "fields": [
+        "9.527",
+        "4",
+        "334",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "03_omnibus_sari.tex",
+      "identifier": "prompt*condition",
+      "fields": [
+        "7.349",
+        "8",
+        "334",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "03_omnibus_sari.tex",
+      "identifier": "dataset*model*prompt",
+      "fields": [
+        "8.430",
+        "4",
+        "334",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "03_omnibus_sari.tex",
+      "identifier": "dataset*model*condition",
+      "fields": [
+        "3.211",
+        "8",
+        "334",
+        "0.002"
+      ],
+      "changed_at_display_precision": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "table": "03_omnibus_sari.tex",
+      "identifier": "dataset*prompt*condition",
+      "fields": [
+        "3.685",
+        "16",
+        "334",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "03_omnibus_sari.tex",
+      "identifier": "model*prompt*condition",
+      "fields": [
+        "4.119",
+        "8",
+        "334",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "table": "03_omnibus_sari.tex",
+      "identifier": "dataset*model*prompt*condition",
+      "fields": [
+        "4.298",
+        "16",
+        "334",
+        "$<0.001$"
+      ],
+      "changed_at_display_precision": [
+        true,
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "output_sha256": {
+    "01_global_sari.tex": "bc2dfdb264298f6704e383974bb013759e0a2dfa40242b430d7a7d9fade75d53",
+    "02_local_sari.tex": "d6bd0ae2955df29338c4965fca6dd2f832787bca0c1e883f7bb6bf3000544b73",
+    "03_omnibus_sari.tex": "04c1a6ca411cedad6cbf45739b90371e340dfe3a6dd64acd02cea4989d74b1ab",
+    "LEEME.txt": "39a005dc242f190c2a7e5a5786af44f9cc699fcb3fbe43ec8a12cc93adcfcaaf",
+    "S3_tablas_actualizadas.tex": "aad62750548e254ab72cce250def60e92e4e99737cd36804e2f036919aab91ca"
+  },
+  "revision_markup": "none",
+  "captions": {
+    "01_global_sari.tex": "Global SARI comparisons.",
+    "02_local_sari.tex": "SARI comparisons within each model--dataset combination.",
+    "03_omnibus_sari.tex": "Cluster-robust Wald tests of main effects and interactions."
+  }
+}

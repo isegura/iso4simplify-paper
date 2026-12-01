@@ -1,0 +1,26 @@
+\begin{table}[H]
+\centering
+\caption{Global SARI comparisons.}
+\label{tab:unified_global_sari}
+\small
+\begin{tabular}{lrrr}
+\hline
+Contrast & $\Delta$ SARI & 95\% bootstrap CI & $q_{BH}$ \\
+\hline
+ISO -- Baseline & -0.126 & [-0.344, +0.087] & 0.300 \\
+ISO+examples -- Baseline & +0.128 & [-0.156, +0.415] & 0.412 \\
+ISO+examples -- ISO & +0.254 & [+0.061, +0.446] & 0.016 \\
+One -- Zero & +0.820 & [+0.596, +1.048] & $<0.001$ \\
+Few-random -- Zero & +1.517 & [+1.267, +1.763] & $<0.001$ \\
+Few-metric -- Zero & +1.021 & [+0.727, +1.318] & $<0.001$ \\
+Retrieval -- Zero & +1.555 & [+1.241, +1.876] & $<0.001$ \\
+Few-random -- One & +0.696 & [+0.543, +0.853] & $<0.001$ \\
+Few-metric -- One & +0.200 & [-0.027, +0.432] & 0.110 \\
+Retrieval -- One & +0.734 & [+0.476, +0.993] & $<0.001$ \\
+Few-metric -- Few-random & -0.496 & [-0.729, -0.264] & $<0.001$ \\
+Retrieval -- Few-random & +0.038 & [-0.205, +0.282] & 0.764 \\
+Retrieval -- Few-metric & +0.534 & [+0.244, +0.831] & $<0.001$ \\
+Mixtral -- Llama & +0.681 & [+0.221, +1.109] & 0.005 \\
+\hline
+\end{tabular}
+\end{table}

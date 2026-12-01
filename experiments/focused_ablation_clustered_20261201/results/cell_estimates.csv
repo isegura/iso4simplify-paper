@@ -1,0 +1,31 @@
+model,dataset,configuration,n_pairs,n_sources,SARI
+Llama 3.1 8B,cochrane,minimal,125,125,38.30992000000001
+Llama 3.1 8B,cochrane,iso,125,125,38.39695999999999
+Llama 3.1 8B,cochrane,iso_examples,125,125,38.08832000000002
+Llama 3.1 8B,cochrane,iso_ablated,125,125,38.44408000000001
+Llama 3.1 8B,cochrane,iso_examples_ablated,125,125,38.056080000000016
+Llama 3.1 8B,plaba,minimal,148,110,33.81033783783783
+Llama 3.1 8B,plaba,iso,148,110,36.29878378378378
+Llama 3.1 8B,plaba,iso_examples,148,110,36.67621621621622
+Llama 3.1 8B,plaba,iso_ablated,148,110,36.37418918918919
+Llama 3.1 8B,plaba,iso_examples_ablated,148,110,36.57432432432431
+Llama 3.1 8B,tsar2025,minimal,100,100,47.260599999999975
+Llama 3.1 8B,tsar2025,iso,100,100,46.67560000000001
+Llama 3.1 8B,tsar2025,iso_examples,100,100,47.18279999999998
+Llama 3.1 8B,tsar2025,iso_ablated,100,100,46.92979999999997
+Llama 3.1 8B,tsar2025,iso_examples_ablated,100,100,47.0731
+Mixtral 8x7B,cochrane,minimal,125,125,38.51704
+Mixtral 8x7B,cochrane,iso,125,125,36.778400000000005
+Mixtral 8x7B,cochrane,iso_examples,125,125,37.11559999999999
+Mixtral 8x7B,cochrane,iso_ablated,125,125,36.86720000000001
+Mixtral 8x7B,cochrane,iso_examples_ablated,125,125,37.093360000000004
+Mixtral 8x7B,plaba,minimal,148,110,38.03331081081081
+Mixtral 8x7B,plaba,iso,148,110,35.0439864864865
+Mixtral 8x7B,plaba,iso_examples,148,110,36.81621621621623
+Mixtral 8x7B,plaba,iso_ablated,148,110,35.318108108108106
+Mixtral 8x7B,plaba,iso_examples_ablated,148,110,36.955810810810796
+Mixtral 8x7B,tsar2025,minimal,100,100,47.65839999999999
+Mixtral 8x7B,tsar2025,iso,100,100,43.983300000000014
+Mixtral 8x7B,tsar2025,iso_examples,100,100,47.50339999999999
+Mixtral 8x7B,tsar2025,iso_ablated,100,100,44.21050000000003
+Mixtral 8x7B,tsar2025,iso_examples_ablated,100,100,48.272099999999995

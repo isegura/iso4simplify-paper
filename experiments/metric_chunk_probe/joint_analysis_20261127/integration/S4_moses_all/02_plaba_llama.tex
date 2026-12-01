@@ -1,0 +1,29 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Output characteristics for Llama~3.1~8B on PLABA.}
+\label{tab:descriptors_plaba_llama}
+\begin{tabular}{llrrr}
+\toprule
+Prompt & Strategy & Words & Compression & Lexical overlap (\%) \\
+\midrule
+Baseline & zero & 132.8 & 0.649 & 55.8 \\
+Baseline & one & 133.8 $\pm$ 12.7 & 0.663 $\pm$ 0.072 & 55.8 $\pm$ 3.8 \\
+Baseline & few-random & 133.8 $\pm$ 7.8 & 0.661 $\pm$ 0.039 & 61.2 $\pm$ 0.3 \\
+Baseline & few-metric & 132.8 & 0.657 & 61.4 \\
+Baseline & few-retrieval & 143.4 & 0.713 & 61.9 \\
+\midrule
+ISO & zero & 143.8 & 0.710 & 64.2 \\
+ISO & one & 149.9 $\pm$ 20.5 & 0.731 $\pm$ 0.100 & 63.7 $\pm$ 8.1 \\
+ISO & few-random & 148.2 $\pm$ 8.1 & 0.719 $\pm$ 0.036 & 67.7 $\pm$ 2.2 \\
+ISO & few-metric & 149.2 & 0.724 & 66.4 \\
+ISO & few-retrieval & 163.7 & 0.795 & 66.1 \\
+\midrule
+ISO+examples & zero & 141.9 & 0.687 & 69.2 \\
+ISO+examples & one & 156.0 $\pm$ 8.7 & 0.758 $\pm$ 0.045 & 65.8 $\pm$ 8.1 \\
+ISO+examples & few-random & 152.5 $\pm$ 5.7 & 0.743 $\pm$ 0.024 & 69.2 $\pm$ 3.9 \\
+ISO+examples & few-metric & 147.4 & 0.713 & 68.1 \\
+ISO+examples & few-retrieval & 157.1 & 0.769 & 72.1 \\
+\bottomrule
+\end{tabular}
+\end{table}

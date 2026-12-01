@@ -1,0 +1,11 @@
+{
+  "statistical_unit_tests": "5 passed",
+  "all_existing_ablation_file_hashes_unchanged": true,
+  "input_and_code_hashes_verified": true,
+  "output_hashes_verified": true,
+  "latex_tables_rows_columns_and_environments": "passed; 12 rows and 14 columns each",
+  "latex_compilation": "attempted; unavailable because Tectonic bundle is not cached and network retrieval failed",
+  "significance_changes": 0,
+  "primary_rejections": 0,
+  "secondary_rejections": 6
+}

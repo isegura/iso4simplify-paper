@@ -1,0 +1,11 @@
+{
+  "checked_inputs": 2238,
+  "calibration_checks": 18,
+  "calibration_all_matched": true,
+  "all_fit_with_512": true,
+  "all_fit_with_512_and_64": true,
+  "maximum_input_tokens": 7593,
+  "inference_executed": false,
+  "native_library_sha256": "8831be8f308bfdd5971a56412814a7eebce2dfc4d504b7944e1a676799313c3e",
+  "generation_helper_sha256": "be39ce22a662d7a726760ec8ece8534a85dd1f4ee41ab17420375fabf400c9ff"
+}

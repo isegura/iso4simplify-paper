@@ -1,0 +1,33 @@
+\begin{table}[p]
+\centering
+\caption{Results on the TSAR~2025 test set for Llama~3.1~8B ($n=100$). Bold values indicate the best score for each metric (lowest for FKGL, highest for the others).}
+\label{tab:tsar_llama}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrr}
+\toprule
+Prompt type & Strategy & BLEU & SARI & BERTScore-F1 & MeaningBERT & FKGL & FRE \\
+\midrule
+\multirow{5}{*}{Baseline} & zero & 30.58 & 47.26 & 93.73 & 81.08 & 7.19 & 69.00 \\
+ & \rev{one} & \rev{33.37 $\pm$ 1.56} & \rev{48.52 $\pm$ 0.53} & \textbf{\rev{94.09}} \rev{$\pm$ 0.17} & \rev{83.03 $\pm$ 0.90} & \rev{7.25 $\pm$ 0.20} & \rev{69.19 $\pm$ 0.80} \\
+ & \rev{few-random} & \rev{34.12 $\pm$ 1.09} & \textbf{\rev{49.02}} \rev{$\pm$ 0.40} & \textbf{\rev{94.09}} \rev{$\pm$ 0.15} & \rev{82.63 $\pm$ 0.71} & \rev{7.38 $\pm$ 0.31} & \rev{69.64 $\pm$ 0.88} \\
+ & few-metric & \rev{31.34} & \rev{47.59} & \rev{93.68} & \rev{79.91} & \rev{6.85} & \textbf{\rev{72.36}} \\
+ & \rev{few-retrieval} & \rev{32.96} & \rev{48.42} & \rev{93.88} & \rev{82.39} & \rev{7.12} & \rev{70.97} \\
+ \midrule
+\multirow{5}{*}{ISO} & zero & 28.37 & 46.68 & 91.90 & 80.84 & 8.17 & 62.26 \\
+ & \rev{one} & \rev{33.50 $\pm$ 1.35} & \rev{47.98 $\pm$ 0.67} & \rev{93.64 $\pm$ 0.06} & \rev{83.16 $\pm$ 1.57} & \rev{7.50 $\pm$ 0.49} & \rev{66.78 $\pm$ 2.31} \\
+ & \rev{few-random} & \textbf{\rev{36.05}} \rev{$\pm$ 1.53} & \rev{48.92 $\pm$ 0.25} & \rev{94.00 $\pm$ 0.28} & \textbf{\rev{84.62}} \rev{$\pm$ 1.70} & \rev{7.50 $\pm$ 0.40} & \rev{67.40 $\pm$ 1.58} \\
+ & few-metric & \rev{31.94} & \rev{47.71} & \rev{93.65} & \rev{81.02} & \textbf{\rev{6.66}} & \rev{71.80} \\
+ & \rev{few-retrieval} & \rev{34.58} & \rev{48.32} & \rev{93.83} & \rev{83.31} & \rev{7.04} & \rev{69.76} \\
+ \midrule
+\multirow{5}{*}{ISO+examples} & zero & 32.38 & 47.18 & 93.26 & 83.51 & 7.65 & 65.86 \\
+ & \rev{one} & \rev{33.67 $\pm$ 0.45} & \rev{47.56 $\pm$ 0.33} & \rev{93.52 $\pm$ 0.17} & \rev{84.00 $\pm$ 0.71} & \rev{7.45 $\pm$ 0.35} & \rev{67.15 $\pm$ 1.76} \\
+ & \rev{few-random} & \rev{35.00 $\pm$ 0.88} & \rev{48.20 $\pm$ 0.14} & \rev{93.34 $\pm$ 0.15} & \rev{83.67 $\pm$ 1.21} & \rev{7.59 $\pm$ 0.37} & \rev{66.80 $\pm$ 1.82} \\
+ & few-metric & \rev{32.67} & \rev{47.62} & \rev{92.86} & \rev{79.10} & \rev{7.05} & \rev{69.10} \\
+ & \rev{few-retrieval} & \rev{31.62} & \rev{46.62} & \rev{92.90} & \rev{81.54} & \rev{7.36} & \rev{67.51} \\
+ \bottomrule
+\end{tabular}%
+}
+\end{table}
+\clearpage

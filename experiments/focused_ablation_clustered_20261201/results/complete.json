@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "output_sha256": {
+    "all_24_contrasts.csv": "bbc3e48e6b1b3ccd3dea84dab8e331bb36430c6aa3677f5c4e76840f98a8e746",
+    "bootstrap_contrasts.npy": "d9d657697f84c6fee5798186a937d41e3e204636a190bee3651fcec4293fa64b",
+    "cell_estimates.csv": "22d36c6c81505b0a66590f47bef8f5a04232623be6208fe026964e3f56810257",
+    "clusters.csv": "d3025c2921d71ede88d181c29a28890b7f53f1e9c5ae21ccb5641c9b88ad52fb",
+    "comparison_previous_vs_clustered.csv": "342de6e0150e5d785472587a1298d9f376e070cea5d84c69803f508ff55345f1",
+    "methodology.json": "dd4d5c09e637bde752cad02b0be6d600c78d66b6affeacb9cfd8ea35148d64a3",
+    "REPORT.md": "256642838563d4ffcc4b74496cde190ab622dbd113eec8c95439325cac7fbae1",
+    "S6_primary.tex": "ee18d7d8235e675bc1e3dec27c7fc027c905e690bdcaf09106dbfd429bf701a4",
+    "S6_secondary.tex": "205effe2e11189f1223b522dc7c0552799e60a218a928deeab57580f13391d20",
+    "S6_tables_preview.tex": "c331b208f957a8e768d7f3ddb5a74086db8a7621477da38cdb92ea4981bab55d",
+    "sufficient_statistics.npz": "eb79b88f80629dcea47c419c654baf521c6bb2679eacb76854b1a883de1ab579",
+    "verification.json": "bf80842a10381a8291b0cdcbdd10d56ecb92313b8d5f5fc5e00eefedc2a1cab5",
+    "delivery_validation.json": "42308e1dfcc554c07f32579ba62b7070a83ebece203d8489202c720c6b3a8480"
+  }
+}

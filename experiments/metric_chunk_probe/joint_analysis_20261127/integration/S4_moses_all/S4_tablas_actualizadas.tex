@@ -1,0 +1,179 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Output characteristics for Llama~3.1~8B on Cochrane.}
+\label{tab:descriptors_cochrane_llama}
+\begin{tabular}{llrrr}
+\toprule
+Prompt & Strategy & Words & Compression & Lexical overlap (\%) \\
+\midrule
+Baseline & zero & 182.1 & 0.567 & 63.8 \\
+Baseline & one & 113.7 $\pm$ 18.1 & 0.367 $\pm$ 0.057 & 64.0 $\pm$ 1.0 \\
+Baseline & few-random & 102.3 $\pm$ 3.9 & 0.330 $\pm$ 0.015 & 67.3 $\pm$ 1.3 \\
+Baseline & few-metric & 124.6 & 0.401 & 64.0 \\
+Baseline & few-retrieval & 127.1 & 0.409 & 72.5 \\
+\midrule
+ISO & zero & 171.4 & 0.542 & 74.8 \\
+ISO & one & 151.0 $\pm$ 15.0 & 0.480 $\pm$ 0.051 & 75.0 $\pm$ 2.4 \\
+ISO & few-random & 123.3 $\pm$ 1.7 & 0.391 $\pm$ 0.011 & 77.8 $\pm$ 2.2 \\
+ISO & few-metric & 143.6 & 0.459 & 76.6 \\
+ISO & few-retrieval & 149.0 & 0.465 & 82.9 \\
+\midrule
+ISO+examples & zero & 190.1 & 0.576 & 86.1 \\
+ISO+examples & one & 165.9 $\pm$ 12.0 & 0.521 $\pm$ 0.039 & 79.7 $\pm$ 0.8 \\
+ISO+examples & few-random & 149.7 $\pm$ 5.3 & 0.465 $\pm$ 0.014 & 85.4 $\pm$ 1.5 \\
+ISO+examples & few-metric & 162.4 & 0.511 & 83.6 \\
+ISO+examples & few-retrieval & 173.1 & 0.550 & 89.7 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\small
+\caption{Output characteristics for Llama~3.1~8B on PLABA.}
+\label{tab:descriptors_plaba_llama}
+\begin{tabular}{llrrr}
+\toprule
+Prompt & Strategy & Words & Compression & Lexical overlap (\%) \\
+\midrule
+Baseline & zero & 132.8 & 0.649 & 55.8 \\
+Baseline & one & 133.8 $\pm$ 12.7 & 0.663 $\pm$ 0.072 & 55.8 $\pm$ 3.8 \\
+Baseline & few-random & 133.8 $\pm$ 7.8 & 0.661 $\pm$ 0.039 & 61.2 $\pm$ 0.3 \\
+Baseline & few-metric & 132.8 & 0.657 & 61.4 \\
+Baseline & few-retrieval & 143.4 & 0.713 & 61.9 \\
+\midrule
+ISO & zero & 143.8 & 0.710 & 64.2 \\
+ISO & one & 149.9 $\pm$ 20.5 & 0.731 $\pm$ 0.100 & 63.7 $\pm$ 8.1 \\
+ISO & few-random & 148.2 $\pm$ 8.1 & 0.719 $\pm$ 0.036 & 67.7 $\pm$ 2.2 \\
+ISO & few-metric & 149.2 & 0.724 & 66.4 \\
+ISO & few-retrieval & 163.7 & 0.795 & 66.1 \\
+\midrule
+ISO+examples & zero & 141.9 & 0.687 & 69.2 \\
+ISO+examples & one & 156.0 $\pm$ 8.7 & 0.758 $\pm$ 0.045 & 65.8 $\pm$ 8.1 \\
+ISO+examples & few-random & 152.5 $\pm$ 5.7 & 0.743 $\pm$ 0.024 & 69.2 $\pm$ 3.9 \\
+ISO+examples & few-metric & 147.4 & 0.713 & 68.1 \\
+ISO+examples & few-retrieval & 157.1 & 0.769 & 72.1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\small
+\caption{Output characteristics for Llama~3.1~8B on TSAR~2025.}
+\label{tab:descriptors_tsar2025_llama}
+\begin{tabular}{llrrr}
+\toprule
+Prompt & Strategy & Words & Compression & Lexical overlap (\%) \\
+\midrule
+Baseline & zero & 65.8 & 0.754 & 68.7 \\
+Baseline & one & 69.1 $\pm$ 2.0 & 0.792 $\pm$ 0.023 & 71.0 $\pm$ 0.5 \\
+Baseline & few-random & 73.0 $\pm$ 2.4 & 0.835 $\pm$ 0.029 & 69.7 $\pm$ 1.2 \\
+Baseline & few-metric & 72.3 & 0.825 & 65.2 \\
+Baseline & few-retrieval & 71.6 & 0.818 & 68.6 \\
+\midrule
+ISO & zero & 79.1 & 0.933 & 67.5 \\
+ISO & one & 69.7 $\pm$ 4.2 & 0.799 $\pm$ 0.049 & 73.6 $\pm$ 2.6 \\
+ISO & few-random & 72.0 $\pm$ 2.4 & 0.824 $\pm$ 0.027 & 74.2 $\pm$ 2.3 \\
+ISO & few-metric & 68.4 & 0.782 & 68.6 \\
+ISO & few-retrieval & 68.6 & 0.788 & 72.8 \\
+\midrule
+ISO+examples & zero & 69.1 & 0.789 & 75.4 \\
+ISO+examples & one & 69.1 $\pm$ 3.3 & 0.791 $\pm$ 0.038 & 75.3 $\pm$ 1.5 \\
+ISO+examples & few-random & 75.7 $\pm$ 3.8 & 0.865 $\pm$ 0.040 & 73.8 $\pm$ 1.5 \\
+ISO+examples & few-metric & 72.1 & 0.834 & 67.3 \\
+ISO+examples & few-retrieval & 72.8 & 0.829 & 70.7 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\small
+\caption{Output characteristics for Mixtral~8x7B on Cochrane.}
+\label{tab:descriptors_cochrane_mixtral}
+\begin{tabular}{llrrr}
+\toprule
+Prompt & Strategy & Words & Compression & Lexical overlap (\%) \\
+\midrule
+Baseline & zero & 197.4 & 0.623 & 79.5 \\
+Baseline & one & 175.0 $\pm$ 8.6 & 0.555 $\pm$ 0.023 & 79.0 $\pm$ 1.8 \\
+Baseline & few-random & 169.4 $\pm$ 5.2 & 0.540 $\pm$ 0.007 & 81.1 $\pm$ 1.3 \\
+Baseline & few-metric & 164.3 & 0.531 & 78.5 \\
+Baseline & few-retrieval & 172.6 & 0.547 & 84.2 \\
+\midrule
+ISO & zero & 172.5 & 0.549 & 81.6 \\
+ISO & one & 171.7 $\pm$ 9.9 & 0.549 $\pm$ 0.027 & 80.1 $\pm$ 2.0 \\
+ISO & few-random & 162.1 $\pm$ 9.3 & 0.513 $\pm$ 0.020 & 82.3 $\pm$ 2.2 \\
+ISO & few-metric & 171.7 & 0.549 & 80.5 \\
+ISO & few-retrieval & 162.1 & 0.518 & 85.5 \\
+\midrule
+ISO+examples & zero & 192.6 & 0.612 & 84.5 \\
+ISO+examples & one & 186.3 $\pm$ 10.0 & 0.602 $\pm$ 0.032 & 83.1 $\pm$ 0.3 \\
+ISO+examples & few-random & 177.4 $\pm$ 2.2 & 0.562 $\pm$ 0.013 & 84.5 $\pm$ 2.2 \\
+ISO+examples & few-metric & 175.6 & 0.558 & 82.7 \\
+ISO+examples & few-retrieval & 179.1 & 0.566 & 86.1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\small
+\caption{Output characteristics for Mixtral~8x7B on PLABA.}
+\label{tab:descriptors_plaba_mixtral}
+\begin{tabular}{llrrr}
+\toprule
+Prompt & Strategy & Words & Compression & Lexical overlap (\%) \\
+\midrule
+Baseline & zero & 157.6 & 0.782 & 70.1 \\
+Baseline & one & 151.8 $\pm$ 14.2 & 0.746 $\pm$ 0.064 & 70.5 $\pm$ 1.0 \\
+Baseline & few-random & 158.2 $\pm$ 5.7 & 0.773 $\pm$ 0.025 & 72.6 $\pm$ 1.3 \\
+Baseline & few-metric & 156.0 & 0.781 & 71.3 \\
+Baseline & few-retrieval & 158.5 & 0.774 & 72.3 \\
+\midrule
+ISO & zero & 126.9 & 0.632 & 70.2 \\
+ISO & one & 153.9 $\pm$ 17.5 & 0.750 $\pm$ 0.083 & 72.5 $\pm$ 1.8 \\
+ISO & few-random & 163.1 $\pm$ 8.1 & 0.794 $\pm$ 0.036 & 75.2 $\pm$ 1.9 \\
+ISO & few-metric & 146.7 & 0.723 & 71.8 \\
+ISO & few-retrieval & 161.2 & 0.787 & 74.5 \\
+\midrule
+ISO+examples & zero & 147.8 & 0.728 & 74.2 \\
+ISO+examples & one & 160.0 $\pm$ 14.4 & 0.779 $\pm$ 0.070 & 73.7 $\pm$ 1.7 \\
+ISO+examples & few-random & 160.7 $\pm$ 4.5 & 0.779 $\pm$ 0.017 & 75.8 $\pm$ 1.5 \\
+ISO+examples & few-metric & 165.0 & 0.805 & 73.4 \\
+ISO+examples & few-retrieval & 162.5 & 0.791 & 73.9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\small
+\caption{Output characteristics for Mixtral~8x7B on TSAR~2025.}
+\label{tab:descriptors_tsar2025_mixtral}
+\begin{tabular}{llrrr}
+\toprule
+Prompt & Strategy & Words & Compression & Lexical overlap (\%) \\
+\midrule
+Baseline & zero & 70.1 & 0.801 & 68.4 \\
+Baseline & one & 76.3 $\pm$ 4.6 & 0.876 $\pm$ 0.054 & 68.6 $\pm$ 1.3 \\
+Baseline & few-random & 79.4 $\pm$ 4.0 & 0.910 $\pm$ 0.047 & 68.4 $\pm$ 1.0 \\
+Baseline & few-metric & 80.8 & 0.947 & 66.8 \\
+Baseline & few-retrieval & 79.2 & 0.911 & 68.2 \\
+\midrule
+ISO & zero & 65.5 & 0.742 & 64.9 \\
+ISO & one & 68.6 $\pm$ 1.7 & 0.785 $\pm$ 0.016 & 68.2 $\pm$ 1.0 \\
+ISO & few-random & 70.2 $\pm$ 2.6 & 0.803 $\pm$ 0.027 & 69.4 $\pm$ 0.2 \\
+ISO & few-metric & 67.9 & 0.782 & 65.8 \\
+ISO & few-retrieval & 74.1 & 0.843 & 69.8 \\
+\midrule
+ISO+examples & zero & 70.0 & 0.792 & 73.6 \\
+ISO+examples & one & 70.6 $\pm$ 1.7 & 0.803 $\pm$ 0.021 & 73.5 $\pm$ 1.4 \\
+ISO+examples & few-random & 71.0 $\pm$ 2.2 & 0.808 $\pm$ 0.024 & 73.6 $\pm$ 0.4 \\
+ISO+examples & few-metric & 73.2 & 0.832 & 73.0 \\
+ISO+examples & few-retrieval & 72.2 & 0.823 & 73.4 \\
+\bottomrule
+\end{tabular}
+\end{table}

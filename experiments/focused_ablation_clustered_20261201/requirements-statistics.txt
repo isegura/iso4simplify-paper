@@ -1,0 +1,5 @@
+# Exact scientific-library versions recorded by results/methodology.json.
+# Existing execution environment: Python 3.11.
+numpy==2.4.3
+pandas==3.0.1
+scipy==1.17.1

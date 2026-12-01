@@ -1,0 +1,361 @@
+model,dataset,prompt,strategy,indicator,display
+llama,cochrane,minimal,zero,preamble_candidate,0.0
+llama,cochrane,minimal,zero,list_markers_present,15.2
+llama,cochrane,minimal,zero,acronym_without_detected_expansion_candidate,38.4
+llama,cochrane,minimal,zero,endpoint_screen_union,0.0
+llama,cochrane,minimal,one,preamble_candidate,0.0 $\pm$ 0.0
+llama,cochrane,minimal,one,list_markers_present,1.3 $\pm$ 1.2
+llama,cochrane,minimal,one,acronym_without_detected_expansion_candidate,22.7 $\pm$ 3.2
+llama,cochrane,minimal,one,endpoint_screen_union,0.0 $\pm$ 0.0
+llama,cochrane,minimal,few_random,preamble_candidate,0.0 $\pm$ 0.0
+llama,cochrane,minimal,few_random,list_markers_present,0.8 $\pm$ 0.0
+llama,cochrane,minimal,few_random,acronym_without_detected_expansion_candidate,25.6 $\pm$ 3.2
+llama,cochrane,minimal,few_random,endpoint_screen_union,0.0 $\pm$ 0.0
+llama,cochrane,minimal,few_metric,preamble_candidate,0.0
+llama,cochrane,minimal,few_metric,list_markers_present,2.4
+llama,cochrane,minimal,few_metric,acronym_without_detected_expansion_candidate,24.0
+llama,cochrane,minimal,few_metric,endpoint_screen_union,0.0
+llama,cochrane,minimal,few_retrieval,preamble_candidate,0.0
+llama,cochrane,minimal,few_retrieval,list_markers_present,1.6
+llama,cochrane,minimal,few_retrieval,acronym_without_detected_expansion_candidate,29.6
+llama,cochrane,minimal,few_retrieval,endpoint_screen_union,0.0
+llama,cochrane,iso,zero,preamble_candidate,12.0
+llama,cochrane,iso,zero,list_markers_present,30.4
+llama,cochrane,iso,zero,acronym_without_detected_expansion_candidate,51.2
+llama,cochrane,iso,zero,endpoint_screen_union,0.8
+llama,cochrane,iso,one,preamble_candidate,0.3 $\pm$ 0.5
+llama,cochrane,iso,one,list_markers_present,13.9 $\pm$ 3.2
+llama,cochrane,iso,one,acronym_without_detected_expansion_candidate,45.9 $\pm$ 4.8
+llama,cochrane,iso,one,endpoint_screen_union,0.3 $\pm$ 0.5
+llama,cochrane,iso,few_random,preamble_candidate,0.3 $\pm$ 0.5
+llama,cochrane,iso,few_random,list_markers_present,7.2 $\pm$ 3.2
+llama,cochrane,iso,few_random,acronym_without_detected_expansion_candidate,39.5 $\pm$ 2.4
+llama,cochrane,iso,few_random,endpoint_screen_union,0.3 $\pm$ 0.5
+llama,cochrane,iso,few_metric,preamble_candidate,0.0
+llama,cochrane,iso,few_metric,list_markers_present,13.6
+llama,cochrane,iso,few_metric,acronym_without_detected_expansion_candidate,45.6
+llama,cochrane,iso,few_metric,endpoint_screen_union,0.0
+llama,cochrane,iso,few_retrieval,preamble_candidate,4.0
+llama,cochrane,iso,few_retrieval,list_markers_present,1.6
+llama,cochrane,iso,few_retrieval,acronym_without_detected_expansion_candidate,55.2
+llama,cochrane,iso,few_retrieval,endpoint_screen_union,0.0
+llama,cochrane,iso_examples,zero,preamble_candidate,1.6
+llama,cochrane,iso_examples,zero,list_markers_present,18.4
+llama,cochrane,iso_examples,zero,acronym_without_detected_expansion_candidate,72.0
+llama,cochrane,iso_examples,zero,endpoint_screen_union,2.4
+llama,cochrane,iso_examples,one,preamble_candidate,0.3 $\pm$ 0.5
+llama,cochrane,iso_examples,one,list_markers_present,16.5 $\pm$ 3.3
+llama,cochrane,iso_examples,one,acronym_without_detected_expansion_candidate,56.8 $\pm$ 4.2
+llama,cochrane,iso_examples,one,endpoint_screen_union,0.5 $\pm$ 0.5
+llama,cochrane,iso_examples,few_random,preamble_candidate,2.9 $\pm$ 4.4
+llama,cochrane,iso_examples,few_random,list_markers_present,14.7 $\pm$ 2.8
+llama,cochrane,iso_examples,few_random,acronym_without_detected_expansion_candidate,58.4 $\pm$ 1.4
+llama,cochrane,iso_examples,few_random,endpoint_screen_union,0.5 $\pm$ 0.5
+llama,cochrane,iso_examples,few_metric,preamble_candidate,1.6
+llama,cochrane,iso_examples,few_metric,list_markers_present,20.0
+llama,cochrane,iso_examples,few_metric,acronym_without_detected_expansion_candidate,59.2
+llama,cochrane,iso_examples,few_metric,endpoint_screen_union,1.6
+llama,cochrane,iso_examples,few_retrieval,preamble_candidate,2.4
+llama,cochrane,iso_examples,few_retrieval,list_markers_present,12.0
+llama,cochrane,iso_examples,few_retrieval,acronym_without_detected_expansion_candidate,70.4
+llama,cochrane,iso_examples,few_retrieval,endpoint_screen_union,0.8
+llama,plaba,minimal,zero,preamble_candidate,0.0
+llama,plaba,minimal,zero,list_markers_present,15.5
+llama,plaba,minimal,zero,acronym_without_detected_expansion_candidate,45.3
+llama,plaba,minimal,zero,endpoint_screen_union,2.0
+llama,plaba,minimal,one,preamble_candidate,0.2 $\pm$ 0.4
+llama,plaba,minimal,one,list_markers_present,2.7 $\pm$ 2.3
+llama,plaba,minimal,one,acronym_without_detected_expansion_candidate,45.5 $\pm$ 5.2
+llama,plaba,minimal,one,endpoint_screen_union,0.5 $\pm$ 0.8
+llama,plaba,minimal,few_random,preamble_candidate,0.0 $\pm$ 0.0
+llama,plaba,minimal,few_random,list_markers_present,0.9 $\pm$ 0.4
+llama,plaba,minimal,few_random,acronym_without_detected_expansion_candidate,52.0 $\pm$ 2.0
+llama,plaba,minimal,few_random,endpoint_screen_union,0.0 $\pm$ 0.0
+llama,plaba,minimal,few_metric,preamble_candidate,0.0
+llama,plaba,minimal,few_metric,list_markers_present,0.7
+llama,plaba,minimal,few_metric,acronym_without_detected_expansion_candidate,54.1
+llama,plaba,minimal,few_metric,endpoint_screen_union,0.0
+llama,plaba,minimal,few_retrieval,preamble_candidate,0.0
+llama,plaba,minimal,few_retrieval,list_markers_present,1.4
+llama,plaba,minimal,few_retrieval,acronym_without_detected_expansion_candidate,57.4
+llama,plaba,minimal,few_retrieval,endpoint_screen_union,0.0
+llama,plaba,iso,zero,preamble_candidate,20.9
+llama,plaba,iso,zero,list_markers_present,53.4
+llama,plaba,iso,zero,acronym_without_detected_expansion_candidate,60.1
+llama,plaba,iso,zero,endpoint_screen_union,5.4
+llama,plaba,iso,one,preamble_candidate,1.8 $\pm$ 2.0
+llama,plaba,iso,one,list_markers_present,14.9 $\pm$ 5.4
+llama,plaba,iso,one,acronym_without_detected_expansion_candidate,58.3 $\pm$ 5.6
+llama,plaba,iso,one,endpoint_screen_union,2.5 $\pm$ 2.7
+llama,plaba,iso,few_random,preamble_candidate,4.5 $\pm$ 4.0
+llama,plaba,iso,few_random,list_markers_present,11.0 $\pm$ 1.4
+llama,plaba,iso,few_random,acronym_without_detected_expansion_candidate,60.1 $\pm$ 1.2
+llama,plaba,iso,few_random,endpoint_screen_union,1.4 $\pm$ 1.4
+llama,plaba,iso,few_metric,preamble_candidate,3.4
+llama,plaba,iso,few_metric,list_markers_present,12.2
+llama,plaba,iso,few_metric,acronym_without_detected_expansion_candidate,60.1
+llama,plaba,iso,few_metric,endpoint_screen_union,2.7
+llama,plaba,iso,few_retrieval,preamble_candidate,5.4
+llama,plaba,iso,few_retrieval,list_markers_present,7.4
+llama,plaba,iso,few_retrieval,acronym_without_detected_expansion_candidate,61.5
+llama,plaba,iso,few_retrieval,endpoint_screen_union,3.4
+llama,plaba,iso_examples,zero,preamble_candidate,5.4
+llama,plaba,iso_examples,zero,list_markers_present,34.5
+llama,plaba,iso_examples,zero,acronym_without_detected_expansion_candidate,62.8
+llama,plaba,iso_examples,zero,endpoint_screen_union,2.0
+llama,plaba,iso_examples,one,preamble_candidate,15.8 $\pm$ 12.8
+llama,plaba,iso_examples,one,list_markers_present,19.8 $\pm$ 7.1
+llama,plaba,iso_examples,one,acronym_without_detected_expansion_candidate,60.6 $\pm$ 3.7
+llama,plaba,iso_examples,one,endpoint_screen_union,1.6 $\pm$ 0.4
+llama,plaba,iso_examples,few_random,preamble_candidate,12.4 $\pm$ 1.4
+llama,plaba,iso_examples,few_random,list_markers_present,20.0 $\pm$ 3.3
+llama,plaba,iso_examples,few_random,acronym_without_detected_expansion_candidate,62.2 $\pm$ 5.1
+llama,plaba,iso_examples,few_random,endpoint_screen_union,2.0 $\pm$ 0.7
+llama,plaba,iso_examples,few_metric,preamble_candidate,2.0
+llama,plaba,iso_examples,few_metric,list_markers_present,18.2
+llama,plaba,iso_examples,few_metric,acronym_without_detected_expansion_candidate,62.2
+llama,plaba,iso_examples,few_metric,endpoint_screen_union,2.0
+llama,plaba,iso_examples,few_retrieval,preamble_candidate,14.2
+llama,plaba,iso_examples,few_retrieval,list_markers_present,12.8
+llama,plaba,iso_examples,few_retrieval,acronym_without_detected_expansion_candidate,66.2
+llama,plaba,iso_examples,few_retrieval,endpoint_screen_union,2.7
+llama,tsar2025,minimal,zero,preamble_candidate,0.0
+llama,tsar2025,minimal,zero,list_markers_present,0.0
+llama,tsar2025,minimal,zero,acronym_without_detected_expansion_candidate,15.0
+llama,tsar2025,minimal,zero,endpoint_screen_union,0.0
+llama,tsar2025,minimal,one,preamble_candidate,0.0 $\pm$ 0.0
+llama,tsar2025,minimal,one,list_markers_present,0.0 $\pm$ 0.0
+llama,tsar2025,minimal,one,acronym_without_detected_expansion_candidate,15.0 $\pm$ 1.0
+llama,tsar2025,minimal,one,endpoint_screen_union,0.0 $\pm$ 0.0
+llama,tsar2025,minimal,few_random,preamble_candidate,0.0 $\pm$ 0.0
+llama,tsar2025,minimal,few_random,list_markers_present,0.0 $\pm$ 0.0
+llama,tsar2025,minimal,few_random,acronym_without_detected_expansion_candidate,14.7 $\pm$ 0.6
+llama,tsar2025,minimal,few_random,endpoint_screen_union,0.0 $\pm$ 0.0
+llama,tsar2025,minimal,few_metric,preamble_candidate,0.0
+llama,tsar2025,minimal,few_metric,list_markers_present,0.0
+llama,tsar2025,minimal,few_metric,acronym_without_detected_expansion_candidate,14.0
+llama,tsar2025,minimal,few_metric,endpoint_screen_union,0.0
+llama,tsar2025,minimal,few_retrieval,preamble_candidate,0.0
+llama,tsar2025,minimal,few_retrieval,list_markers_present,0.0
+llama,tsar2025,minimal,few_retrieval,acronym_without_detected_expansion_candidate,15.0
+llama,tsar2025,minimal,few_retrieval,endpoint_screen_union,0.0
+llama,tsar2025,iso,zero,preamble_candidate,6.0
+llama,tsar2025,iso,zero,list_markers_present,16.0
+llama,tsar2025,iso,zero,acronym_without_detected_expansion_candidate,16.0
+llama,tsar2025,iso,zero,endpoint_screen_union,6.0
+llama,tsar2025,iso,one,preamble_candidate,8.0 $\pm$ 1.7
+llama,tsar2025,iso,one,list_markers_present,1.0 $\pm$ 0.0
+llama,tsar2025,iso,one,acronym_without_detected_expansion_candidate,15.0 $\pm$ 1.0
+llama,tsar2025,iso,one,endpoint_screen_union,2.0 $\pm$ 1.7
+llama,tsar2025,iso,few_random,preamble_candidate,5.3 $\pm$ 2.1
+llama,tsar2025,iso,few_random,list_markers_present,1.0 $\pm$ 0.0
+llama,tsar2025,iso,few_random,acronym_without_detected_expansion_candidate,15.0 $\pm$ 0.0
+llama,tsar2025,iso,few_random,endpoint_screen_union,2.7 $\pm$ 0.6
+llama,tsar2025,iso,few_metric,preamble_candidate,2.0
+llama,tsar2025,iso,few_metric,list_markers_present,1.0
+llama,tsar2025,iso,few_metric,acronym_without_detected_expansion_candidate,15.0
+llama,tsar2025,iso,few_metric,endpoint_screen_union,1.0
+llama,tsar2025,iso,few_retrieval,preamble_candidate,7.0
+llama,tsar2025,iso,few_retrieval,list_markers_present,1.0
+llama,tsar2025,iso,few_retrieval,acronym_without_detected_expansion_candidate,15.0
+llama,tsar2025,iso,few_retrieval,endpoint_screen_union,2.0
+llama,tsar2025,iso_examples,zero,preamble_candidate,1.0
+llama,tsar2025,iso_examples,zero,list_markers_present,1.0
+llama,tsar2025,iso_examples,zero,acronym_without_detected_expansion_candidate,14.0
+llama,tsar2025,iso_examples,zero,endpoint_screen_union,2.0
+llama,tsar2025,iso_examples,one,preamble_candidate,6.3 $\pm$ 1.2
+llama,tsar2025,iso_examples,one,list_markers_present,1.7 $\pm$ 0.6
+llama,tsar2025,iso_examples,one,acronym_without_detected_expansion_candidate,14.7 $\pm$ 0.6
+llama,tsar2025,iso_examples,one,endpoint_screen_union,1.0 $\pm$ 1.0
+llama,tsar2025,iso_examples,few_random,preamble_candidate,14.3 $\pm$ 3.2
+llama,tsar2025,iso_examples,few_random,list_markers_present,1.7 $\pm$ 0.6
+llama,tsar2025,iso_examples,few_random,acronym_without_detected_expansion_candidate,14.7 $\pm$ 0.6
+llama,tsar2025,iso_examples,few_random,endpoint_screen_union,1.0 $\pm$ 0.0
+llama,tsar2025,iso_examples,few_metric,preamble_candidate,11.0
+llama,tsar2025,iso_examples,few_metric,list_markers_present,2.0
+llama,tsar2025,iso_examples,few_metric,acronym_without_detected_expansion_candidate,16.0
+llama,tsar2025,iso_examples,few_metric,endpoint_screen_union,0.0
+llama,tsar2025,iso_examples,few_retrieval,preamble_candidate,8.0
+llama,tsar2025,iso_examples,few_retrieval,list_markers_present,4.0
+llama,tsar2025,iso_examples,few_retrieval,acronym_without_detected_expansion_candidate,15.0
+llama,tsar2025,iso_examples,few_retrieval,endpoint_screen_union,0.0
+mixtral,cochrane,minimal,zero,preamble_candidate,0.0
+mixtral,cochrane,minimal,zero,list_markers_present,28.8
+mixtral,cochrane,minimal,zero,acronym_without_detected_expansion_candidate,60.0
+mixtral,cochrane,minimal,zero,endpoint_screen_union,3.2
+mixtral,cochrane,minimal,one,preamble_candidate,0.0 $\pm$ 0.0
+mixtral,cochrane,minimal,one,list_markers_present,6.1 $\pm$ 2.0
+mixtral,cochrane,minimal,one,acronym_without_detected_expansion_candidate,45.3 $\pm$ 2.0
+mixtral,cochrane,minimal,one,endpoint_screen_union,5.1 $\pm$ 0.9
+mixtral,cochrane,minimal,few_random,preamble_candidate,0.0 $\pm$ 0.0
+mixtral,cochrane,minimal,few_random,list_markers_present,5.1 $\pm$ 2.6
+mixtral,cochrane,minimal,few_random,acronym_without_detected_expansion_candidate,49.3 $\pm$ 5.1
+mixtral,cochrane,minimal,few_random,endpoint_screen_union,3.7 $\pm$ 0.9
+mixtral,cochrane,minimal,few_metric,preamble_candidate,0.0
+mixtral,cochrane,minimal,few_metric,list_markers_present,5.6
+mixtral,cochrane,minimal,few_metric,acronym_without_detected_expansion_candidate,52.0
+mixtral,cochrane,minimal,few_metric,endpoint_screen_union,5.6
+mixtral,cochrane,minimal,few_retrieval,preamble_candidate,0.0
+mixtral,cochrane,minimal,few_retrieval,list_markers_present,4.0
+mixtral,cochrane,minimal,few_retrieval,acronym_without_detected_expansion_candidate,58.4
+mixtral,cochrane,minimal,few_retrieval,endpoint_screen_union,9.6
+mixtral,cochrane,iso,zero,preamble_candidate,0.0
+mixtral,cochrane,iso,zero,list_markers_present,32.8
+mixtral,cochrane,iso,zero,acronym_without_detected_expansion_candidate,68.0
+mixtral,cochrane,iso,zero,endpoint_screen_union,13.6
+mixtral,cochrane,iso,one,preamble_candidate,0.0 $\pm$ 0.0
+mixtral,cochrane,iso,one,list_markers_present,7.7 $\pm$ 7.3
+mixtral,cochrane,iso,one,acronym_without_detected_expansion_candidate,48.3 $\pm$ 7.3
+mixtral,cochrane,iso,one,endpoint_screen_union,9.1 $\pm$ 1.7
+mixtral,cochrane,iso,few_random,preamble_candidate,0.0 $\pm$ 0.0
+mixtral,cochrane,iso,few_random,list_markers_present,4.3 $\pm$ 2.0
+mixtral,cochrane,iso,few_random,acronym_without_detected_expansion_candidate,48.5 $\pm$ 5.3
+mixtral,cochrane,iso,few_random,endpoint_screen_union,6.4 $\pm$ 1.6
+mixtral,cochrane,iso,few_metric,preamble_candidate,0.0
+mixtral,cochrane,iso,few_metric,list_markers_present,6.4
+mixtral,cochrane,iso,few_metric,acronym_without_detected_expansion_candidate,48.0
+mixtral,cochrane,iso,few_metric,endpoint_screen_union,4.8
+mixtral,cochrane,iso,few_retrieval,preamble_candidate,0.0
+mixtral,cochrane,iso,few_retrieval,list_markers_present,1.6
+mixtral,cochrane,iso,few_retrieval,acronym_without_detected_expansion_candidate,55.2
+mixtral,cochrane,iso,few_retrieval,endpoint_screen_union,14.4
+mixtral,cochrane,iso_examples,zero,preamble_candidate,0.0
+mixtral,cochrane,iso_examples,zero,list_markers_present,18.4
+mixtral,cochrane,iso_examples,zero,acronym_without_detected_expansion_candidate,65.6
+mixtral,cochrane,iso_examples,zero,endpoint_screen_union,20.8
+mixtral,cochrane,iso_examples,one,preamble_candidate,0.0 $\pm$ 0.0
+mixtral,cochrane,iso_examples,one,list_markers_present,10.1 $\pm$ 7.4
+mixtral,cochrane,iso_examples,one,acronym_without_detected_expansion_candidate,53.9 $\pm$ 2.8
+mixtral,cochrane,iso_examples,one,endpoint_screen_union,13.6 $\pm$ 0.8
+mixtral,cochrane,iso_examples,few_random,preamble_candidate,0.0 $\pm$ 0.0
+mixtral,cochrane,iso_examples,few_random,list_markers_present,5.6 $\pm$ 2.8
+mixtral,cochrane,iso_examples,few_random,acronym_without_detected_expansion_candidate,58.4 $\pm$ 6.0
+mixtral,cochrane,iso_examples,few_random,endpoint_screen_union,14.7 $\pm$ 2.6
+mixtral,cochrane,iso_examples,few_metric,preamble_candidate,0.0
+mixtral,cochrane,iso_examples,few_metric,list_markers_present,8.8
+mixtral,cochrane,iso_examples,few_metric,acronym_without_detected_expansion_candidate,56.8
+mixtral,cochrane,iso_examples,few_metric,endpoint_screen_union,21.6
+mixtral,cochrane,iso_examples,few_retrieval,preamble_candidate,0.0
+mixtral,cochrane,iso_examples,few_retrieval,list_markers_present,6.4
+mixtral,cochrane,iso_examples,few_retrieval,acronym_without_detected_expansion_candidate,62.4
+mixtral,cochrane,iso_examples,few_retrieval,endpoint_screen_union,18.4
+mixtral,plaba,minimal,zero,preamble_candidate,0.0
+mixtral,plaba,minimal,zero,list_markers_present,41.9
+mixtral,plaba,minimal,zero,acronym_without_detected_expansion_candidate,69.6
+mixtral,plaba,minimal,zero,endpoint_screen_union,8.1
+mixtral,plaba,minimal,one,preamble_candidate,0.0 $\pm$ 0.0
+mixtral,plaba,minimal,one,list_markers_present,21.8 $\pm$ 6.4
+mixtral,plaba,minimal,one,acronym_without_detected_expansion_candidate,61.5 $\pm$ 0.0
+mixtral,plaba,minimal,one,endpoint_screen_union,12.4 $\pm$ 0.8
+mixtral,plaba,minimal,few_random,preamble_candidate,0.0 $\pm$ 0.0
+mixtral,plaba,minimal,few_random,list_markers_present,7.7 $\pm$ 3.7
+mixtral,plaba,minimal,few_random,acronym_without_detected_expansion_candidate,61.7 $\pm$ 1.6
+mixtral,plaba,minimal,few_random,endpoint_screen_union,7.2 $\pm$ 0.8
+mixtral,plaba,minimal,few_metric,preamble_candidate,0.0
+mixtral,plaba,minimal,few_metric,list_markers_present,3.4
+mixtral,plaba,minimal,few_metric,acronym_without_detected_expansion_candidate,64.2
+mixtral,plaba,minimal,few_metric,endpoint_screen_union,6.8
+mixtral,plaba,minimal,few_retrieval,preamble_candidate,0.0
+mixtral,plaba,minimal,few_retrieval,list_markers_present,4.1
+mixtral,plaba,minimal,few_retrieval,acronym_without_detected_expansion_candidate,64.9
+mixtral,plaba,minimal,few_retrieval,endpoint_screen_union,8.1
+mixtral,plaba,iso,zero,preamble_candidate,0.0
+mixtral,plaba,iso,zero,list_markers_present,46.6
+mixtral,plaba,iso,zero,acronym_without_detected_expansion_candidate,65.5
+mixtral,plaba,iso,zero,endpoint_screen_union,17.6
+mixtral,plaba,iso,one,preamble_candidate,0.0 $\pm$ 0.0
+mixtral,plaba,iso,one,list_markers_present,4.1 $\pm$ 2.0
+mixtral,plaba,iso,one,acronym_without_detected_expansion_candidate,62.4 $\pm$ 4.9
+mixtral,plaba,iso,one,endpoint_screen_union,9.0 $\pm$ 2.1
+mixtral,plaba,iso,few_random,preamble_candidate,0.0 $\pm$ 0.0
+mixtral,plaba,iso,few_random,list_markers_present,2.5 $\pm$ 1.0
+mixtral,plaba,iso,few_random,acronym_without_detected_expansion_candidate,65.3 $\pm$ 3.8
+mixtral,plaba,iso,few_random,endpoint_screen_union,5.4 $\pm$ 1.2
+mixtral,plaba,iso,few_metric,preamble_candidate,0.0
+mixtral,plaba,iso,few_metric,list_markers_present,4.7
+mixtral,plaba,iso,few_metric,acronym_without_detected_expansion_candidate,62.2
+mixtral,plaba,iso,few_metric,endpoint_screen_union,10.8
+mixtral,plaba,iso,few_retrieval,preamble_candidate,0.0
+mixtral,plaba,iso,few_retrieval,list_markers_present,1.4
+mixtral,plaba,iso,few_retrieval,acronym_without_detected_expansion_candidate,64.2
+mixtral,plaba,iso,few_retrieval,endpoint_screen_union,6.8
+mixtral,plaba,iso_examples,zero,preamble_candidate,0.0
+mixtral,plaba,iso_examples,zero,list_markers_present,18.2
+mixtral,plaba,iso_examples,zero,acronym_without_detected_expansion_candidate,62.8
+mixtral,plaba,iso_examples,zero,endpoint_screen_union,16.9
+mixtral,plaba,iso_examples,one,preamble_candidate,0.0 $\pm$ 0.0
+mixtral,plaba,iso_examples,one,list_markers_present,5.9 $\pm$ 4.1
+mixtral,plaba,iso_examples,one,acronym_without_detected_expansion_candidate,65.3 $\pm$ 1.4
+mixtral,plaba,iso_examples,one,endpoint_screen_union,12.4 $\pm$ 1.4
+mixtral,plaba,iso_examples,few_random,preamble_candidate,0.0 $\pm$ 0.0
+mixtral,plaba,iso_examples,few_random,list_markers_present,2.0 $\pm$ 1.2
+mixtral,plaba,iso_examples,few_random,acronym_without_detected_expansion_candidate,66.4 $\pm$ 0.8
+mixtral,plaba,iso_examples,few_random,endpoint_screen_union,13.5 $\pm$ 2.9
+mixtral,plaba,iso_examples,few_metric,preamble_candidate,0.0
+mixtral,plaba,iso_examples,few_metric,list_markers_present,4.1
+mixtral,plaba,iso_examples,few_metric,acronym_without_detected_expansion_candidate,69.6
+mixtral,plaba,iso_examples,few_metric,endpoint_screen_union,13.5
+mixtral,plaba,iso_examples,few_retrieval,preamble_candidate,0.0
+mixtral,plaba,iso_examples,few_retrieval,list_markers_present,3.4
+mixtral,plaba,iso_examples,few_retrieval,acronym_without_detected_expansion_candidate,64.9
+mixtral,plaba,iso_examples,few_retrieval,endpoint_screen_union,13.5
+mixtral,tsar2025,minimal,zero,preamble_candidate,2.0
+mixtral,tsar2025,minimal,zero,list_markers_present,5.0
+mixtral,tsar2025,minimal,zero,acronym_without_detected_expansion_candidate,13.0
+mixtral,tsar2025,minimal,zero,endpoint_screen_union,12.0
+mixtral,tsar2025,minimal,one,preamble_candidate,0.3 $\pm$ 0.6
+mixtral,tsar2025,minimal,one,list_markers_present,2.3 $\pm$ 2.5
+mixtral,tsar2025,minimal,one,acronym_without_detected_expansion_candidate,14.7 $\pm$ 1.2
+mixtral,tsar2025,minimal,one,endpoint_screen_union,7.0 $\pm$ 1.7
+mixtral,tsar2025,minimal,few_random,preamble_candidate,0.3 $\pm$ 0.6
+mixtral,tsar2025,minimal,few_random,list_markers_present,3.3 $\pm$ 0.6
+mixtral,tsar2025,minimal,few_random,acronym_without_detected_expansion_candidate,14.7 $\pm$ 0.6
+mixtral,tsar2025,minimal,few_random,endpoint_screen_union,13.3 $\pm$ 1.5
+mixtral,tsar2025,minimal,few_metric,preamble_candidate,0.0
+mixtral,tsar2025,minimal,few_metric,list_markers_present,4.0
+mixtral,tsar2025,minimal,few_metric,acronym_without_detected_expansion_candidate,14.0
+mixtral,tsar2025,minimal,few_metric,endpoint_screen_union,17.0
+mixtral,tsar2025,minimal,few_retrieval,preamble_candidate,1.0
+mixtral,tsar2025,minimal,few_retrieval,list_markers_present,5.0
+mixtral,tsar2025,minimal,few_retrieval,acronym_without_detected_expansion_candidate,13.0
+mixtral,tsar2025,minimal,few_retrieval,endpoint_screen_union,12.0
+mixtral,tsar2025,iso,zero,preamble_candidate,0.0
+mixtral,tsar2025,iso,zero,list_markers_present,15.0
+mixtral,tsar2025,iso,zero,acronym_without_detected_expansion_candidate,16.0
+mixtral,tsar2025,iso,zero,endpoint_screen_union,6.0
+mixtral,tsar2025,iso,one,preamble_candidate,0.0 $\pm$ 0.0
+mixtral,tsar2025,iso,one,list_markers_present,2.0 $\pm$ 1.7
+mixtral,tsar2025,iso,one,acronym_without_detected_expansion_candidate,14.0 $\pm$ 0.0
+mixtral,tsar2025,iso,one,endpoint_screen_union,7.7 $\pm$ 0.6
+mixtral,tsar2025,iso,few_random,preamble_candidate,0.0 $\pm$ 0.0
+mixtral,tsar2025,iso,few_random,list_markers_present,1.0 $\pm$ 1.0
+mixtral,tsar2025,iso,few_random,acronym_without_detected_expansion_candidate,14.3 $\pm$ 2.1
+mixtral,tsar2025,iso,few_random,endpoint_screen_union,7.3 $\pm$ 2.1
+mixtral,tsar2025,iso,few_metric,preamble_candidate,0.0
+mixtral,tsar2025,iso,few_metric,list_markers_present,1.0
+mixtral,tsar2025,iso,few_metric,acronym_without_detected_expansion_candidate,15.0
+mixtral,tsar2025,iso,few_metric,endpoint_screen_union,13.0
+mixtral,tsar2025,iso,few_retrieval,preamble_candidate,0.0
+mixtral,tsar2025,iso,few_retrieval,list_markers_present,2.0
+mixtral,tsar2025,iso,few_retrieval,acronym_without_detected_expansion_candidate,13.0
+mixtral,tsar2025,iso,few_retrieval,endpoint_screen_union,4.0
+mixtral,tsar2025,iso_examples,zero,preamble_candidate,0.0
+mixtral,tsar2025,iso_examples,zero,list_markers_present,2.0
+mixtral,tsar2025,iso_examples,zero,acronym_without_detected_expansion_candidate,17.0
+mixtral,tsar2025,iso_examples,zero,endpoint_screen_union,4.0
+mixtral,tsar2025,iso_examples,one,preamble_candidate,0.0 $\pm$ 0.0
+mixtral,tsar2025,iso_examples,one,list_markers_present,2.0 $\pm$ 0.0
+mixtral,tsar2025,iso_examples,one,acronym_without_detected_expansion_candidate,14.3 $\pm$ 0.6
+mixtral,tsar2025,iso_examples,one,endpoint_screen_union,5.0 $\pm$ 2.0
+mixtral,tsar2025,iso_examples,few_random,preamble_candidate,0.0 $\pm$ 0.0
+mixtral,tsar2025,iso_examples,few_random,list_markers_present,3.7 $\pm$ 1.5
+mixtral,tsar2025,iso_examples,few_random,acronym_without_detected_expansion_candidate,14.0 $\pm$ 1.0
+mixtral,tsar2025,iso_examples,few_random,endpoint_screen_union,8.0 $\pm$ 2.6
+mixtral,tsar2025,iso_examples,few_metric,preamble_candidate,0.0
+mixtral,tsar2025,iso_examples,few_metric,list_markers_present,2.0
+mixtral,tsar2025,iso_examples,few_metric,acronym_without_detected_expansion_candidate,14.0
+mixtral,tsar2025,iso_examples,few_metric,endpoint_screen_union,4.0
+mixtral,tsar2025,iso_examples,few_retrieval,preamble_candidate,0.0
+mixtral,tsar2025,iso_examples,few_retrieval,list_markers_present,3.0
+mixtral,tsar2025,iso_examples,few_retrieval,acronym_without_detected_expansion_candidate,14.0
+mixtral,tsar2025,iso_examples,few_retrieval,endpoint_screen_union,5.0

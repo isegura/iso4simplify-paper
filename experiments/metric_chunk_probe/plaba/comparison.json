@@ -1,0 +1,66 @@
+{
+  "dataset": "plaba",
+  "training_rows": 635,
+  "scored_candidates": 151,
+  "selected_ids": [
+    "30562208",
+    "31728379",
+    "16733942"
+  ],
+  "comparisons": [
+    {
+      "prompt": "plaba_iso_examples_few_metric.md",
+      "exact_pair_overlap": 1,
+      "source_overlap": 1,
+      "same_order": false,
+      "historical_ids": [
+        "16733942",
+        "20301638",
+        "34656508"
+      ]
+    },
+    {
+      "prompt": "plaba_iso_few_metric.md",
+      "exact_pair_overlap": 1,
+      "source_overlap": 1,
+      "same_order": false,
+      "historical_ids": [
+        "16733942",
+        "20301638",
+        "34656508"
+      ]
+    },
+    {
+      "prompt": "plaba_minimal_few_metric.md",
+      "exact_pair_overlap": 1,
+      "source_overlap": 1,
+      "same_order": false,
+      "historical_ids": [
+        "16733942",
+        "20301638",
+        "34656508"
+      ]
+    }
+  ],
+  "notebook_sha256": "694f72fdfd4e102973d882ad99f58335ef70e708076654517e0f8972c2cd0cff",
+  "training_sha256": "5102a4d29a83aa2bd33640188fa7e77c23f9c8b1a3bce9aaf395e85bdfcbdf4c",
+  "prompt_sha256": {
+    "C:\\Users\\isegu\\myiso4simplify\\prompts\\plaba_iso_examples_few_metric.md": "8f17f5bb6806909e60560d8ea0f011f01c1904b46f55eddfedd87183c159af76",
+    "C:\\Users\\isegu\\myiso4simplify\\prompts\\plaba_iso_few_metric.md": "b605ae43b831f81f9be6d4d0e4b45157f8d07be7eb90e085700d5c900edcafae",
+    "C:\\Users\\isegu\\myiso4simplify\\prompts\\plaba_minimal_few_metric.md": "73ed7f62c1f1763546c4ea74e3d4a75375ddc17114445c7d8104c27f52442930"
+  },
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "chunking": "Exact retrieval_engine.encode_full_sources; 224-token chunks; token-weighted unit vectors",
+  "retrieval_engine_sha256": "2f756242ce458080411f55c4489d7451ed75d5a77a8d0ed5c8ea3c8f8242270c",
+  "packages": {
+    "numpy": "2.4.3",
+    "pandas": "3.0.1",
+    "textstat": "0.7.13",
+    "sentence-transformers": "5.3.0",
+    "scikit-learn": "1.8.0",
+    "torch": "2.10.0"
+  },
+  "prompts_unchanged": true,
+  "note": "Exploratory modified selector, not historical replication; notebook functions executed unchanged with encode adapter."
+}

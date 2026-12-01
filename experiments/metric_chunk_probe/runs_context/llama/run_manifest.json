@@ -1,0 +1,140 @@
+{
+  "jobs": [
+    {
+      "dataset": "cochrane",
+      "prompt_type": "minimal",
+      "key": "cochrane_minimal_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\cochrane_minimal_few_metric.md",
+      "prompt_sha256": "b1db82cc4e6626f1b1395eb744df6b08ed58d7570807f5ffe05eb5be7e8f2c76",
+      "test_path": "data\\cochrane\\cochrane_test.csv",
+      "test_sha256": "164bd07b1f4109b715a38498bf40e824edd1d995de2f84367b763f67a21ce84e",
+      "historical_path": "outputs\\llama_512\\predictions_llama3_1_8b_cochrane_minimal_few_metric.csv",
+      "historical_sha256": "1b2842ab54e56a5adda0ac78363396636d71d005de8d0d26a853e0bf6a4df78c"
+    },
+    {
+      "dataset": "cochrane",
+      "prompt_type": "iso",
+      "key": "cochrane_iso_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\cochrane_iso_few_metric.md",
+      "prompt_sha256": "dd198b4705c43542bb3c4b5cff7879a0bf39edc059483d29e05074830ae7cc80",
+      "test_path": "data\\cochrane\\cochrane_test.csv",
+      "test_sha256": "164bd07b1f4109b715a38498bf40e824edd1d995de2f84367b763f67a21ce84e",
+      "historical_path": "outputs\\llama_512\\predictions_llama3_1_8b_cochrane_iso_few_metric.csv",
+      "historical_sha256": "1bb3db86cf08a02b3a82862eb0368b6fd4b860de1e8bba59609a7c6c238e8293"
+    },
+    {
+      "dataset": "cochrane",
+      "prompt_type": "iso_examples",
+      "key": "cochrane_iso_examples_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\cochrane_iso_examples_few_metric.md",
+      "prompt_sha256": "6b7bc05ef377a134e8de0253ae6ca90f797ee078ee25ebff2bb093ff5c7028b4",
+      "test_path": "data\\cochrane\\cochrane_test.csv",
+      "test_sha256": "164bd07b1f4109b715a38498bf40e824edd1d995de2f84367b763f67a21ce84e",
+      "historical_path": "outputs\\llama_512\\predictions_llama3_1_8b_cochrane_iso_examples_few_metric.csv",
+      "historical_sha256": "a95ad52fd4f3f1807dd9b5e6b2e1bf9f50723ecc8c6cfec57a94aef40b520f4c"
+    },
+    {
+      "dataset": "plaba",
+      "prompt_type": "minimal",
+      "key": "plaba_minimal_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\plaba_minimal_few_metric.md",
+      "prompt_sha256": "86d597c157ee5f7c58dd8d0af0d6492f888c073205f2dfd32331d4c44410576d",
+      "test_path": "data\\plaba\\plaba_test.csv",
+      "test_sha256": "aecfcf5af437a2c3ec6c0898f04b839a8d92b90c4136f4a3c66b7eaf96a94ebd",
+      "historical_path": "outputs\\llama_512\\predictions_llama3_1_8b_plaba_minimal_few_metric.csv",
+      "historical_sha256": "aea274d588998794735943c7824ba627f0795dea503fbd24834f5126303fa6db"
+    },
+    {
+      "dataset": "plaba",
+      "prompt_type": "iso",
+      "key": "plaba_iso_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\plaba_iso_few_metric.md",
+      "prompt_sha256": "822c7530d2c9f14ad59a6fc0010f549dd8ed352c3dc92828055408725f5d5b34",
+      "test_path": "data\\plaba\\plaba_test.csv",
+      "test_sha256": "aecfcf5af437a2c3ec6c0898f04b839a8d92b90c4136f4a3c66b7eaf96a94ebd",
+      "historical_path": "outputs\\llama_512\\predictions_llama3_1_8b_plaba_iso_few_metric.csv",
+      "historical_sha256": "e9f3c1c5b9b61d55b6c8a1c1a2b837ffb9d05a35dad6319b58ef84d224e55e8f"
+    },
+    {
+      "dataset": "plaba",
+      "prompt_type": "iso_examples",
+      "key": "plaba_iso_examples_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\plaba_iso_examples_few_metric.md",
+      "prompt_sha256": "ffcc1f5ddf85bb2e3228730f7fdef2828c3acf9a6e3dfcd9636e7727b5448a48",
+      "test_path": "data\\plaba\\plaba_test.csv",
+      "test_sha256": "aecfcf5af437a2c3ec6c0898f04b839a8d92b90c4136f4a3c66b7eaf96a94ebd",
+      "historical_path": "outputs\\llama_512\\predictions_llama3_1_8b_plaba_iso_examples_few_metric.csv",
+      "historical_sha256": "4ad9e2bf8e12260c0606500df365529d621f71b74eb35829932ab07f70709b35"
+    },
+    {
+      "dataset": "tsar2025",
+      "prompt_type": "minimal",
+      "key": "tsar2025_minimal_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\tsar2025_minimal_few_metric.md",
+      "prompt_sha256": "803108e503fbb36da366a2cfc329215665703acb4b1deaed8a6919d1d96fcb7b",
+      "test_path": "data\\tsar2025\\tsar2025_test.csv",
+      "test_sha256": "dc081d1947d13f77b0eb5b93a0350bcc9fadf65ebe90a54bb1a3835ac6baa9b1",
+      "historical_path": "outputs\\llama_512\\predictions_llama3_1_8b_tsar2025_minimal_few_metric.csv",
+      "historical_sha256": "086070f813411294a1ce3b610477fc4b3bb8c8f94719b31f3d307d9cddec3d24"
+    },
+    {
+      "dataset": "tsar2025",
+      "prompt_type": "iso",
+      "key": "tsar2025_iso_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\tsar2025_iso_few_metric.md",
+      "prompt_sha256": "c904ce5884857e66a5acc6a9076511fdaaa3290bf3c392c29b2ed0adc52eb583",
+      "test_path": "data\\tsar2025\\tsar2025_test.csv",
+      "test_sha256": "dc081d1947d13f77b0eb5b93a0350bcc9fadf65ebe90a54bb1a3835ac6baa9b1",
+      "historical_path": "outputs\\llama_512\\predictions_llama3_1_8b_tsar2025_iso_few_metric.csv",
+      "historical_sha256": "dce0f4b1f702b63fa6b1e5da6a0e6b676418239d6e56813c6d3f066064e613c8"
+    },
+    {
+      "dataset": "tsar2025",
+      "prompt_type": "iso_examples",
+      "key": "tsar2025_iso_examples_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\tsar2025_iso_examples_few_metric.md",
+      "prompt_sha256": "05fe2fefc5ef75b3cb28ac4edd257110808adbcec9b4d6b11e2459f913c2bcab",
+      "test_path": "data\\tsar2025\\tsar2025_test.csv",
+      "test_sha256": "dc081d1947d13f77b0eb5b93a0350bcc9fadf65ebe90a54bb1a3835ac6baa9b1",
+      "historical_path": "outputs\\llama_512\\predictions_llama3_1_8b_tsar2025_iso_examples_few_metric.csv",
+      "historical_sha256": "f67e0dad71ae4821f9605b8dbb637ee8312c8b4ffb5249f445234cc6c6dc5a05"
+    }
+  ],
+  "options": {
+    "max_new_tokens": 512,
+    "num_ctx": 8192,
+    "temperature": 0.0,
+    "seed": 42,
+    "top_k": 1,
+    "top_p": 1.0,
+    "repeat_penalty": 1.1,
+    "repeat_last_n": 64,
+    "num_gpu": 999,
+    "require_gpu": true,
+    "timeout": 900
+  },
+  "model": "llama3.1:8b",
+  "generation_helper_sha256": "be39ce22a662d7a726760ec8ece8534a85dd1f4ee41ab17420375fabf400c9ff",
+  "prompt_manifest_sha256": "ef46c2172d3edc611a15c8a5e56202bd5787d8329ffbe195ae507dbe7c59c6ec",
+  "context_check_sha256": "40713c8b9beb259f97654552ab01bce3fb3e23d7425a0ce9cb89148b43e12377",
+  "runner_sha256": "a0ff0292fc597a6c7516cecc8156ce5ce05e42366badea04399e98db7133fafd",
+  "runtime": {
+    "version": {
+      "version": "0.40.16"
+    },
+    "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+    "template": "{{- if or .System .Tools }}<|start_header_id|>system<|end_header_id|>\n{{- if .System }}\n\n{{ .System }}\n{{- end }}\n{{- if .Tools }}\n\nCutting Knowledge Date: December 2023\n\nWhen you receive a tool call response, use the output to format an answer to the orginal user question.\n\nYou are a helpful assistant with tool calling capabilities.\n{{- end }}<|eot_id|>\n{{- end }}\n{{- range $i, $_ := .Messages }}\n{{- $last := eq (len (slice $.Messages $i)) 1 }}\n{{- if eq .Role \"user\" }}<|start_header_id|>user<|end_header_id|>\n{{- if and $.Tools $last }}\n\nGiven the following functions, please respond with a JSON for a function call with its proper arguments that best answers the given prompt.\n\nRespond in the format {\"name\": function name, \"parameters\": dictionary of argument name and its value}. Do not use variables.\n\n{{ range $.Tools }}\n{{- . }}\n{{ end }}\nQuestion: {{ .Content }}<|eot_id|>\n{{- else }}\n\n{{ .Content }}<|eot_id|>\n{{- end }}{{ if $last }}<|start_header_id|>assistant<|end_header_id|>\n\n{{ end }}\n{{- else if eq .Role \"assistant\" }}<|start_header_id|>assistant<|end_header_id|>\n{{- if .ToolCalls }}\n{{ range .ToolCalls }}\n{\"name\": \"{{ .Function.Name }}\", \"parameters\": {{ .Function.Arguments }}}{{ end }}\n{{- else }}\n\n{{ .Content }}\n{{- end }}{{ if not $last }}<|eot_id|>{{ end }}\n{{- else if eq .Role \"tool\" }}<|start_header_id|>ipython<|end_header_id|>\n\n{{ .Content }}<|eot_id|>{{ if $last }}<|start_header_id|>assistant<|end_header_id|>\n\n{{ end }}\n{{- end }}\n{{- end }}",
+    "parameters": "stop                           \"<|start_header_id|>\"\nstop                           \"<|end_header_id|>\"\nstop                           \"<|eot_id|>\"",
+    "system": null,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "llama",
+      "families": [
+        "llama"
+      ],
+      "parameter_size": "8.0B",
+      "quantization_level": "Q4_K_M"
+    }
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "tables": 6,
+  "configurations": 90,
+  "numeric_mean_cells_verified": 540,
+  "replacement_metric_rows": 18,
+  "mean_cells_changed_at_display_precision": 106,
+  "unchanged_displayed_metric_cells": [
+    "llama/cochrane/iso_examples/few_metric/FKGL",
+    "llama/plaba/iso_examples/few_metric/FKGL"
+  ],
+  "random_standard_deviations_unchanged": true,
+  "labels_preserved": true,
+  "bold_policy": "best displayed mean; minimum FKGL; maximum others; visible ties retained",
+  "source_supplement_unchanged": true,
+  "source_supplement_path": "C:\\Users\\isegu\\myiso4simplify\\experiments\\final_review_20261126\\latex_validation_refs\\main.tex",
+  "source_supplement_sha256": "eb22394c80adedeaec1f59a5ad982d19e78c4cec5899ed8a9fac27f9a4a08962",
+  "new_results_sha256": "d7de4aea22574be3be4910aa7f5209bee1d435f136de395c0e3a26396ba731fe",
+  "highlights": [
+    {
+      "dataset": "cochrane",
+      "model": "llama",
+      "prompt": "minimal",
+      "strategy": "zero",
+      "metric": "FKGL",
+      "display": "9.73",
+      "bold": true
+    },
+    {
+      "dataset": "cochrane",
+      "model": "llama",
+      "prompt": "minimal",
+      "strategy": "zero",
+      "metric": "FRE",
+      "display": "54.44",
+      "bold": true
+    },
+    {
+      "dataset": "cochrane",
+      "model": "llama",
+      "prompt": "minimal",
+      "strategy": "few_retrieval",
+      "metric": "BERTScore-F1",
+      "display": "87.50",
+      "bold": true
+    },
+    {
+      "dataset": "cochrane",
+      "model": "llama",
+      "prompt": "iso",
+      "strategy": "few_retrieval",
+      "metric": "SARI",
+      "display": "39.05",
+      "bold": true
+    },
+    {
+      "dataset": "cochrane",
+      "model": "llama",
+      "prompt": "iso_examples",
+      "strategy": "few_retrieval",
+      "metric": "BLEU",
+      "display": "13.64",
+      "bold": true
+    },
+    {
+      "dataset": "cochrane",
+      "model": "llama",
+      "prompt": "iso_examples",
+      "strategy": "few_retrieval",
+      "metric": "MeaningBERT",
+      "display": "80.43",
+      "bold": true
+    },
+    {
+      "dataset": "cochrane",
+      "model": "mixtral",
+      "prompt": "minimal",
+      "strategy": "few_random",
+      "metric": "SARI",
+      "display": "39.44",
+      "bold": true
+    },
+    {
+      "dataset": "cochrane",
+      "model": "mixtral",
+      "prompt": "minimal",
+      "strategy": "few_metric",
+      "metric": "BERTScore-F1",
+      "display": "87.39",
+      "bold": true
+    },
+    {
+      "dataset": "cochrane",
+      "model": "mixtral",
+      "prompt": "iso",
+      "strategy": "zero",
+      "metric": "FKGL",
+      "display": "10.42",
+      "bold": true
+    },
+    {
+      "dataset": "cochrane",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "strategy": "zero",
+      "metric": "MeaningBERT",
+      "display": "76.43",
+      "bold": true
+    },
+    {
+      "dataset": "cochrane",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "strategy": "few_metric",
+      "metric": "FRE",
+      "display": "45.48",
+      "bold": true
+    },
+    {
+      "dataset": "cochrane",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "strategy": "few_retrieval",
+      "metric": "BLEU",
+      "display": "12.37",
+      "bold": true
+    },
+    {
+      "dataset": "plaba",
+      "model": "llama",
+      "prompt": "minimal",
+      "strategy": "zero",
+      "metric": "FKGL",
+      "display": "9.28",
+      "bold": true
+    },
+    {
+      "dataset": "plaba",
+      "model": "llama",
+      "prompt": "minimal",
+      "strategy": "zero",
+      "metric": "FRE",
+      "display": "59.08",
+      "bold": true
+    },
+    {
+      "dataset": "plaba",
+      "model": "llama",
+      "prompt": "iso",
+      "strategy": "few_random",
+      "metric": "BERTScore-F1",
+      "display": "88.80",
+      "bold": true
+    },
+    {
+      "dataset": "plaba",
+      "model": "llama",
+      "prompt": "iso_examples",
+      "strategy": "few_retrieval",
+      "metric": "BLEU",
+      "display": "14.85",
+      "bold": true
+    },
+    {
+      "dataset": "plaba",
+      "model": "llama",
+      "prompt": "iso_examples",
+      "strategy": "few_retrieval",
+      "metric": "SARI",
+      "display": "38.97",
+      "bold": true
+    },
+    {
+      "dataset": "plaba",
+      "model": "llama",
+      "prompt": "iso_examples",
+      "strategy": "few_retrieval",
+      "metric": "MeaningBERT",
+      "display": "74.87",
+      "bold": true
+    },
+    {
+      "dataset": "plaba",
+      "model": "mixtral",
+      "prompt": "iso",
+      "strategy": "zero",
+      "metric": "FKGL",
+      "display": "10.72",
+      "bold": true
+    },
+    {
+      "dataset": "plaba",
+      "model": "mixtral",
+      "prompt": "iso",
+      "strategy": "few_random",
+      "metric": "BERTScore-F1",
+      "display": "89.26",
+      "bold": true
+    },
+    {
+      "dataset": "plaba",
+      "model": "mixtral",
+      "prompt": "iso",
+      "strategy": "few_random",
+      "metric": "MeaningBERT",
+      "display": "77.40",
+      "bold": true
+    },
+    {
+      "dataset": "plaba",
+      "model": "mixtral",
+      "prompt": "iso",
+      "strategy": "few_metric",
+      "metric": "FRE",
+      "display": "47.60",
+      "bold": true
+    },
+    {
+      "dataset": "plaba",
+      "model": "mixtral",
+      "prompt": "iso",
+      "strategy": "few_retrieval",
+      "metric": "SARI",
+      "display": "39.39",
+      "bold": true
+    },
+    {
+      "dataset": "plaba",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "strategy": "few_random",
+      "metric": "BLEU",
+      "display": "16.33",
+      "bold": true
+    },
+    {
+      "dataset": "tsar2025",
+      "model": "llama",
+      "prompt": "minimal",
+      "strategy": "one",
+      "metric": "BERTScore-F1",
+      "display": "94.09",
+      "bold": true
+    },
+    {
+      "dataset": "tsar2025",
+      "model": "llama",
+      "prompt": "minimal",
+      "strategy": "few_random",
+      "metric": "SARI",
+      "display": "49.02",
+      "bold": true
+    },
+    {
+      "dataset": "tsar2025",
+      "model": "llama",
+      "prompt": "minimal",
+      "strategy": "few_random",
+      "metric": "BERTScore-F1",
+      "display": "94.09",
+      "bold": true
+    },
+    {
+      "dataset": "tsar2025",
+      "model": "llama",
+      "prompt": "minimal",
+      "strategy": "few_metric",
+      "metric": "FRE",
+      "display": "72.36",
+      "bold": true
+    },
+    {
+      "dataset": "tsar2025",
+      "model": "llama",
+      "prompt": "iso",
+      "strategy": "few_random",
+      "metric": "BLEU",
+      "display": "36.05",
+      "bold": true
+    },
+    {
+      "dataset": "tsar2025",
+      "model": "llama",
+      "prompt": "iso",
+      "strategy": "few_random",
+      "metric": "MeaningBERT",
+      "display": "84.62",
+      "bold": true
+    },
+    {
+      "dataset": "tsar2025",
+      "model": "llama",
+      "prompt": "iso",
+      "strategy": "few_metric",
+      "metric": "FKGL",
+      "display": "6.66",
+      "bold": true
+    },
+    {
+      "dataset": "tsar2025",
+      "model": "mixtral",
+      "prompt": "minimal",
+      "strategy": "few_metric",
+      "metric": "FRE",
+      "display": "68.51",
+      "bold": true
+    },
+    {
+      "dataset": "tsar2025",
+      "model": "mixtral",
+      "prompt": "iso",
+      "strategy": "few_metric",
+      "metric": "FKGL",
+      "display": "7.26",
+      "bold": true
+    },
+    {
+      "dataset": "tsar2025",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "strategy": "zero",
+      "metric": "MeaningBERT",
+      "display": "85.18",
+      "bold": true
+    },
+    {
+      "dataset": "tsar2025",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "strategy": "few_metric",
+      "metric": "BLEU",
+      "display": "36.75",
+      "bold": true
+    },
+    {
+      "dataset": "tsar2025",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "strategy": "few_metric",
+      "metric": "SARI",
+      "display": "50.01",
+      "bold": true
+    },
+    {
+      "dataset": "tsar2025",
+      "model": "mixtral",
+      "prompt": "iso_examples",
+      "strategy": "few_metric",
+      "metric": "BERTScore-F1",
+      "display": "94.44",
+      "bold": true
+    }
+  ],
+  "output_sha256": {
+    "01_cochrane_llama.tex": "43ce2a23d1b6b87823fcb80a9054f3a1df1c4d8278f488948ee0c4ca1a24ba34",
+    "02_cochrane_mixtral.tex": "cca831379a0a98210f40ea1788d05e55b30b4078b82dc4388048724332259e85",
+    "03_plaba_llama.tex": "4bc194b4d467dc1e87e3ad1765abc80b46edc16fb8dfcfcc97d57cd47c3a7e01",
+    "04_plaba_mixtral.tex": "aa15f94284ecdaf1a3fe253f255a3b66e1c73f499f5be8b74de051a733c54465",
+    "05_tsar2025_llama.tex": "7fe501ef15728d45d677bec38c67f49c1b8621b7d2130ad1651fb12a92455ac6",
+    "06_tsar2025_mixtral.tex": "070c70585e6beddd842aba30939958c70eb7e329ac671e940b57bd05d2d27617",
+    "S2_tablas_completas.tex": "5de7ed6c1a33414a076a4bcd82771fed519e476b3d5e7b3e7a61a6b1aebf91b1"
+  },
+  "author_caption_edit": {
+    "removed": "generation-cap note and dagger marker from Cochrane/Mixtral table",
+    "numeric_entries_changed": false,
+    "pending": "Explain 29/125 generation-cap outputs (23.2%) in discussion of Cochrane results; synchronize Concern 4 response."
+  }
+}

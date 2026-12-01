@@ -1,0 +1,271 @@
+model,dataset,prompt,strategy,measure,display
+llama,cochrane,minimal,zero,output_words,182.1
+llama,cochrane,minimal,zero,compression_ratio,0.567
+llama,cochrane,minimal,zero,copy_rate,63.8
+llama,cochrane,minimal,one,output_words,113.7 $\pm$ 18.1
+llama,cochrane,minimal,one,compression_ratio,0.367 $\pm$ 0.057
+llama,cochrane,minimal,one,copy_rate,64.0 $\pm$ 1.0
+llama,cochrane,minimal,few_random,output_words,102.3 $\pm$ 3.9
+llama,cochrane,minimal,few_random,compression_ratio,0.330 $\pm$ 0.015
+llama,cochrane,minimal,few_random,copy_rate,67.3 $\pm$ 1.3
+llama,cochrane,minimal,few_metric,output_words,124.6
+llama,cochrane,minimal,few_metric,compression_ratio,0.401
+llama,cochrane,minimal,few_metric,copy_rate,64.0
+llama,cochrane,minimal,few_retrieval,output_words,127.1
+llama,cochrane,minimal,few_retrieval,compression_ratio,0.409
+llama,cochrane,minimal,few_retrieval,copy_rate,72.5
+llama,cochrane,iso,zero,output_words,171.4
+llama,cochrane,iso,zero,compression_ratio,0.542
+llama,cochrane,iso,zero,copy_rate,74.8
+llama,cochrane,iso,one,output_words,151.0 $\pm$ 15.0
+llama,cochrane,iso,one,compression_ratio,0.480 $\pm$ 0.051
+llama,cochrane,iso,one,copy_rate,75.0 $\pm$ 2.4
+llama,cochrane,iso,few_random,output_words,123.3 $\pm$ 1.7
+llama,cochrane,iso,few_random,compression_ratio,0.391 $\pm$ 0.011
+llama,cochrane,iso,few_random,copy_rate,77.8 $\pm$ 2.2
+llama,cochrane,iso,few_metric,output_words,143.6
+llama,cochrane,iso,few_metric,compression_ratio,0.459
+llama,cochrane,iso,few_metric,copy_rate,76.6
+llama,cochrane,iso,few_retrieval,output_words,149.0
+llama,cochrane,iso,few_retrieval,compression_ratio,0.465
+llama,cochrane,iso,few_retrieval,copy_rate,82.9
+llama,cochrane,iso_examples,zero,output_words,190.1
+llama,cochrane,iso_examples,zero,compression_ratio,0.576
+llama,cochrane,iso_examples,zero,copy_rate,86.1
+llama,cochrane,iso_examples,one,output_words,165.9 $\pm$ 12.0
+llama,cochrane,iso_examples,one,compression_ratio,0.521 $\pm$ 0.039
+llama,cochrane,iso_examples,one,copy_rate,79.7 $\pm$ 0.8
+llama,cochrane,iso_examples,few_random,output_words,149.7 $\pm$ 5.3
+llama,cochrane,iso_examples,few_random,compression_ratio,0.465 $\pm$ 0.014
+llama,cochrane,iso_examples,few_random,copy_rate,85.4 $\pm$ 1.5
+llama,cochrane,iso_examples,few_metric,output_words,162.4
+llama,cochrane,iso_examples,few_metric,compression_ratio,0.511
+llama,cochrane,iso_examples,few_metric,copy_rate,83.6
+llama,cochrane,iso_examples,few_retrieval,output_words,173.1
+llama,cochrane,iso_examples,few_retrieval,compression_ratio,0.550
+llama,cochrane,iso_examples,few_retrieval,copy_rate,89.7
+llama,plaba,minimal,zero,output_words,132.8
+llama,plaba,minimal,zero,compression_ratio,0.649
+llama,plaba,minimal,zero,copy_rate,55.8
+llama,plaba,minimal,one,output_words,133.8 $\pm$ 12.7
+llama,plaba,minimal,one,compression_ratio,0.663 $\pm$ 0.072
+llama,plaba,minimal,one,copy_rate,55.8 $\pm$ 3.8
+llama,plaba,minimal,few_random,output_words,133.8 $\pm$ 7.8
+llama,plaba,minimal,few_random,compression_ratio,0.661 $\pm$ 0.039
+llama,plaba,minimal,few_random,copy_rate,61.2 $\pm$ 0.3
+llama,plaba,minimal,few_metric,output_words,132.8
+llama,plaba,minimal,few_metric,compression_ratio,0.657
+llama,plaba,minimal,few_metric,copy_rate,61.4
+llama,plaba,minimal,few_retrieval,output_words,143.4
+llama,plaba,minimal,few_retrieval,compression_ratio,0.713
+llama,plaba,minimal,few_retrieval,copy_rate,61.9
+llama,plaba,iso,zero,output_words,143.8
+llama,plaba,iso,zero,compression_ratio,0.710
+llama,plaba,iso,zero,copy_rate,64.2
+llama,plaba,iso,one,output_words,149.9 $\pm$ 20.5
+llama,plaba,iso,one,compression_ratio,0.731 $\pm$ 0.100
+llama,plaba,iso,one,copy_rate,63.7 $\pm$ 8.1
+llama,plaba,iso,few_random,output_words,148.2 $\pm$ 8.1
+llama,plaba,iso,few_random,compression_ratio,0.719 $\pm$ 0.036
+llama,plaba,iso,few_random,copy_rate,67.7 $\pm$ 2.2
+llama,plaba,iso,few_metric,output_words,149.2
+llama,plaba,iso,few_metric,compression_ratio,0.724
+llama,plaba,iso,few_metric,copy_rate,66.4
+llama,plaba,iso,few_retrieval,output_words,163.7
+llama,plaba,iso,few_retrieval,compression_ratio,0.795
+llama,plaba,iso,few_retrieval,copy_rate,66.1
+llama,plaba,iso_examples,zero,output_words,141.9
+llama,plaba,iso_examples,zero,compression_ratio,0.687
+llama,plaba,iso_examples,zero,copy_rate,69.2
+llama,plaba,iso_examples,one,output_words,156.0 $\pm$ 8.7
+llama,plaba,iso_examples,one,compression_ratio,0.758 $\pm$ 0.045
+llama,plaba,iso_examples,one,copy_rate,65.8 $\pm$ 8.1
+llama,plaba,iso_examples,few_random,output_words,152.5 $\pm$ 5.7
+llama,plaba,iso_examples,few_random,compression_ratio,0.743 $\pm$ 0.024
+llama,plaba,iso_examples,few_random,copy_rate,69.2 $\pm$ 3.9
+llama,plaba,iso_examples,few_metric,output_words,147.4
+llama,plaba,iso_examples,few_metric,compression_ratio,0.713
+llama,plaba,iso_examples,few_metric,copy_rate,68.1
+llama,plaba,iso_examples,few_retrieval,output_words,157.1
+llama,plaba,iso_examples,few_retrieval,compression_ratio,0.769
+llama,plaba,iso_examples,few_retrieval,copy_rate,72.1
+llama,tsar2025,minimal,zero,output_words,65.8
+llama,tsar2025,minimal,zero,compression_ratio,0.754
+llama,tsar2025,minimal,zero,copy_rate,68.7
+llama,tsar2025,minimal,one,output_words,69.1 $\pm$ 2.0
+llama,tsar2025,minimal,one,compression_ratio,0.792 $\pm$ 0.023
+llama,tsar2025,minimal,one,copy_rate,71.0 $\pm$ 0.5
+llama,tsar2025,minimal,few_random,output_words,73.0 $\pm$ 2.4
+llama,tsar2025,minimal,few_random,compression_ratio,0.835 $\pm$ 0.029
+llama,tsar2025,minimal,few_random,copy_rate,69.7 $\pm$ 1.2
+llama,tsar2025,minimal,few_metric,output_words,72.3
+llama,tsar2025,minimal,few_metric,compression_ratio,0.825
+llama,tsar2025,minimal,few_metric,copy_rate,65.2
+llama,tsar2025,minimal,few_retrieval,output_words,71.6
+llama,tsar2025,minimal,few_retrieval,compression_ratio,0.818
+llama,tsar2025,minimal,few_retrieval,copy_rate,68.6
+llama,tsar2025,iso,zero,output_words,79.1
+llama,tsar2025,iso,zero,compression_ratio,0.933
+llama,tsar2025,iso,zero,copy_rate,67.5
+llama,tsar2025,iso,one,output_words,69.7 $\pm$ 4.2
+llama,tsar2025,iso,one,compression_ratio,0.799 $\pm$ 0.049
+llama,tsar2025,iso,one,copy_rate,73.6 $\pm$ 2.6
+llama,tsar2025,iso,few_random,output_words,72.0 $\pm$ 2.4
+llama,tsar2025,iso,few_random,compression_ratio,0.824 $\pm$ 0.027
+llama,tsar2025,iso,few_random,copy_rate,74.2 $\pm$ 2.3
+llama,tsar2025,iso,few_metric,output_words,68.4
+llama,tsar2025,iso,few_metric,compression_ratio,0.782
+llama,tsar2025,iso,few_metric,copy_rate,68.6
+llama,tsar2025,iso,few_retrieval,output_words,68.6
+llama,tsar2025,iso,few_retrieval,compression_ratio,0.788
+llama,tsar2025,iso,few_retrieval,copy_rate,72.8
+llama,tsar2025,iso_examples,zero,output_words,69.1
+llama,tsar2025,iso_examples,zero,compression_ratio,0.789
+llama,tsar2025,iso_examples,zero,copy_rate,75.4
+llama,tsar2025,iso_examples,one,output_words,69.1 $\pm$ 3.3
+llama,tsar2025,iso_examples,one,compression_ratio,0.791 $\pm$ 0.038
+llama,tsar2025,iso_examples,one,copy_rate,75.3 $\pm$ 1.5
+llama,tsar2025,iso_examples,few_random,output_words,75.7 $\pm$ 3.8
+llama,tsar2025,iso_examples,few_random,compression_ratio,0.865 $\pm$ 0.040
+llama,tsar2025,iso_examples,few_random,copy_rate,73.8 $\pm$ 1.5
+llama,tsar2025,iso_examples,few_metric,output_words,72.1
+llama,tsar2025,iso_examples,few_metric,compression_ratio,0.834
+llama,tsar2025,iso_examples,few_metric,copy_rate,67.3
+llama,tsar2025,iso_examples,few_retrieval,output_words,72.8
+llama,tsar2025,iso_examples,few_retrieval,compression_ratio,0.829
+llama,tsar2025,iso_examples,few_retrieval,copy_rate,70.7
+mixtral,cochrane,minimal,zero,output_words,197.4
+mixtral,cochrane,minimal,zero,compression_ratio,0.623
+mixtral,cochrane,minimal,zero,copy_rate,79.5
+mixtral,cochrane,minimal,one,output_words,175.0 $\pm$ 8.6
+mixtral,cochrane,minimal,one,compression_ratio,0.555 $\pm$ 0.023
+mixtral,cochrane,minimal,one,copy_rate,79.0 $\pm$ 1.8
+mixtral,cochrane,minimal,few_random,output_words,169.4 $\pm$ 5.2
+mixtral,cochrane,minimal,few_random,compression_ratio,0.540 $\pm$ 0.007
+mixtral,cochrane,minimal,few_random,copy_rate,81.1 $\pm$ 1.3
+mixtral,cochrane,minimal,few_metric,output_words,164.3
+mixtral,cochrane,minimal,few_metric,compression_ratio,0.531
+mixtral,cochrane,minimal,few_metric,copy_rate,78.5
+mixtral,cochrane,minimal,few_retrieval,output_words,172.6
+mixtral,cochrane,minimal,few_retrieval,compression_ratio,0.547
+mixtral,cochrane,minimal,few_retrieval,copy_rate,84.2
+mixtral,cochrane,iso,zero,output_words,172.5
+mixtral,cochrane,iso,zero,compression_ratio,0.549
+mixtral,cochrane,iso,zero,copy_rate,81.6
+mixtral,cochrane,iso,one,output_words,171.7 $\pm$ 9.9
+mixtral,cochrane,iso,one,compression_ratio,0.549 $\pm$ 0.027
+mixtral,cochrane,iso,one,copy_rate,80.1 $\pm$ 2.0
+mixtral,cochrane,iso,few_random,output_words,162.1 $\pm$ 9.3
+mixtral,cochrane,iso,few_random,compression_ratio,0.513 $\pm$ 0.020
+mixtral,cochrane,iso,few_random,copy_rate,82.3 $\pm$ 2.2
+mixtral,cochrane,iso,few_metric,output_words,171.7
+mixtral,cochrane,iso,few_metric,compression_ratio,0.549
+mixtral,cochrane,iso,few_metric,copy_rate,80.5
+mixtral,cochrane,iso,few_retrieval,output_words,162.1
+mixtral,cochrane,iso,few_retrieval,compression_ratio,0.518
+mixtral,cochrane,iso,few_retrieval,copy_rate,85.5
+mixtral,cochrane,iso_examples,zero,output_words,192.6
+mixtral,cochrane,iso_examples,zero,compression_ratio,0.612
+mixtral,cochrane,iso_examples,zero,copy_rate,84.5
+mixtral,cochrane,iso_examples,one,output_words,186.3 $\pm$ 10.0
+mixtral,cochrane,iso_examples,one,compression_ratio,0.602 $\pm$ 0.032
+mixtral,cochrane,iso_examples,one,copy_rate,83.1 $\pm$ 0.3
+mixtral,cochrane,iso_examples,few_random,output_words,177.4 $\pm$ 2.2
+mixtral,cochrane,iso_examples,few_random,compression_ratio,0.562 $\pm$ 0.013
+mixtral,cochrane,iso_examples,few_random,copy_rate,84.5 $\pm$ 2.2
+mixtral,cochrane,iso_examples,few_metric,output_words,175.6
+mixtral,cochrane,iso_examples,few_metric,compression_ratio,0.558
+mixtral,cochrane,iso_examples,few_metric,copy_rate,82.7
+mixtral,cochrane,iso_examples,few_retrieval,output_words,179.1
+mixtral,cochrane,iso_examples,few_retrieval,compression_ratio,0.566
+mixtral,cochrane,iso_examples,few_retrieval,copy_rate,86.1
+mixtral,plaba,minimal,zero,output_words,157.6
+mixtral,plaba,minimal,zero,compression_ratio,0.782
+mixtral,plaba,minimal,zero,copy_rate,70.1
+mixtral,plaba,minimal,one,output_words,151.8 $\pm$ 14.2
+mixtral,plaba,minimal,one,compression_ratio,0.746 $\pm$ 0.064
+mixtral,plaba,minimal,one,copy_rate,70.5 $\pm$ 1.0
+mixtral,plaba,minimal,few_random,output_words,158.2 $\pm$ 5.7
+mixtral,plaba,minimal,few_random,compression_ratio,0.773 $\pm$ 0.025
+mixtral,plaba,minimal,few_random,copy_rate,72.6 $\pm$ 1.3
+mixtral,plaba,minimal,few_metric,output_words,156.0
+mixtral,plaba,minimal,few_metric,compression_ratio,0.781
+mixtral,plaba,minimal,few_metric,copy_rate,71.3
+mixtral,plaba,minimal,few_retrieval,output_words,158.5
+mixtral,plaba,minimal,few_retrieval,compression_ratio,0.774
+mixtral,plaba,minimal,few_retrieval,copy_rate,72.3
+mixtral,plaba,iso,zero,output_words,126.9
+mixtral,plaba,iso,zero,compression_ratio,0.632
+mixtral,plaba,iso,zero,copy_rate,70.2
+mixtral,plaba,iso,one,output_words,153.9 $\pm$ 17.5
+mixtral,plaba,iso,one,compression_ratio,0.750 $\pm$ 0.083
+mixtral,plaba,iso,one,copy_rate,72.5 $\pm$ 1.8
+mixtral,plaba,iso,few_random,output_words,163.1 $\pm$ 8.1
+mixtral,plaba,iso,few_random,compression_ratio,0.794 $\pm$ 0.036
+mixtral,plaba,iso,few_random,copy_rate,75.2 $\pm$ 1.9
+mixtral,plaba,iso,few_metric,output_words,146.7
+mixtral,plaba,iso,few_metric,compression_ratio,0.723
+mixtral,plaba,iso,few_metric,copy_rate,71.8
+mixtral,plaba,iso,few_retrieval,output_words,161.2
+mixtral,plaba,iso,few_retrieval,compression_ratio,0.787
+mixtral,plaba,iso,few_retrieval,copy_rate,74.5
+mixtral,plaba,iso_examples,zero,output_words,147.8
+mixtral,plaba,iso_examples,zero,compression_ratio,0.728
+mixtral,plaba,iso_examples,zero,copy_rate,74.2
+mixtral,plaba,iso_examples,one,output_words,160.0 $\pm$ 14.4
+mixtral,plaba,iso_examples,one,compression_ratio,0.779 $\pm$ 0.070
+mixtral,plaba,iso_examples,one,copy_rate,73.7 $\pm$ 1.7
+mixtral,plaba,iso_examples,few_random,output_words,160.7 $\pm$ 4.5
+mixtral,plaba,iso_examples,few_random,compression_ratio,0.779 $\pm$ 0.017
+mixtral,plaba,iso_examples,few_random,copy_rate,75.8 $\pm$ 1.5
+mixtral,plaba,iso_examples,few_metric,output_words,165.0
+mixtral,plaba,iso_examples,few_metric,compression_ratio,0.805
+mixtral,plaba,iso_examples,few_metric,copy_rate,73.4
+mixtral,plaba,iso_examples,few_retrieval,output_words,162.5
+mixtral,plaba,iso_examples,few_retrieval,compression_ratio,0.791
+mixtral,plaba,iso_examples,few_retrieval,copy_rate,73.9
+mixtral,tsar2025,minimal,zero,output_words,70.1
+mixtral,tsar2025,minimal,zero,compression_ratio,0.801
+mixtral,tsar2025,minimal,zero,copy_rate,68.4
+mixtral,tsar2025,minimal,one,output_words,76.3 $\pm$ 4.6
+mixtral,tsar2025,minimal,one,compression_ratio,0.876 $\pm$ 0.054
+mixtral,tsar2025,minimal,one,copy_rate,68.6 $\pm$ 1.3
+mixtral,tsar2025,minimal,few_random,output_words,79.4 $\pm$ 4.0
+mixtral,tsar2025,minimal,few_random,compression_ratio,0.910 $\pm$ 0.047
+mixtral,tsar2025,minimal,few_random,copy_rate,68.4 $\pm$ 1.0
+mixtral,tsar2025,minimal,few_metric,output_words,80.8
+mixtral,tsar2025,minimal,few_metric,compression_ratio,0.947
+mixtral,tsar2025,minimal,few_metric,copy_rate,66.8
+mixtral,tsar2025,minimal,few_retrieval,output_words,79.2
+mixtral,tsar2025,minimal,few_retrieval,compression_ratio,0.911
+mixtral,tsar2025,minimal,few_retrieval,copy_rate,68.2
+mixtral,tsar2025,iso,zero,output_words,65.5
+mixtral,tsar2025,iso,zero,compression_ratio,0.742
+mixtral,tsar2025,iso,zero,copy_rate,64.9
+mixtral,tsar2025,iso,one,output_words,68.6 $\pm$ 1.7
+mixtral,tsar2025,iso,one,compression_ratio,0.785 $\pm$ 0.016
+mixtral,tsar2025,iso,one,copy_rate,68.2 $\pm$ 1.0
+mixtral,tsar2025,iso,few_random,output_words,70.2 $\pm$ 2.6
+mixtral,tsar2025,iso,few_random,compression_ratio,0.803 $\pm$ 0.027
+mixtral,tsar2025,iso,few_random,copy_rate,69.4 $\pm$ 0.2
+mixtral,tsar2025,iso,few_metric,output_words,67.9
+mixtral,tsar2025,iso,few_metric,compression_ratio,0.782
+mixtral,tsar2025,iso,few_metric,copy_rate,65.8
+mixtral,tsar2025,iso,few_retrieval,output_words,74.1
+mixtral,tsar2025,iso,few_retrieval,compression_ratio,0.843
+mixtral,tsar2025,iso,few_retrieval,copy_rate,69.8
+mixtral,tsar2025,iso_examples,zero,output_words,70.0
+mixtral,tsar2025,iso_examples,zero,compression_ratio,0.792
+mixtral,tsar2025,iso_examples,zero,copy_rate,73.6
+mixtral,tsar2025,iso_examples,one,output_words,70.6 $\pm$ 1.7
+mixtral,tsar2025,iso_examples,one,compression_ratio,0.803 $\pm$ 0.021
+mixtral,tsar2025,iso_examples,one,copy_rate,73.5 $\pm$ 1.4
+mixtral,tsar2025,iso_examples,few_random,output_words,71.0 $\pm$ 2.2
+mixtral,tsar2025,iso_examples,few_random,compression_ratio,0.808 $\pm$ 0.024
+mixtral,tsar2025,iso_examples,few_random,copy_rate,73.6 $\pm$ 0.4
+mixtral,tsar2025,iso_examples,few_metric,output_words,73.2
+mixtral,tsar2025,iso_examples,few_metric,compression_ratio,0.832
+mixtral,tsar2025,iso_examples,few_metric,copy_rate,73.0
+mixtral,tsar2025,iso_examples,few_retrieval,output_words,72.2
+mixtral,tsar2025,iso_examples,few_retrieval,compression_ratio,0.823
+mixtral,tsar2025,iso_examples,few_retrieval,copy_rate,73.4

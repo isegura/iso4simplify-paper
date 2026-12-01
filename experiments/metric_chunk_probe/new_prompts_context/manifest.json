@@ -1,0 +1,159 @@
+{
+  "variant": "Notebook score + retrieval encoder/chunking + fixed Cochrane context-constrained triple",
+  "prompt_files": 9,
+  "planned_model_runs": 18,
+  "planned_outputs": 2238,
+  "inference_executed": false,
+  "all_original_prompts_unchanged": true,
+  "context_preflight_performed": true,
+  "note": "All 2238 complete inputs fit with 512 output tokens and 64 safety tokens; no inference executed.",
+  "files": [
+    {
+      "dataset": "cochrane",
+      "prompt_type": "minimal",
+      "original_path": "prompts\\cochrane_minimal_few_metric.md",
+      "original_sha256": "2d3b940075def737f32b379c50e286844a7e70e3f521a294c22b4c54357fd154",
+      "new_path": "experiments\\metric_chunk_probe\\new_prompts_context\\cochrane_minimal_few_metric.md",
+      "new_sha256": "b1db82cc4e6626f1b1395eb744df6b08ed58d7570807f5ffe05eb5be7e8f2c76",
+      "selection_path": "experiments\\metric_chunk_probe\\new_prompts_context\\cochrane_selected_examples.csv",
+      "selection_sha256": "cf6199ee2c870a6c9075dcf5b47a34b565c635fb0e6c9e23a1238685342aa58e",
+      "example_ids": [
+        "CD012292",
+        "CD013478",
+        "CD004986"
+      ],
+      "instructions_and_slot_format_verified": true
+    },
+    {
+      "dataset": "cochrane",
+      "prompt_type": "iso",
+      "original_path": "prompts\\cochrane_iso_few_metric.md",
+      "original_sha256": "ff810b79ab1d445d04231636f514c39ef73d3dd25e82475140e6c60513cde9a6",
+      "new_path": "experiments\\metric_chunk_probe\\new_prompts_context\\cochrane_iso_few_metric.md",
+      "new_sha256": "dd198b4705c43542bb3c4b5cff7879a0bf39edc059483d29e05074830ae7cc80",
+      "selection_path": "experiments\\metric_chunk_probe\\new_prompts_context\\cochrane_selected_examples.csv",
+      "selection_sha256": "cf6199ee2c870a6c9075dcf5b47a34b565c635fb0e6c9e23a1238685342aa58e",
+      "example_ids": [
+        "CD012292",
+        "CD013478",
+        "CD004986"
+      ],
+      "instructions_and_slot_format_verified": true
+    },
+    {
+      "dataset": "cochrane",
+      "prompt_type": "iso_examples",
+      "original_path": "prompts\\cochrane_iso_examples_few_metric.md",
+      "original_sha256": "754a972bb29ffb31f5bef64481da460905bdc5e13f9fe34e5f20b38339d57a38",
+      "new_path": "experiments\\metric_chunk_probe\\new_prompts_context\\cochrane_iso_examples_few_metric.md",
+      "new_sha256": "6b7bc05ef377a134e8de0253ae6ca90f797ee078ee25ebff2bb093ff5c7028b4",
+      "selection_path": "experiments\\metric_chunk_probe\\new_prompts_context\\cochrane_selected_examples.csv",
+      "selection_sha256": "cf6199ee2c870a6c9075dcf5b47a34b565c635fb0e6c9e23a1238685342aa58e",
+      "example_ids": [
+        "CD012292",
+        "CD013478",
+        "CD004986"
+      ],
+      "instructions_and_slot_format_verified": true
+    },
+    {
+      "dataset": "plaba",
+      "prompt_type": "minimal",
+      "original_path": "prompts\\plaba_minimal_few_metric.md",
+      "original_sha256": "73ed7f62c1f1763546c4ea74e3d4a75375ddc17114445c7d8104c27f52442930",
+      "new_path": "experiments\\metric_chunk_probe\\new_prompts_context\\plaba_minimal_few_metric.md",
+      "new_sha256": "86d597c157ee5f7c58dd8d0af0d6492f888c073205f2dfd32331d4c44410576d",
+      "selection_path": "experiments\\metric_chunk_probe\\plaba\\selected_examples.csv",
+      "selection_sha256": "67a4ad34b2358f8a00ccd8a6c3822d64f38a5cb752511d85bc842bca73cfcf1c",
+      "example_ids": [
+        "30562208",
+        "31728379",
+        "16733942"
+      ],
+      "instructions_and_slot_format_verified": true
+    },
+    {
+      "dataset": "plaba",
+      "prompt_type": "iso",
+      "original_path": "prompts\\plaba_iso_few_metric.md",
+      "original_sha256": "b605ae43b831f81f9be6d4d0e4b45157f8d07be7eb90e085700d5c900edcafae",
+      "new_path": "experiments\\metric_chunk_probe\\new_prompts_context\\plaba_iso_few_metric.md",
+      "new_sha256": "822c7530d2c9f14ad59a6fc0010f549dd8ed352c3dc92828055408725f5d5b34",
+      "selection_path": "experiments\\metric_chunk_probe\\plaba\\selected_examples.csv",
+      "selection_sha256": "67a4ad34b2358f8a00ccd8a6c3822d64f38a5cb752511d85bc842bca73cfcf1c",
+      "example_ids": [
+        "30562208",
+        "31728379",
+        "16733942"
+      ],
+      "instructions_and_slot_format_verified": true
+    },
+    {
+      "dataset": "plaba",
+      "prompt_type": "iso_examples",
+      "original_path": "prompts\\plaba_iso_examples_few_metric.md",
+      "original_sha256": "8f17f5bb6806909e60560d8ea0f011f01c1904b46f55eddfedd87183c159af76",
+      "new_path": "experiments\\metric_chunk_probe\\new_prompts_context\\plaba_iso_examples_few_metric.md",
+      "new_sha256": "ffcc1f5ddf85bb2e3228730f7fdef2828c3acf9a6e3dfcd9636e7727b5448a48",
+      "selection_path": "experiments\\metric_chunk_probe\\plaba\\selected_examples.csv",
+      "selection_sha256": "67a4ad34b2358f8a00ccd8a6c3822d64f38a5cb752511d85bc842bca73cfcf1c",
+      "example_ids": [
+        "30562208",
+        "31728379",
+        "16733942"
+      ],
+      "instructions_and_slot_format_verified": true
+    },
+    {
+      "dataset": "tsar2025",
+      "prompt_type": "minimal",
+      "original_path": "prompts\\tsar2025_minimal_few_metric.md",
+      "original_sha256": "a790afda5e184ac6316ab14d07d6360309a7ee76b5688cfc3858a857c4e7a7b3",
+      "new_path": "experiments\\metric_chunk_probe\\new_prompts_context\\tsar2025_minimal_few_metric.md",
+      "new_sha256": "803108e503fbb36da366a2cfc329215665703acb4b1deaed8a6919d1d96fcb7b",
+      "selection_path": "experiments\\metric_chunk_probe\\tsar2025\\selected_examples.csv",
+      "selection_sha256": "a7c17626a1ec279c1a4fd297f057cc646006db8464084894812c40e335766577",
+      "example_ids": [
+        "15-a2",
+        "16-a2",
+        "17-a2"
+      ],
+      "instructions_and_slot_format_verified": true
+    },
+    {
+      "dataset": "tsar2025",
+      "prompt_type": "iso",
+      "original_path": "prompts\\tsar2025_iso_few_metric.md",
+      "original_sha256": "2fe042cb8e7d9ca77d1086f8728b421f2ea3b94dd77f688c8d79b93183709e94",
+      "new_path": "experiments\\metric_chunk_probe\\new_prompts_context\\tsar2025_iso_few_metric.md",
+      "new_sha256": "c904ce5884857e66a5acc6a9076511fdaaa3290bf3c392c29b2ed0adc52eb583",
+      "selection_path": "experiments\\metric_chunk_probe\\tsar2025\\selected_examples.csv",
+      "selection_sha256": "a7c17626a1ec279c1a4fd297f057cc646006db8464084894812c40e335766577",
+      "example_ids": [
+        "15-a2",
+        "16-a2",
+        "17-a2"
+      ],
+      "instructions_and_slot_format_verified": true
+    },
+    {
+      "dataset": "tsar2025",
+      "prompt_type": "iso_examples",
+      "original_path": "prompts\\tsar2025_iso_examples_few_metric.md",
+      "original_sha256": "88f9985c13a9fb545d7263044eb29bae89a432eda47f1d6440b480cac562ca4c",
+      "new_path": "experiments\\metric_chunk_probe\\new_prompts_context\\tsar2025_iso_examples_few_metric.md",
+      "new_sha256": "05fe2fefc5ef75b3cb28ac4edd257110808adbcec9b4d6b11e2459f913c2bcab",
+      "selection_path": "experiments\\metric_chunk_probe\\tsar2025\\selected_examples.csv",
+      "selection_sha256": "a7c17626a1ec279c1a4fd297f057cc646006db8464084894812c40e335766577",
+      "example_ids": [
+        "15-a2",
+        "16-a2",
+        "17-a2"
+      ],
+      "instructions_and_slot_format_verified": true
+    }
+  ],
+  "context_check": "context_check_calibrated/result.json",
+  "all_fit_with_512": true,
+  "all_fit_with_512_and_64": true
+}

@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "inputs_checked": 59,
+  "original_code_files_checked": 3,
+  "results_checked": 13,
+  "configurations": 30,
+  "contrasts": 24,
+  "source_groups": 335,
+  "plaba_pairs": 148,
+  "plaba_sources": 110,
+  "plaba_double_reference_sources": 38,
+  "recorded_bootstrap_shape": [
+    10000,
+    24
+  ],
+  "recorded_rejections": {
+    "primary": 0,
+    "secondary": 6
+  },
+  "significance_changes": 0,
+  "validation_scope": "existing bytes, certificates and recorded inventories only; no tests or bootstrap executed",
+  "source_experimental_commit": "6bccd20ebe7a84dacedecda7aaff6b1f472b83d7",
+  "copied_source_sha256": {
+    "experiments/focused_ablation_clustered_20261201/analyze.py": "060893da6950361f133baec4a49129691c82b0037a8998df12aaacebece3db46",
+    "experiments/focused_ablation_clustered_20261201/README.md": "0934e3de43e39e68a0b2dfe7afc40d123a1b3c5ea417d06ce79b8d9e9cba06c5",
+    "experiments/focused_ablation_clustered_20261201/requirements-statistics.txt": "e056485cb8eedd20c04336a3bb246adeae471bb949d6365366aa02b609d6fe57",
+    "experiments/focused_ablation_clustered_20261201/test_analysis.py": "6d91e7016f9943f15d7130a4db55e97908e632c41d953e18ecac96b7ba3c8727",
+    "experiments/focused_ablation_clustered_20261201/results/all_24_contrasts.csv": "bbc3e48e6b1b3ccd3dea84dab8e331bb36430c6aa3677f5c4e76840f98a8e746",
+    "experiments/focused_ablation_clustered_20261201/results/bootstrap_contrasts.npy": "d9d657697f84c6fee5798186a937d41e3e204636a190bee3651fcec4293fa64b",
+    "experiments/focused_ablation_clustered_20261201/results/cell_estimates.csv": "22d36c6c81505b0a66590f47bef8f5a04232623be6208fe026964e3f56810257",
+    "experiments/focused_ablation_clustered_20261201/results/clusters.csv": "d3025c2921d71ede88d181c29a28890b7f53f1e9c5ae21ccb5641c9b88ad52fb",
+    "experiments/focused_ablation_clustered_20261201/results/comparison_previous_vs_clustered.csv": "342de6e0150e5d785472587a1298d9f376e070cea5d84c69803f508ff55345f1",
+    "experiments/focused_ablation_clustered_20261201/results/complete.json": "c509eb90c811fd85b66ef2302f945b4ae4cc31463f48014e1eabe65bc0c11448",
+    "experiments/focused_ablation_clustered_20261201/results/delivery_validation.json": "42308e1dfcc554c07f32579ba62b7070a83ebece203d8489202c720c6b3a8480",
+    "experiments/focused_ablation_clustered_20261201/results/methodology.json": "dd4d5c09e637bde752cad02b0be6d600c78d66b6affeacb9cfd8ea35148d64a3",
+    "experiments/focused_ablation_clustered_20261201/results/REPORT.md": "256642838563d4ffcc4b74496cde190ab622dbd113eec8c95439325cac7fbae1",
+    "experiments/focused_ablation_clustered_20261201/results/S6_primary.tex": "ee18d7d8235e675bc1e3dec27c7fc027c905e690bdcaf09106dbfd429bf701a4",
+    "experiments/focused_ablation_clustered_20261201/results/S6_secondary.tex": "205effe2e11189f1223b522dc7c0552799e60a218a928deeab57580f13391d20",
+    "experiments/focused_ablation_clustered_20261201/results/S6_tables_preview.tex": "c331b208f957a8e768d7f3ddb5a74086db8a7621477da38cdb92ea4981bab55d",
+    "experiments/focused_ablation_clustered_20261201/results/sufficient_statistics.npz": "eb79b88f80629dcea47c419c654baf521c6bb2679eacb76854b1a883de1ab579",
+    "experiments/focused_ablation_clustered_20261201/results/verification.json": "bf80842a10381a8291b0cdcbdd10d56ecb92313b8d5f5fc5e00eefedc2a1cab5"
+  },
+  "no_model_generations": true,
+  "no_metrics_recomputed": true,
+  "no_statistical_reanalysis": true,
+  "local_preparation_only": true
+}

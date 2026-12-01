@@ -1,0 +1,2 @@
+term,order,F_old,df_num,df_denom,p_old,q_bh_old,reject_bh_005_old,F_new,p_new,q_bh_new,reject_bh_005_new,significance_changed,change_F,change_q_bh
+prompt,1,2.466220939477258,2,334,0.0864500970288954,0.0864500970288954,False,3.811626967968295,0.023080222107141096,0.023080222107141096,True,True,1.3454060284910367,-0.0633698749217543

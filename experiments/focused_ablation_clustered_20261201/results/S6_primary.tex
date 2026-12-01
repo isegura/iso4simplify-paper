@@ -1,0 +1,24 @@
+% Standalone replacement statistical table for S6; requires booktabs, longtable, pdflscape.
+\begin{landscape}
+\begingroup\scriptsize\setlength{\tabcolsep}{2.5pt}
+\begin{longtable}{@{}lllrrrrrrrlrrl@{}}
+\caption{Ablated minus full prompt. Pair-weighted SARI means; source-cluster CR1 two-sided t tests and pointwise 95\% paired source-group percentile bootstrap intervals (10,000 draws). BH within the 12-test primary family.}\label{tab:supp_org_primary}\\
+\toprule Model & Data & Prompt & $n$ & $G$ & Abl. & Comp. & $\Delta$ & SE & $t$ & 95\% CI & $p$ & $q$ & Sig. \\ \midrule
+\endfirsthead
+\toprule Model & Data & Prompt & $n$ & $G$ & Abl. & Comp. & $\Delta$ & SE & $t$ & 95\% CI & $p$ & $q$ & Sig. \\ \midrule
+\endhead\bottomrule\endfoot
+Llama & Cochrane & ISO & 125 & 125 & 38.444 & 38.397 & +0.047 & 0.272 & 0.173 & [-0.464, 0.585] & 0.863 & 0.959 & No \\
+Llama & Cochrane & ISO+ex. & 125 & 125 & 38.056 & 38.088 & -0.032 & 0.218 & -0.148 & [-0.449, 0.400] & 0.883 & 0.959 & No \\
+Llama & PLABA & ISO & 148 & 110 & 36.374 & 36.299 & +0.075 & 0.302 & 0.250 & [-0.519, 0.645] & 0.803 & 0.959 & No \\
+Llama & PLABA & ISO+ex. & 148 & 110 & 36.574 & 36.676 & -0.102 & 0.294 & -0.346 & [-0.683, 0.483] & 0.73 & 0.959 & No \\
+Llama & TSAR~2025 & ISO & 100 & 100 & 46.930 & 46.676 & +0.254 & 0.423 & 0.600 & [-0.568, 1.078] & 0.55 & 0.959 & No \\
+Llama & TSAR~2025 & ISO+ex. & 100 & 100 & 47.073 & 47.183 & -0.110 & 0.381 & -0.288 & [-0.850, 0.654] & 0.774 & 0.959 & No \\
+Mixtral & Cochrane & ISO & 125 & 125 & 36.867 & 36.778 & +0.089 & 0.378 & 0.235 & [-0.616, 0.849] & 0.815 & 0.959 & No \\
+Mixtral & Cochrane & ISO+ex. & 125 & 125 & 37.093 & 37.116 & -0.022 & 0.436 & -0.051 & [-0.894, 0.827] & 0.959 & 0.959 & No \\
+Mixtral & PLABA & ISO & 148 & 110 & 35.318 & 35.044 & +0.274 & 0.510 & 0.538 & [-0.728, 1.266] & 0.592 & 0.959 & No \\
+Mixtral & PLABA & ISO+ex. & 148 & 110 & 36.956 & 36.816 & +0.140 & 0.530 & 0.264 & [-0.900, 1.172] & 0.793 & 0.959 & No \\
+Mixtral & TSAR~2025 & ISO & 100 & 100 & 44.211 & 43.983 & +0.227 & 0.612 & 0.371 & [-0.995, 1.409] & 0.711 & 0.959 & No \\
+Mixtral & TSAR~2025 & ISO+ex. & 100 & 100 & 48.272 & 47.503 & +0.769 & 0.535 & 1.436 & [-0.256, 1.824] & 0.154 & 0.959 & No \\
+\end{longtable}
+\endgroup
+\end{landscape}

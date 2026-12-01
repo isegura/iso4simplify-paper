@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Automatic screening indicators for Llama~3.1~8B on PLABA.}
+\label{tab:screening_plaba_llama}
+\begin{tabular}{llrrrr}
+\toprule
+Prompt & Strategy & Preamble & Lists & Acronyms & Endings \\
+\midrule
+Baseline & zero & 0.0 & 15.5 & 45.3 & 2.0 \\
+Baseline & one & 0.2 $\pm$ 0.4 & 2.7 $\pm$ 2.3 & 45.5 $\pm$ 5.2 & 0.5 $\pm$ 0.8 \\
+Baseline & few-random & 0.0 $\pm$ 0.0 & 0.9 $\pm$ 0.4 & 52.0 $\pm$ 2.0 & 0.0 $\pm$ 0.0 \\
+Baseline & few-metric & 0.0 & 0.7 & 54.1 & 0.0 \\
+Baseline & few-retrieval & 0.0 & 1.4 & 57.4 & 0.0 \\
+\midrule
+ISO & zero & 20.9 & 53.4 & 60.1 & 5.4 \\
+ISO & one & 1.8 $\pm$ 2.0 & 14.9 $\pm$ 5.4 & 58.3 $\pm$ 5.6 & 2.5 $\pm$ 2.7 \\
+ISO & few-random & 4.5 $\pm$ 4.0 & 11.0 $\pm$ 1.4 & 60.1 $\pm$ 1.2 & 1.4 $\pm$ 1.4 \\
+ISO & few-metric & 3.4 & 12.2 & 60.1 & 2.7 \\
+ISO & few-retrieval & 5.4 & 7.4 & 61.5 & 3.4 \\
+\midrule
+ISO+examples & zero & 5.4 & 34.5 & 62.8 & 2.0 \\
+ISO+examples & one & 15.8 $\pm$ 12.8 & 19.8 $\pm$ 7.1 & 60.6 $\pm$ 3.7 & 1.6 $\pm$ 0.4 \\
+ISO+examples & few-random & 12.4 $\pm$ 1.4 & 20.0 $\pm$ 3.3 & 62.2 $\pm$ 5.1 & 2.0 $\pm$ 0.7 \\
+ISO+examples & few-metric & 2.0 & 18.2 & 62.2 & 2.0 \\
+ISO+examples & few-retrieval & 14.2 & 12.8 & 66.2 & 2.7 \\
+\bottomrule
+\end{tabular}
+\end{table}

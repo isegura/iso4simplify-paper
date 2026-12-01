@@ -34,7 +34,11 @@ def main():
     for model,dataset,prompt,strategy in itertools.product(['llama','mixtral'],['cochrane','plaba','tsar2025'],LABEL,['zero','one','few_random','few_metric','few_retrieval']):
       for seed in ([42,44,46] if strategy in ['one','few_random'] else ['fixed']):
         name=f"predictions_{'llama3_1_8b' if model=='llama' else 'mixtral_latest'}_{dataset}_{prompt}_{strategy}.csv"
-        if strategy=='few_retrieval':
+        if strategy=='few_metric':
+            current=ROOT/'experiments/metric_chunk_probe'
+            raw=current/f'runs_context/{model}/{dataset}_{prompt}_few_metric.csv'
+            score=current/f'evaluation_six_metrics/{model}/{dataset}_{prompt}_few_metric_items.csv'
+        elif strategy=='few_retrieval':
             base=ROOT/'experiments/reviewer2_concern5/prepared_retrieval_20261102'
             raw=base/'predictions'/model/name
             score=base/f'evaluation/{model}/{dataset}_{prompt}_{strategy}_items.csv'
@@ -85,7 +89,7 @@ def main():
         body='<nav><a href="../index.html">Report index</a></nav><p>Selected diagnostic subset. Existing penalty-1.1 outputs versus saved penalty-1.0 rerun. These selected cases do not estimate full-test-set error frequency.</p>'
         for r in rows:body+='<article><h2>'+esc(r['text_id'])+'</h2>'+table([r],['selection_group','historical_done_reason','new_done_reason','historical_endpoint_label','new_endpoint_label'])+cards(r['original'],[r['reference']],[('Repetition penalty 1.1',r['historical_prediction']),('Repetition penalty 1.0',r['new_prediction'])])+'</article>'
         path=f'diagnostic/{strategy}.html';write(OUT/path,page('Repetition penalty: Mixtral / Cochrane / ISO / '+strategy,body));index.append('<tr><td>Repetition penalty '+strategy+'</td><td>31</td><td colspan="2"><a href="'+path+'">Matched pairs</a></td></tr>')
-    write(OUT/'index.html',page('iso4simplify — saved-output reports','<p>Main study: 162 configurations and 20,142 outputs. Ablation: 12 comparisons and 1,492 pairs. Repetition-penalty diagnostic: 62 pairs. The latter two are separate from main-study totals.</p><input id="search" placeholder="Filter by model, dataset, prompt, strategy or seed" oninput="document.querySelectorAll(\'tbody tr\').forEach(r=>r.hidden=!r.textContent.toLowerCase().includes(this.value.toLowerCase()))"><table><thead><tr><th>Configuration / study</th><th>Outputs or pairs</th><th colspan="2">Reports</th></tr></thead><tbody>'+''.join(index)+'</tbody></table>'))
+    write(OUT/'index.html',page('iso4simplify — saved-output reports','<p><a href="../../error_analysis_revision_20261125/index.html">Selected qualitative reports and evidence</a></p><p>Main study: 162 configurations and 20,142 outputs. Ablation: 12 comparisons and 1,492 pairs. Repetition-penalty diagnostic: 62 pairs. The latter two are separate from main-study totals.</p><input id="search" placeholder="Filter by model, dataset, prompt, strategy or seed" oninput="document.querySelectorAll(\'tbody tr\').forEach(r=>r.hidden=!r.textContent.toLowerCase().includes(this.value.toLowerCase()))"><table><thead><tr><th>Configuration / study</th><th>Outputs or pairs</th><th colspan="2">Reports</th></tr></thead><tbody>'+''.join(index)+'</tbody></table>'))
     # Verify every local HTML link and every generated document structure.
     files=list(OUT.rglob('*.html'));links=0
     for p in files:

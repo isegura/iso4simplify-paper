@@ -1,0 +1,65 @@
+\begin{table}[!htbp]
+\centering
+\caption{Outputs reaching the 512-token generation limit for Mixtral~8x7B.}
+\label{tab:supp_truncation_mixtral_nonzero}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{|l|l|l|c|}
+\hline
+Dataset & Prompt type & Configuration & Truncated outputs / total \\
+\hline
+Cochrane & Baseline & zero & 6/125 \\
+Cochrane & Baseline & one (seed=42) & 1/125 \\
+Cochrane & Baseline & one (seed=44) & 2/125 \\
+Cochrane & Baseline & one (seed=46) & 3/125 \\
+Cochrane & Baseline & few-random (seed=42) & 1/125 \\
+Cochrane & Baseline & few-random (seed=44) & 2/125 \\
+Cochrane & Baseline & few-random (seed=46) & 3/125 \\
+Cochrane & Baseline & few-metric & 4/125 \\
+Cochrane & Baseline & few-retrieval & 2/125 \\
+Cochrane & ISO & zero & 7/125 \\
+Cochrane & ISO & one (seed=42) & 4/125 \\
+Cochrane & ISO & one (seed=44) & 6/125 \\
+Cochrane & ISO & one (seed=46) & 6/125 \\
+Cochrane & ISO & few-random (seed=42) & 5/125 \\
+Cochrane & ISO & few-random (seed=44) & 1/125 \\
+Cochrane & ISO & few-random (seed=46) & 4/125 \\
+Cochrane & ISO & few-metric & 5/125 \\
+Cochrane & ISO & few-retrieval & 3/125 \\
+Cochrane & ISO+examples & zero & 29/125 \\
+Cochrane & ISO+examples & one (seed=42) & 8/125 \\
+Cochrane & ISO+examples & one (seed=44) & 12/125 \\
+Cochrane & ISO+examples & one (seed=46) & 10/125 \\
+Cochrane & ISO+examples & few-random (seed=42) & 12/125 \\
+Cochrane & ISO+examples & few-random (seed=44) & 13/125 \\
+Cochrane & ISO+examples & few-random (seed=46) & 13/125 \\
+Cochrane & ISO+examples & few-metric & 10/125 \\
+Cochrane & ISO+examples & few-retrieval & 13/125 \\
+\hline
+PLABA & Baseline & zero & 1/148 \\
+PLABA & Baseline & one (seed=44) & 3/148 \\
+PLABA & Baseline & one (seed=46) & 1/148 \\
+PLABA & Baseline & few-random (seed=42) & 1/148 \\
+PLABA & Baseline & few-random (seed=46) & 4/148 \\
+PLABA & Baseline & few-metric & 2/148 \\
+PLABA & Baseline & few-retrieval & 1/148 \\
+PLABA & ISO & one (seed=44) & 2/148 \\
+PLABA & ISO & one (seed=46) & 6/148 \\
+PLABA & ISO & few-random (seed=42) & 2/148 \\
+PLABA & ISO & few-random (seed=44) & 4/148 \\
+PLABA & ISO & few-random (seed=46) & 4/148 \\
+PLABA & ISO & few-metric & 1/148 \\
+PLABA & ISO & few-retrieval & 3/148 \\
+PLABA & ISO+examples & zero & 7/148 \\
+PLABA & ISO+examples & one (seed=44) & 8/148 \\
+PLABA & ISO+examples & one (seed=46) & 9/148 \\
+PLABA & ISO+examples & few-random (seed=42) & 2/148 \\
+PLABA & ISO+examples & few-random (seed=44) & 5/148 \\
+PLABA & ISO+examples & few-random (seed=46) & 3/148 \\
+PLABA & ISO+examples & few-metric & 10/148 \\
+PLABA & ISO+examples & few-retrieval & 6/148 \\
+\hline
+Total & -- & -- & 270/10,071 \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Automatic screening indicators for Mixtral~8x7B on PLABA.}
+\label{tab:screening_plaba_mixtral}
+\begin{tabular}{llrrrr}
+\toprule
+Prompt & Strategy & Preamble & Lists & Acronyms & Endings \\
+\midrule
+Baseline & zero & 0.0 & 41.9 & 69.6 & 8.1 \\
+Baseline & one & 0.0 $\pm$ 0.0 & 21.8 $\pm$ 6.4 & 61.5 $\pm$ 0.0 & 12.4 $\pm$ 0.8 \\
+Baseline & few-random & 0.0 $\pm$ 0.0 & 7.7 $\pm$ 3.7 & 61.7 $\pm$ 1.6 & 7.2 $\pm$ 0.8 \\
+Baseline & few-metric & 0.0 & 3.4 & 64.2 & 6.8 \\
+Baseline & few-retrieval & 0.0 & 4.1 & 64.9 & 8.1 \\
+\midrule
+ISO & zero & 0.0 & 46.6 & 65.5 & 17.6 \\
+ISO & one & 0.0 $\pm$ 0.0 & 4.1 $\pm$ 2.0 & 62.4 $\pm$ 4.9 & 9.0 $\pm$ 2.1 \\
+ISO & few-random & 0.0 $\pm$ 0.0 & 2.5 $\pm$ 1.0 & 65.3 $\pm$ 3.8 & 5.4 $\pm$ 1.2 \\
+ISO & few-metric & 0.0 & 4.7 & 62.2 & 10.8 \\
+ISO & few-retrieval & 0.0 & 1.4 & 64.2 & 6.8 \\
+\midrule
+ISO+examples & zero & 0.0 & 18.2 & 62.8 & 16.9 \\
+ISO+examples & one & 0.0 $\pm$ 0.0 & 5.9 $\pm$ 4.1 & 65.3 $\pm$ 1.4 & 12.4 $\pm$ 1.4 \\
+ISO+examples & few-random & 0.0 $\pm$ 0.0 & 2.0 $\pm$ 1.2 & 66.4 $\pm$ 0.8 & 13.5 $\pm$ 2.9 \\
+ISO+examples & few-metric & 0.0 & 4.1 & 69.6 & 13.5 \\
+ISO+examples & few-retrieval & 0.0 & 3.4 & 64.9 & 13.5 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,67 @@
+{
+  "fingerprint": {
+    "inputs": {
+      "experiments\\metric_chunk_probe\\runs_context\\llama\\cochrane_iso_examples_few_metric.jsonl": "200eddcacf52e3f1375ed6fab9634b7451db549550b24ccd1c8366adb9312c38",
+      "data\\cochrane\\cochrane_test.csv": "164bd07b1f4109b715a38498bf40e824edd1d995de2f84367b763f67a21ce84e",
+      "outputs\\llama_512\\predictions_llama3_1_8b_cochrane_iso_examples_few_metric.csv": "a95ad52fd4f3f1807dd9b5e6b2e1bf9f50723ecc8c6cfec57a94aef40b520f4c"
+    },
+    "code": {
+      "experiments\\metric_chunk_probe\\evaluate_six.py": "e8a0fb252023c4eeee10a1b5dba964f8c5713cc8f2146402b596518048a070af",
+      "eval_utils.py": "e9b7c1fa4b21176a69288f192897f84e91c31b503abd757d862baf7b75024447",
+      "focused_metric_runtime.py": "9fcbbb1c18df310c109a76b88474ce2c11a708d950f42e4efcf9222463436fb2",
+      "experiments\\focused_ablation\\metric_sources\\meaningbert_original\\meaningbert_original.py": "0389ccc9664d3ac73371bb73cba209c34fa94e309bf79ef64cde64cc65710fda",
+      "standard_sari_module": "c13a0034a2bfd2f041c418bca1bde6401405bd8f6806947f86ce8a4e37d21486"
+    },
+    "versions": {
+      "numpy": "2.4.3",
+      "pandas": "3.0.1",
+      "sacrebleu": "2.6.0",
+      "evaluate": "0.4.6",
+      "bert-score": "0.3.13",
+      "textstat": "0.7.13",
+      "transformers": "5.3.0",
+      "torch": "2.10.0"
+    },
+    "meaningbert": {
+      "source": "C:\\Users\\isegu\\.cache\\huggingface\\modules\\evaluate_modules\\metrics\\davebulaval--meaningbert\\afc23632d5e621cfec96e5622320f97638c3fb9f1f8a04b3566a0bca4ab6261e\\meaningbert.py",
+      "copied_to": "experiments\\focused_ablation\\metric_sources\\meaningbert_original\\meaningbert_original.py",
+      "sha256": "0389ccc9664d3ac73371bb73cba209c34fa94e309bf79ef64cde64cc65710fda",
+      "note": "Existing earlier cached implementation. No modifications. Loads root davebulaval/MeaningBERT checkpoint; CPU implementation. Historical identity must be checked against saved scores.",
+      "model_repository": "davebulaval/MeaningBERT",
+      "model_revision": "f40ff1edfdf9f6a6121eb5701b8557426a268495",
+      "model_config_sha256": "c5d5f6687a64ff244a777fce626fa38b39b5b5f8c5a93c8fe72af84bbbe9a5f0",
+      "model_weights_sha256": "3e3c6ccb5e086f30da9f25a21c1b3df3933b0cc0e3ba34967561fde14b68b78e"
+    },
+    "bertscore_model": "roberta-large",
+    "bert_score_rescale_with_baseline": false,
+    "bertscore_device": "cpu"
+  },
+  "items_sha256": "fe481b5914b6b83fe5250c50add5c8d5af0c87920026fea846c65690be7a7c1d",
+  "summary": {
+    "dataset": "cochrane",
+    "prompt_type": "iso_examples",
+    "items": 125,
+    "identical_outputs": 0,
+    "old_capped": 1,
+    "new_capped": 1,
+    "old_SARI": 38.98104,
+    "new_SARI": 38.85703999999999,
+    "delta_SARI": -0.12400000000000944,
+    "old_BLEU": 10.695501071914634,
+    "new_BLEU": 11.50377959630465,
+    "delta_BLEU": 0.8082785243900155,
+    "old_BERTScore-F1": 0.8700312,
+    "new_BERTScore-F1": 0.8693264,
+    "delta_BERTScore-F1": -0.0007047999999999499,
+    "old_MeaningBERT": 76.16856,
+    "new_MeaningBERT": 76.7708,
+    "delta_MeaningBERT": 0.6022399999999948,
+    "old_FKGL": 11.23776,
+    "new_FKGL": 11.23704,
+    "delta_FKGL": -0.0007199999999993878,
+    "old_FRE": 42.63208,
+    "new_FRE": 42.8948,
+    "delta_FRE": 0.2627199999999945
+  },
+  "seconds": 295.351275799796
+}

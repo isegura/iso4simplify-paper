@@ -1,0 +1,66 @@
+{
+  "dataset": "tsar2025",
+  "training_rows": 40,
+  "scored_candidates": 10,
+  "selected_ids": [
+    "15-a2",
+    "16-a2",
+    "17-a2"
+  ],
+  "comparisons": [
+    {
+      "prompt": "tsar2025_iso_examples_few_metric.md",
+      "exact_pair_overlap": 2,
+      "source_overlap": 2,
+      "same_order": false,
+      "historical_ids": [
+        "11-b1",
+        "16-a2",
+        "15-a2"
+      ]
+    },
+    {
+      "prompt": "tsar2025_iso_few_metric.md",
+      "exact_pair_overlap": 2,
+      "source_overlap": 2,
+      "same_order": false,
+      "historical_ids": [
+        "11-b1",
+        "16-a2",
+        "15-a2"
+      ]
+    },
+    {
+      "prompt": "tsar2025_minimal_few_metric.md",
+      "exact_pair_overlap": 2,
+      "source_overlap": 2,
+      "same_order": false,
+      "historical_ids": [
+        "11-b1",
+        "16-a2",
+        "15-a2"
+      ]
+    }
+  ],
+  "notebook_sha256": "694f72fdfd4e102973d882ad99f58335ef70e708076654517e0f8972c2cd0cff",
+  "training_sha256": "60a3a531c2834ad799033f4dcd8e28c57b7fec86cd9af055a79dd9c9c8a5f32b",
+  "prompt_sha256": {
+    "C:\\Users\\isegu\\myiso4simplify\\prompts\\tsar2025_iso_examples_few_metric.md": "88f9985c13a9fb545d7263044eb29bae89a432eda47f1d6440b480cac562ca4c",
+    "C:\\Users\\isegu\\myiso4simplify\\prompts\\tsar2025_iso_few_metric.md": "2fe042cb8e7d9ca77d1086f8728b421f2ea3b94dd77f688c8d79b93183709e94",
+    "C:\\Users\\isegu\\myiso4simplify\\prompts\\tsar2025_minimal_few_metric.md": "a790afda5e184ac6316ab14d07d6360309a7ee76b5688cfc3858a857c4e7a7b3"
+  },
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "chunking": "Exact retrieval_engine.encode_full_sources; 224-token chunks; token-weighted unit vectors",
+  "retrieval_engine_sha256": "2f756242ce458080411f55c4489d7451ed75d5a77a8d0ed5c8ea3c8f8242270c",
+  "packages": {
+    "numpy": "2.4.3",
+    "pandas": "3.0.1",
+    "textstat": "0.7.13",
+    "sentence-transformers": "5.3.0",
+    "scikit-learn": "1.8.0",
+    "torch": "2.10.0"
+  },
+  "prompts_unchanged": true,
+  "note": "Exploratory modified selector, not historical replication; notebook functions executed unchanged with encode adapter."
+}

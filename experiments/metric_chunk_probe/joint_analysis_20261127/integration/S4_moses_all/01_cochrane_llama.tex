@@ -1,0 +1,29 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Output characteristics for Llama~3.1~8B on Cochrane.}
+\label{tab:descriptors_cochrane_llama}
+\begin{tabular}{llrrr}
+\toprule
+Prompt & Strategy & Words & Compression & Lexical overlap (\%) \\
+\midrule
+Baseline & zero & 182.1 & 0.567 & 63.8 \\
+Baseline & one & 113.7 $\pm$ 18.1 & 0.367 $\pm$ 0.057 & 64.0 $\pm$ 1.0 \\
+Baseline & few-random & 102.3 $\pm$ 3.9 & 0.330 $\pm$ 0.015 & 67.3 $\pm$ 1.3 \\
+Baseline & few-metric & 124.6 & 0.401 & 64.0 \\
+Baseline & few-retrieval & 127.1 & 0.409 & 72.5 \\
+\midrule
+ISO & zero & 171.4 & 0.542 & 74.8 \\
+ISO & one & 151.0 $\pm$ 15.0 & 0.480 $\pm$ 0.051 & 75.0 $\pm$ 2.4 \\
+ISO & few-random & 123.3 $\pm$ 1.7 & 0.391 $\pm$ 0.011 & 77.8 $\pm$ 2.2 \\
+ISO & few-metric & 143.6 & 0.459 & 76.6 \\
+ISO & few-retrieval & 149.0 & 0.465 & 82.9 \\
+\midrule
+ISO+examples & zero & 190.1 & 0.576 & 86.1 \\
+ISO+examples & one & 165.9 $\pm$ 12.0 & 0.521 $\pm$ 0.039 & 79.7 $\pm$ 0.8 \\
+ISO+examples & few-random & 149.7 $\pm$ 5.3 & 0.465 $\pm$ 0.014 & 85.4 $\pm$ 1.5 \\
+ISO+examples & few-metric & 162.4 & 0.511 & 83.6 \\
+ISO+examples & few-retrieval & 173.1 & 0.550 & 89.7 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Automatic screening indicators for Mixtral~8x7B on TSAR~2025.}
+\label{tab:screening_tsar2025_mixtral}
+\begin{tabular}{llrrrr}
+\toprule
+Prompt & Strategy & Preamble & Lists & Acronyms & Endings \\
+\midrule
+Baseline & zero & 2.0 & 5.0 & 13.0 & 12.0 \\
+Baseline & one & 0.3 $\pm$ 0.6 & 2.3 $\pm$ 2.5 & 14.7 $\pm$ 1.2 & 7.0 $\pm$ 1.7 \\
+Baseline & few-random & 0.3 $\pm$ 0.6 & 3.3 $\pm$ 0.6 & 14.7 $\pm$ 0.6 & 13.3 $\pm$ 1.5 \\
+Baseline & few-metric & 0.0 & 4.0 & 14.0 & 17.0 \\
+Baseline & few-retrieval & 1.0 & 5.0 & 13.0 & 12.0 \\
+\midrule
+ISO & zero & 0.0 & 15.0 & 16.0 & 6.0 \\
+ISO & one & 0.0 $\pm$ 0.0 & 2.0 $\pm$ 1.7 & 14.0 $\pm$ 0.0 & 7.7 $\pm$ 0.6 \\
+ISO & few-random & 0.0 $\pm$ 0.0 & 1.0 $\pm$ 1.0 & 14.3 $\pm$ 2.1 & 7.3 $\pm$ 2.1 \\
+ISO & few-metric & 0.0 & 1.0 & 15.0 & 13.0 \\
+ISO & few-retrieval & 0.0 & 2.0 & 13.0 & 4.0 \\
+\midrule
+ISO+examples & zero & 0.0 & 2.0 & 17.0 & 4.0 \\
+ISO+examples & one & 0.0 $\pm$ 0.0 & 2.0 $\pm$ 0.0 & 14.3 $\pm$ 0.6 & 5.0 $\pm$ 2.0 \\
+ISO+examples & few-random & 0.0 $\pm$ 0.0 & 3.7 $\pm$ 1.5 & 14.0 $\pm$ 1.0 & 8.0 $\pm$ 2.6 \\
+ISO+examples & few-metric & 0.0 & 2.0 & 14.0 & 4.0 \\
+ISO+examples & few-retrieval & 0.0 & 3.0 & 14.0 & 5.0 \\
+\bottomrule
+\end{tabular}
+\end{table}

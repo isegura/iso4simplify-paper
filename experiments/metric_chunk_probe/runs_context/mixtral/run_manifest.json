@@ -1,0 +1,140 @@
+{
+  "jobs": [
+    {
+      "dataset": "cochrane",
+      "prompt_type": "minimal",
+      "key": "cochrane_minimal_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\cochrane_minimal_few_metric.md",
+      "prompt_sha256": "b1db82cc4e6626f1b1395eb744df6b08ed58d7570807f5ffe05eb5be7e8f2c76",
+      "test_path": "data\\cochrane\\cochrane_test.csv",
+      "test_sha256": "164bd07b1f4109b715a38498bf40e824edd1d995de2f84367b763f67a21ce84e",
+      "historical_path": "outputs\\mixtral_512\\predictions_mixtral_latest_cochrane_minimal_few_metric.csv",
+      "historical_sha256": "5f00f0efd051243b84ea1da1cd4ec91395cb7aab7b6696e5a9555626a3c1760c"
+    },
+    {
+      "dataset": "cochrane",
+      "prompt_type": "iso",
+      "key": "cochrane_iso_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\cochrane_iso_few_metric.md",
+      "prompt_sha256": "dd198b4705c43542bb3c4b5cff7879a0bf39edc059483d29e05074830ae7cc80",
+      "test_path": "data\\cochrane\\cochrane_test.csv",
+      "test_sha256": "164bd07b1f4109b715a38498bf40e824edd1d995de2f84367b763f67a21ce84e",
+      "historical_path": "outputs\\mixtral_512\\predictions_mixtral_latest_cochrane_iso_few_metric.csv",
+      "historical_sha256": "9868e2a15149f51c55edc2167a9649f1532cbdb6696714950f4e2124fd908a05"
+    },
+    {
+      "dataset": "cochrane",
+      "prompt_type": "iso_examples",
+      "key": "cochrane_iso_examples_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\cochrane_iso_examples_few_metric.md",
+      "prompt_sha256": "6b7bc05ef377a134e8de0253ae6ca90f797ee078ee25ebff2bb093ff5c7028b4",
+      "test_path": "data\\cochrane\\cochrane_test.csv",
+      "test_sha256": "164bd07b1f4109b715a38498bf40e824edd1d995de2f84367b763f67a21ce84e",
+      "historical_path": "outputs\\mixtral_512\\predictions_mixtral_latest_cochrane_iso_examples_few_metric.csv",
+      "historical_sha256": "06e48085b5a7a8e25c0a0ed18cff05796d6e9069c3dbe3b6c3a4ac3428aeda16"
+    },
+    {
+      "dataset": "plaba",
+      "prompt_type": "minimal",
+      "key": "plaba_minimal_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\plaba_minimal_few_metric.md",
+      "prompt_sha256": "86d597c157ee5f7c58dd8d0af0d6492f888c073205f2dfd32331d4c44410576d",
+      "test_path": "data\\plaba\\plaba_test.csv",
+      "test_sha256": "aecfcf5af437a2c3ec6c0898f04b839a8d92b90c4136f4a3c66b7eaf96a94ebd",
+      "historical_path": "outputs\\mixtral_512\\predictions_mixtral_latest_plaba_minimal_few_metric.csv",
+      "historical_sha256": "0f87a158aff7b939d3bd7575a924f18672964b1f65257afc796266cf18e07b22"
+    },
+    {
+      "dataset": "plaba",
+      "prompt_type": "iso",
+      "key": "plaba_iso_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\plaba_iso_few_metric.md",
+      "prompt_sha256": "822c7530d2c9f14ad59a6fc0010f549dd8ed352c3dc92828055408725f5d5b34",
+      "test_path": "data\\plaba\\plaba_test.csv",
+      "test_sha256": "aecfcf5af437a2c3ec6c0898f04b839a8d92b90c4136f4a3c66b7eaf96a94ebd",
+      "historical_path": "outputs\\mixtral_512\\predictions_mixtral_latest_plaba_iso_few_metric.csv",
+      "historical_sha256": "7855ab6032a8c362c3195c63df287f88951a81e6ca51ea48cd6f0fe03f889d33"
+    },
+    {
+      "dataset": "plaba",
+      "prompt_type": "iso_examples",
+      "key": "plaba_iso_examples_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\plaba_iso_examples_few_metric.md",
+      "prompt_sha256": "ffcc1f5ddf85bb2e3228730f7fdef2828c3acf9a6e3dfcd9636e7727b5448a48",
+      "test_path": "data\\plaba\\plaba_test.csv",
+      "test_sha256": "aecfcf5af437a2c3ec6c0898f04b839a8d92b90c4136f4a3c66b7eaf96a94ebd",
+      "historical_path": "outputs\\mixtral_512\\predictions_mixtral_latest_plaba_iso_examples_few_metric.csv",
+      "historical_sha256": "eebba701164d92c885e3ba6a7408a338b00826829f3cd4fa9283aeaecd12633d"
+    },
+    {
+      "dataset": "tsar2025",
+      "prompt_type": "minimal",
+      "key": "tsar2025_minimal_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\tsar2025_minimal_few_metric.md",
+      "prompt_sha256": "803108e503fbb36da366a2cfc329215665703acb4b1deaed8a6919d1d96fcb7b",
+      "test_path": "data\\tsar2025\\tsar2025_test.csv",
+      "test_sha256": "dc081d1947d13f77b0eb5b93a0350bcc9fadf65ebe90a54bb1a3835ac6baa9b1",
+      "historical_path": "outputs\\mixtral_512\\predictions_mixtral_latest_tsar2025_minimal_few_metric.csv",
+      "historical_sha256": "88932a5c90e4ca1af390248de9e779caab55f42ba68d6fd2f2a02696c8eba355"
+    },
+    {
+      "dataset": "tsar2025",
+      "prompt_type": "iso",
+      "key": "tsar2025_iso_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\tsar2025_iso_few_metric.md",
+      "prompt_sha256": "c904ce5884857e66a5acc6a9076511fdaaa3290bf3c392c29b2ed0adc52eb583",
+      "test_path": "data\\tsar2025\\tsar2025_test.csv",
+      "test_sha256": "dc081d1947d13f77b0eb5b93a0350bcc9fadf65ebe90a54bb1a3835ac6baa9b1",
+      "historical_path": "outputs\\mixtral_512\\predictions_mixtral_latest_tsar2025_iso_few_metric.csv",
+      "historical_sha256": "a15996e0e811052bebc76ad52336f2b43c2214568806e0b986f613b80b213e24"
+    },
+    {
+      "dataset": "tsar2025",
+      "prompt_type": "iso_examples",
+      "key": "tsar2025_iso_examples_few_metric",
+      "prompt_path": "experiments\\metric_chunk_probe\\new_prompts_context\\tsar2025_iso_examples_few_metric.md",
+      "prompt_sha256": "05fe2fefc5ef75b3cb28ac4edd257110808adbcec9b4d6b11e2459f913c2bcab",
+      "test_path": "data\\tsar2025\\tsar2025_test.csv",
+      "test_sha256": "dc081d1947d13f77b0eb5b93a0350bcc9fadf65ebe90a54bb1a3835ac6baa9b1",
+      "historical_path": "outputs\\mixtral_512\\predictions_mixtral_latest_tsar2025_iso_examples_few_metric.csv",
+      "historical_sha256": "16c22a415028cae285474ca652e11ea8c1595a5b735ac8560e2d0dd8fd3e9884"
+    }
+  ],
+  "options": {
+    "max_new_tokens": 512,
+    "num_ctx": 8192,
+    "temperature": 0.0,
+    "seed": 42,
+    "top_k": 1,
+    "top_p": 1.0,
+    "repeat_penalty": 1.1,
+    "repeat_last_n": 64,
+    "num_gpu": 999,
+    "require_gpu": true,
+    "timeout": 900
+  },
+  "model": "mixtral:latest",
+  "generation_helper_sha256": "be39ce22a662d7a726760ec8ece8534a85dd1f4ee41ab17420375fabf400c9ff",
+  "prompt_manifest_sha256": "ef46c2172d3edc611a15c8a5e56202bd5787d8329ffbe195ae507dbe7c59c6ec",
+  "context_check_sha256": "40713c8b9beb259f97654552ab01bce3fb3e23d7425a0ce9cb89148b43e12377",
+  "runner_sha256": "f3fdf74fd84b2bac8204bb9c7ec958ef6896ee4be3fb89a50b4bb9a09ea5299f",
+  "runtime": {
+    "version": {
+      "version": "0.40.16"
+    },
+    "digest": "a3b6bef0f836ff29ddb576a80eeb1b7def43ec9b809466f62e96adb871fe8498",
+    "template": "[INST] {{ if .System }}{{ .System }} {{ end }}{{ .Prompt }} [/INST] {{ .Response }}\n",
+    "parameters": "stop                           \"[INST]\"\nstop                           \"[/INST]\"",
+    "system": null,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "llama",
+      "families": [
+        "llama"
+      ],
+      "parameter_size": "46.7B",
+      "quantization_level": "Q4_0"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Output characteristics for Mixtral~8x7B on PLABA.}
+\label{tab:descriptors_plaba_mixtral}
+\begin{tabular}{llrrr}
+\toprule
+Prompt & Strategy & Words & Compression & Lexical overlap (\%) \\
+\midrule
+Baseline & zero & 157.6 & 0.782 & 70.1 \\
+Baseline & one & 151.8 $\pm$ 14.2 & 0.746 $\pm$ 0.064 & 70.5 $\pm$ 1.0 \\
+Baseline & few-random & 158.2 $\pm$ 5.7 & 0.773 $\pm$ 0.025 & 72.6 $\pm$ 1.3 \\
+Baseline & few-metric & 156.0 & 0.781 & 71.3 \\
+Baseline & few-retrieval & 158.5 & 0.774 & 72.3 \\
+\midrule
+ISO & zero & 126.9 & 0.632 & 70.2 \\
+ISO & one & 153.9 $\pm$ 17.5 & 0.750 $\pm$ 0.083 & 72.5 $\pm$ 1.8 \\
+ISO & few-random & 163.1 $\pm$ 8.1 & 0.794 $\pm$ 0.036 & 75.2 $\pm$ 1.9 \\
+ISO & few-metric & 146.7 & 0.723 & 71.8 \\
+ISO & few-retrieval & 161.2 & 0.787 & 74.5 \\
+\midrule
+ISO+examples & zero & 147.8 & 0.728 & 74.2 \\
+ISO+examples & one & 160.0 $\pm$ 14.4 & 0.779 $\pm$ 0.070 & 73.7 $\pm$ 1.7 \\
+ISO+examples & few-random & 160.7 $\pm$ 4.5 & 0.779 $\pm$ 0.017 & 75.8 $\pm$ 1.5 \\
+ISO+examples & few-metric & 165.0 & 0.805 & 73.4 \\
+ISO+examples & few-retrieval & 162.5 & 0.791 & 73.9 \\
+\bottomrule
+\end{tabular}
+\end{table}

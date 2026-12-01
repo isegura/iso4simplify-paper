@@ -12,7 +12,11 @@ Separate experiments contain 1,492 newly generated zero-shot ablation outputs (1
 
 ## Start here
 
+- [Current quantitative results and reproduction](experiments/metric_chunk_probe/joint_analysis_20261127/README.md).
+
 - [Qualitative error-analysis reports and evidence](experiments/error_analysis_revision_20261125/index.html) (18 configurations, 270 selected outputs; AI-assisted inspection).
+
+- [Definitive source-clustered ablation analysis](experiments/focused_ablation_clustered_20261201/PUBLICATION_NOTES.md): 30 configuration means, CR1 covariance, 10,000 paired source-group bootstrap replicates, and BH in two families of 12. The pair-weighted SARI estimand is retained. No significance decisions change (0 primary and 6 secondary rejections).
 
 - [Results and artifact map](RESULTS_GUIDE.md).
 - [Reproduction and inference settings](REPRODUCIBILITY.md).
@@ -28,7 +32,7 @@ Saved predictions and item-level scores are the inputs for the released analyses
 
 The nine `*_few_metric.md` templates match the demonstration sets used in the current metric-based runs. Existing predictions under `outputs/*_512/` retain the original runs; historical run manifests retain the hashes of the prompts used for those runs.
 
-Folders named `reviewer2_concern*` are archival implementation paths retained for reproducibility. Current scientific conclusions use the all-pairs joint analysis, not older intermediate statistical plans.
+Folders named `reviewer2_concern*` are archival implementation paths retained for reproducibility. Current scientific conclusions use the analysis in `experiments/metric_chunk_probe/joint_analysis_20261127/`; earlier statistical folders are provenance dependencies.
 
 ## Installation
 

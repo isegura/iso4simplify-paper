@@ -1,0 +1,29 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Output characteristics for Mixtral~8x7B on TSAR~2025.}
+\label{tab:descriptors_tsar2025_mixtral}
+\begin{tabular}{llrrr}
+\toprule
+Prompt & Strategy & Words & Compression & Lexical overlap (\%) \\
+\midrule
+Baseline & zero & 70.1 & 0.801 & 68.4 \\
+Baseline & one & 76.3 $\pm$ 4.6 & 0.876 $\pm$ 0.054 & 68.6 $\pm$ 1.3 \\
+Baseline & few-random & 79.4 $\pm$ 4.0 & 0.910 $\pm$ 0.047 & 68.4 $\pm$ 1.0 \\
+Baseline & few-metric & 80.8 & 0.947 & 66.8 \\
+Baseline & few-retrieval & 79.2 & 0.911 & 68.2 \\
+\midrule
+ISO & zero & 65.5 & 0.742 & 64.9 \\
+ISO & one & 68.6 $\pm$ 1.7 & 0.785 $\pm$ 0.016 & 68.2 $\pm$ 1.0 \\
+ISO & few-random & 70.2 $\pm$ 2.6 & 0.803 $\pm$ 0.027 & 69.4 $\pm$ 0.2 \\
+ISO & few-metric & 67.9 & 0.782 & 65.8 \\
+ISO & few-retrieval & 74.1 & 0.843 & 69.8 \\
+\midrule
+ISO+examples & zero & 70.0 & 0.792 & 73.6 \\
+ISO+examples & one & 70.6 $\pm$ 1.7 & 0.803 $\pm$ 0.021 & 73.5 $\pm$ 1.4 \\
+ISO+examples & few-random & 71.0 $\pm$ 2.2 & 0.808 $\pm$ 0.024 & 73.6 $\pm$ 0.4 \\
+ISO+examples & few-metric & 73.2 & 0.832 & 73.0 \\
+ISO+examples & few-retrieval & 72.2 & 0.823 & 73.4 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -24564,14 +24564,16 @@
     "bytes": 234603
   },
   "experiments/html_reports_20261113/build_reports.py": {
-    "source": "experiments/html_reports_20261113/build_reports.py",
-    "sha256": "f5d86f1e5f4306964547b1803e78d8a288af3b59394cca3954645bbf66e129c0",
-    "bytes": 11616
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/build_reports.py",
+    "sha256": "fad7ce877db24904b970ef22770ec9ce113ac95d3973840535c58b0f9213ef52",
+    "bytes": 11905,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/manifest.json": {
-    "source": "experiments/html_reports_20261113/manifest.json",
-    "sha256": "3773cdcf2303e0d9b81f16f65a48aa2d2a2c263b950c91376b074ae7569e4a70",
-    "bytes": 89886
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/manifest.json",
+    "sha256": "ae7041186878a5963e811a4f66dec3ee639f90ff769177ca2398355140496f4d",
+    "bytes": 90408,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/prior_report_audit.csv": {
     "source": "experiments/html_reports_20261113/prior_report_audit.csv",
@@ -24579,15 +24581,16 @@
     "bytes": 21362
   },
   "experiments/html_reports_20261113/verification.json": {
-    "source": "experiments/html_reports_20261113/verification.json",
-    "sha256": "b6f18d4cfb03512b5f2f027e9ff226269a5cb535472614e66e23159e54e871a8",
-    "bytes": 51872
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/verification.json",
+    "sha256": "6f790e9f9423628dcd50e0f93c7e137a7a051bbb5701b0ac519ea9dd12766e45",
+    "bytes": 54943,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/index.html": {
     "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/index.html",
-    "sha256": "21b4777538310e217dd5168231174be30aba5acef560e5f103bd98538d281e4c",
-    "bytes": 48114,
-    "note": "Qualitative-package navigation or verification."
+    "sha256": "4d90a15930ef868d9e4c3a788e1b65f6294d120db2305a61f2170019cc9cf94e",
+    "bytes": 47959,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/ablation/llama_cochrane_iso.html": {
     "source": "experiments/html_reports_20261113/reports/ablation/llama_cochrane_iso.html",
@@ -24660,14 +24663,16 @@
     "bytes": 199736
   },
   "experiments/html_reports_20261113/reports/main/llama/cochrane/iso_examples_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/cochrane/iso_examples_few_metric_fixed_all.html",
-    "sha256": "d6270cfc162e1d95ec6a47efdcdfff2d7db9cb357bc3221d39a5b3c7f813042a",
-    "bytes": 670648
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/cochrane/iso_examples_few_metric_fixed_all.html",
+    "sha256": "5e4904455936aa9e6df4d3d753e5267c36497e24e95493a4c9133b401b1b51be",
+    "bytes": 673253,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/cochrane/iso_examples_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/cochrane/iso_examples_few_metric_fixed_lowest_sari.html",
-    "sha256": "deca1ab911155e704b146f390d83b9889c7ebbcfa0ffc01e580a4d44ddf5246f",
-    "bytes": 74225
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/cochrane/iso_examples_few_metric_fixed_lowest_sari.html",
+    "sha256": "599cac9ba422adde41d4d4afd632580c397997f3b10ed77f6138a3ed9da9a86e",
+    "bytes": 74399,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/cochrane/iso_examples_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/llama/cochrane/iso_examples_few_random_42_all.html",
@@ -24750,14 +24755,16 @@
     "bytes": 81423
   },
   "experiments/html_reports_20261113/reports/main/llama/cochrane/iso_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/cochrane/iso_few_metric_fixed_all.html",
-    "sha256": "15bfce23efd8e01f463f8e56af869423797e8f6def3b6b3f3b0f1a8645cf16c4",
-    "bytes": 664373
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/cochrane/iso_few_metric_fixed_all.html",
+    "sha256": "b84d0a18101c1081b2cb0e57c9e07c12c4f2b7ffb7efb94d6be76b53f48c54e9",
+    "bytes": 657211,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/cochrane/iso_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/cochrane/iso_few_metric_fixed_lowest_sari.html",
-    "sha256": "471982697f202a3f98f022d05bacf61b19acd4a83138ad6fbfa36086dc9994cb",
-    "bytes": 76224
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/cochrane/iso_few_metric_fixed_lowest_sari.html",
+    "sha256": "75a98d328f262c94d3a4454e5c23e021bcead10ea1603e47b9c6a991c86377f1",
+    "bytes": 79284,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/cochrane/iso_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/llama/cochrane/iso_few_random_42_all.html",
@@ -24840,14 +24847,16 @@
     "bytes": 86774
   },
   "experiments/html_reports_20261113/reports/main/llama/cochrane/minimal_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/cochrane/minimal_few_metric_fixed_all.html",
-    "sha256": "325e86889d23cc4136037906bc30eadb2d5d9af62830cf04cfdc8fecd7bbe1aa",
-    "bytes": 636570
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/cochrane/minimal_few_metric_fixed_all.html",
+    "sha256": "efd0f812d28f8365fc849206b9ec308ba98c9db4bc0f396dd5a8ca8b002659fc",
+    "bytes": 636710,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/cochrane/minimal_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/cochrane/minimal_few_metric_fixed_lowest_sari.html",
-    "sha256": "b88fd007dc8608db2bd6478febef05ee8c85eb58ab72238a3099ea35a229d728",
-    "bytes": 83299
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/cochrane/minimal_few_metric_fixed_lowest_sari.html",
+    "sha256": "4e666db399520b3069f26758b82bd03a6960689a0566b7053568d8d5e93e1e0a",
+    "bytes": 79424,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/cochrane/minimal_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/llama/cochrane/minimal_few_random_42_all.html",
@@ -24930,14 +24939,16 @@
     "bytes": 77105
   },
   "experiments/html_reports_20261113/reports/main/llama/plaba/iso_examples_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/plaba/iso_examples_few_metric_fixed_all.html",
-    "sha256": "4d593ceb8695f7df80884c6d5676a48a4c9435aa721b8c03a8c05ad47a26f502",
-    "bytes": 652370
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/plaba/iso_examples_few_metric_fixed_all.html",
+    "sha256": "daf86d2b07c8bf827bae990a663611536915467c4647a86c55d44b84d6c535b6",
+    "bytes": 658576,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/plaba/iso_examples_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/plaba/iso_examples_few_metric_fixed_lowest_sari.html",
-    "sha256": "b7e1d20d64303ff064724b1ec27b7e7d98bc00c3ab496dcbaffec877ff9a23b3",
-    "bytes": 63923
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/plaba/iso_examples_few_metric_fixed_lowest_sari.html",
+    "sha256": "f6a0ec194f5eedac50dd3eb4ac15cf9f6c5fa59d593bc1bae9e58ef3a85a2882",
+    "bytes": 61980,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/plaba/iso_examples_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/llama/plaba/iso_examples_few_random_42_all.html",
@@ -25020,14 +25031,16 @@
     "bytes": 60884
   },
   "experiments/html_reports_20261113/reports/main/llama/plaba/iso_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/plaba/iso_few_metric_fixed_all.html",
-    "sha256": "8073c2dfe00937ebaf824e74ddb5ecbb77f72e1556cf0818e6e580ef084b2e37",
-    "bytes": 641053
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/plaba/iso_few_metric_fixed_all.html",
+    "sha256": "364495ceb85ad55738be9f0a582c407eec21504602aefe1ab8ffb7553e10062c",
+    "bytes": 658971,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/plaba/iso_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/plaba/iso_few_metric_fixed_lowest_sari.html",
-    "sha256": "ba86ec5f83ec610c72eb7da10ece17a6738fb8928bddf9227222a1f1e167111a",
-    "bytes": 62447
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/plaba/iso_few_metric_fixed_lowest_sari.html",
+    "sha256": "d263463394f21167077265334de66681a2bd430a1c39be7f99fd485645d447aa",
+    "bytes": 63465,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/plaba/iso_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/llama/plaba/iso_few_random_42_all.html",
@@ -25110,14 +25123,16 @@
     "bytes": 68186
   },
   "experiments/html_reports_20261113/reports/main/llama/plaba/minimal_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/plaba/minimal_few_metric_fixed_all.html",
-    "sha256": "67264b3a7b51a1a22fa4bb8be734716ffe2e9e6147d674aae92a6613535b46fa",
-    "bytes": 625124
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/plaba/minimal_few_metric_fixed_all.html",
+    "sha256": "5fe40318dd7dbe1bdb4eeb4087195bd679908664fca078ef288ea8c6c5c840fb",
+    "bytes": 640867,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/plaba/minimal_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/plaba/minimal_few_metric_fixed_lowest_sari.html",
-    "sha256": "02c6f54195fe45e4fc3c007098f742d45774a368ed3e07a7e96a38a1c76ca4cc",
-    "bytes": 63093
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/plaba/minimal_few_metric_fixed_lowest_sari.html",
+    "sha256": "7ab7577ff4f75154423b6a1d77b17bd98ca90330058080ac3c61fa4d47653bc1",
+    "bytes": 67738,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/plaba/minimal_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/llama/plaba/minimal_few_random_42_all.html",
@@ -25200,14 +25215,16 @@
     "bytes": 64611
   },
   "experiments/html_reports_20261113/reports/main/llama/tsar2025/iso_examples_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/tsar2025/iso_examples_few_metric_fixed_all.html",
-    "sha256": "97f334d66ce3457f5c924584dac9f9365ada4fb94a9e05cecf399661a6ce294a",
-    "bytes": 246741
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/tsar2025/iso_examples_few_metric_fixed_all.html",
+    "sha256": "8ca917506fe137db54cec7c17852605ddb969910844caa9c37414b837c293f59",
+    "bytes": 244647,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/tsar2025/iso_examples_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/tsar2025/iso_examples_few_metric_fixed_lowest_sari.html",
-    "sha256": "08c69cec834ffa1f6e7c8a32e48108d66b1efc855b422a486fa3a8b228f6d1c8",
-    "bytes": 38127
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/tsar2025/iso_examples_few_metric_fixed_lowest_sari.html",
+    "sha256": "359695ab47d32313813fb9bb0f31c52c92ce647ceea93a045cf4a7d2b44ecbe1",
+    "bytes": 38613,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/tsar2025/iso_examples_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/llama/tsar2025/iso_examples_few_random_42_all.html",
@@ -25290,14 +25307,16 @@
     "bytes": 38569
   },
   "experiments/html_reports_20261113/reports/main/llama/tsar2025/iso_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/tsar2025/iso_few_metric_fixed_all.html",
-    "sha256": "4628bbf36ea19e2d55ae65fb42ea2782330f55cc54a07a39203fafd5946cb104",
-    "bytes": 243722
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/tsar2025/iso_few_metric_fixed_all.html",
+    "sha256": "53c82b338a46164ef7bf840d227df85cb925ac5bf961ad9c2783fe993a9578bf",
+    "bytes": 241724,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/tsar2025/iso_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/tsar2025/iso_few_metric_fixed_lowest_sari.html",
-    "sha256": "971a0ee231cd705d9a62676115551e6a490684c2f23b4c6f721373010cea8598",
-    "bytes": 36400
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/tsar2025/iso_few_metric_fixed_lowest_sari.html",
+    "sha256": "7e2e0a438c307c6d43fea56e2ff28af2ef53f2726bafea6b837d48773e3667df",
+    "bytes": 38639,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/tsar2025/iso_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/llama/tsar2025/iso_few_random_42_all.html",
@@ -25380,14 +25399,16 @@
     "bytes": 39572
   },
   "experiments/html_reports_20261113/reports/main/llama/tsar2025/minimal_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/tsar2025/minimal_few_metric_fixed_all.html",
-    "sha256": "e37aef27ac1c3cf985a74616d551e90cd59dd9b2e371722d2c6d081ece7b9f4b",
-    "bytes": 243869
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/tsar2025/minimal_few_metric_fixed_all.html",
+    "sha256": "831cf416e291a160d4f0e0d15cb8efbfe11e2f9c201d5c65431cd14e82909f92",
+    "bytes": 243323,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/tsar2025/minimal_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/llama/tsar2025/minimal_few_metric_fixed_lowest_sari.html",
-    "sha256": "97ccb418de65c7f814089ea1f469b828f3caa2b28e96e9b59351970b5fed99fb",
-    "bytes": 36824
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/llama/tsar2025/minimal_few_metric_fixed_lowest_sari.html",
+    "sha256": "f192c8dbbea6a9ea20a28dbda747bb45f0ae00b097c17a39e3489f2233330f7e",
+    "bytes": 37314,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/llama/tsar2025/minimal_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/llama/tsar2025/minimal_few_random_42_all.html",
@@ -25470,14 +25491,16 @@
     "bytes": 37589
   },
   "experiments/html_reports_20261113/reports/main/mixtral/cochrane/iso_examples_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/cochrane/iso_examples_few_metric_fixed_all.html",
-    "sha256": "f28c298bb27104420c39e8832f5542d8c1e22effb115a838bdb3f9754b1e8f96",
-    "bytes": 680356
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/cochrane/iso_examples_few_metric_fixed_all.html",
+    "sha256": "b48b47c64a3d17ad2ec833f7f948f69948db2d2e948b0c7581f6d28eb5810104",
+    "bytes": 683064,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/cochrane/iso_examples_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/cochrane/iso_examples_few_metric_fixed_lowest_sari.html",
-    "sha256": "45c0d4f2bc1be0f70b1166635d762cf3e02a0eda03d03092ff09bb971c77b04c",
-    "bytes": 79622
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/cochrane/iso_examples_few_metric_fixed_lowest_sari.html",
+    "sha256": "1543272c6b3ef223bc0f8469394baa97707cc802dd920ad5bf969b177e9d1d98",
+    "bytes": 69840,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/cochrane/iso_examples_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/mixtral/cochrane/iso_examples_few_random_42_all.html",
@@ -25560,14 +25583,16 @@
     "bytes": 76612
   },
   "experiments/html_reports_20261113/reports/main/mixtral/cochrane/iso_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/cochrane/iso_few_metric_fixed_all.html",
-    "sha256": "cc7457018ef00e3b99caa389f8fdc93ad6bd1ecacd671a9848eead5ea8e35fea",
-    "bytes": 673607
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/cochrane/iso_few_metric_fixed_all.html",
+    "sha256": "90dce6d8e680afab8e120b390ee56af79cc3eac83b2b498c588f14d319806664",
+    "bytes": 680489,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/cochrane/iso_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/cochrane/iso_few_metric_fixed_lowest_sari.html",
-    "sha256": "21ef574a1319e52b18267243cfc021be5cd14d011eb94fc7dbc8f07d543d2a56",
-    "bytes": 73839
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/cochrane/iso_few_metric_fixed_lowest_sari.html",
+    "sha256": "3b0e82d759490409ec34c061b5dc95af6b74d2119ec5799708ba05a3715420bf",
+    "bytes": 81755,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/cochrane/iso_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/mixtral/cochrane/iso_few_random_42_all.html",
@@ -25650,14 +25675,16 @@
     "bytes": 82629
   },
   "experiments/html_reports_20261113/reports/main/mixtral/cochrane/minimal_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/cochrane/minimal_few_metric_fixed_all.html",
-    "sha256": "d4ee03b72f00ea39665d0c4e85fb131ac0e715f82b21d550d096bcc6ab13ff21",
-    "bytes": 678513
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/cochrane/minimal_few_metric_fixed_all.html",
+    "sha256": "f616833b78e6ac66db95bfc501d46d6b606f565365bf8cbaaa12fd421d9bfe01",
+    "bytes": 673921,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/cochrane/minimal_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/cochrane/minimal_few_metric_fixed_lowest_sari.html",
-    "sha256": "9aff24f11d4a68087120f4310e7f03e7a3df6a5244ea60fe8ad9063def7b2b18",
-    "bytes": 85617
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/cochrane/minimal_few_metric_fixed_lowest_sari.html",
+    "sha256": "21f1d7e3834e494b0c5dbe54c83858cdeba9f2f5a21513e31008342614c04fad",
+    "bytes": 83260,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/cochrane/minimal_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/mixtral/cochrane/minimal_few_random_42_all.html",
@@ -25740,14 +25767,16 @@
     "bytes": 84696
   },
   "experiments/html_reports_20261113/reports/main/mixtral/plaba/iso_examples_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/plaba/iso_examples_few_metric_fixed_all.html",
-    "sha256": "b081fd7beb71363ca33594a2eeb78cf87619c84509970fdd4484eaf6443cc29b",
-    "bytes": 668155
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/plaba/iso_examples_few_metric_fixed_all.html",
+    "sha256": "32879a4ca37857acae1bb9a31363ea46c0be495a23fee5fe063bdc59024bde24",
+    "bytes": 676607,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/plaba/iso_examples_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/plaba/iso_examples_few_metric_fixed_lowest_sari.html",
-    "sha256": "b50534d6974dda4551aea691582dd15f6f98371ea17f2ba31be06c3e518aa563",
-    "bytes": 59834
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/plaba/iso_examples_few_metric_fixed_lowest_sari.html",
+    "sha256": "51302958f413085f2f1d7b12a1c11ba9ae56e5cfba56d9d2e7e2c9fcafda78cf",
+    "bytes": 65288,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/plaba/iso_examples_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/mixtral/plaba/iso_examples_few_random_42_all.html",
@@ -25830,14 +25859,16 @@
     "bytes": 57992
   },
   "experiments/html_reports_20261113/reports/main/mixtral/plaba/iso_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/plaba/iso_few_metric_fixed_all.html",
-    "sha256": "423c0a338e49a6540f3f47778ba24746d75d6609babe944c79e44b3ddb4c38af",
-    "bytes": 656611
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/plaba/iso_few_metric_fixed_all.html",
+    "sha256": "41c9b4e9f847af73c2bc12957a0345bbf0a575177d7c584052f00c023d147ed8",
+    "bytes": 659036,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/plaba/iso_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/plaba/iso_few_metric_fixed_lowest_sari.html",
-    "sha256": "0beaa4020d6063e555c34254f75ab4f3025e8608de7ec834445f4bda9cf94929",
-    "bytes": 61425
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/plaba/iso_few_metric_fixed_lowest_sari.html",
+    "sha256": "1f78df75f90522b6edae697701e6f6da5bf572fddfcb9166400fd649ec6b63ab",
+    "bytes": 59468,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/plaba/iso_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/mixtral/plaba/iso_few_random_42_all.html",
@@ -25920,14 +25951,16 @@
     "bytes": 59478
   },
   "experiments/html_reports_20261113/reports/main/mixtral/plaba/minimal_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/plaba/minimal_few_metric_fixed_all.html",
-    "sha256": "de9c10ddb801c3433be78cd021b29c975295666508e72f9ddaabaac813342a31",
-    "bytes": 658513
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/plaba/minimal_few_metric_fixed_all.html",
+    "sha256": "28e69b17ef3a1777374b55fe72d4288508519222c9a952fafaa717c71bf69609",
+    "bytes": 666083,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/plaba/minimal_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/plaba/minimal_few_metric_fixed_lowest_sari.html",
-    "sha256": "98576885dcbd2ebf861c5142a27e23c18d9cd310f8eb2cbe2fdf8b4bf3d77b6b",
-    "bytes": 60966
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/plaba/minimal_few_metric_fixed_lowest_sari.html",
+    "sha256": "6ce6eb43b6362dd959e7d1243a91c75e27a3a1c98d160c851cbca107fb45c23d",
+    "bytes": 68272,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/plaba/minimal_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/mixtral/plaba/minimal_few_random_42_all.html",
@@ -26010,14 +26043,16 @@
     "bytes": 62195
   },
   "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/iso_examples_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/iso_examples_few_metric_fixed_all.html",
-    "sha256": "3b86b35b0ae238ad34700e891649cc89974922120bc12ddd1dcd8d3cbdf7dcfe",
-    "bytes": 244116
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/tsar2025/iso_examples_few_metric_fixed_all.html",
+    "sha256": "3650792a3ed765a99bd225664fd141fabf920c2cb67507e7c8c752ab80c3f5db",
+    "bytes": 245668,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/iso_examples_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/iso_examples_few_metric_fixed_lowest_sari.html",
-    "sha256": "1edee33c4a924a5afa00ca40bac4d36f64429534544ee7887cf11a96732c09eb",
-    "bytes": 34787
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/tsar2025/iso_examples_few_metric_fixed_lowest_sari.html",
+    "sha256": "ceb23ed454ad5a2b996a957a81be6f093ecedbf3295cf00826d979b32d33cb48",
+    "bytes": 36158,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/iso_examples_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/iso_examples_few_random_42_all.html",
@@ -26100,14 +26135,16 @@
     "bytes": 36519
   },
   "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/iso_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/iso_few_metric_fixed_all.html",
-    "sha256": "4246d6fe91a311d71359226289d42ab2732bc4b249f38dfe0feb4b8645c7b4e9",
-    "bytes": 243435
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/tsar2025/iso_few_metric_fixed_all.html",
+    "sha256": "451c7a41cfda7cb993b5370fa296cae7efcba6776f53a919954a5dd981dbd1f7",
+    "bytes": 242500,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/iso_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/iso_few_metric_fixed_lowest_sari.html",
-    "sha256": "d55085b0e7110ab4ef8526c0184e30a6a2358805fbde645dfbfa449881d7ad2e",
-    "bytes": 35523
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/tsar2025/iso_few_metric_fixed_lowest_sari.html",
+    "sha256": "7212049949ddbb0dada3ec38a622c83d23e8b4329a675cf44bd04e036d895560",
+    "bytes": 33918,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/iso_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/iso_few_random_42_all.html",
@@ -26190,14 +26227,16 @@
     "bytes": 36224
   },
   "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/minimal_few_metric_fixed_all.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/minimal_few_metric_fixed_all.html",
-    "sha256": "a0f990af15da6aa88bb36cd1b90de3c7b3842e0a7ee757f6440a3e0267a736f8",
-    "bytes": 246933
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/tsar2025/minimal_few_metric_fixed_all.html",
+    "sha256": "40327ef69063a5397e2095a9f9a52eeff90b384c31cfada74a73d56c2a0ef8ec",
+    "bytes": 249558,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/minimal_few_metric_fixed_lowest_sari.html": {
-    "source": "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/minimal_few_metric_fixed_lowest_sari.html",
-    "sha256": "0476af4b251744ec83749e2267dc830685d29da5f584a75d95ca1f29f176f2d5",
-    "bytes": 36647
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/reports/main/mixtral/tsar2025/minimal_few_metric_fixed_lowest_sari.html",
+    "sha256": "598178716c110f2e4222a92ad80e746d894bc0a6492f6691f201f1c976b7e125",
+    "bytes": 38549,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/minimal_few_random_42_all.html": {
     "source": "experiments/html_reports_20261113/reports/main/mixtral/tsar2025/minimal_few_random_42_all.html",
@@ -26290,24 +26329,28 @@
     "bytes": 93624
   },
   "experiments/reviewer2_concern11/output/pdf/sari_differences_data.csv": {
-    "source": "experiments/reviewer2_concern11/output/pdf/sari_differences_data.csv",
-    "sha256": "70e33edcbc22fa44ddb0c2d3dd6fe38653440a8baca28c3d5f05eecab521ef11",
-    "bytes": 2908
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/figure/output/pdf/sari_differences_data.csv",
+    "sha256": "f29ca92a4558687468b771a460ab2ae79df95073afea18f0515969d2f2c35421",
+    "bytes": 2910,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/reviewer2_concern11/output/pdf/sari_differences_from_baseline.pdf": {
-    "source": "experiments/reviewer2_concern11/output/pdf/sari_differences_from_baseline.pdf",
-    "sha256": "e2cf6a93994ec94b422ceddf2617704c0aa54c80d1948738b1502bdc8c3acc46",
-    "bytes": 16998
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/figure/output/pdf/sari_differences_from_baseline.pdf",
+    "sha256": "71b330e46eeb076ab29d650ab926629150f2e72db1d5907d4d86aabe9daefa22",
+    "bytes": 16963,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/reviewer2_concern11/output/pdf/sari_differences_from_baseline.png": {
-    "source": "experiments/reviewer2_concern11/output/pdf/sari_differences_from_baseline.png",
-    "sha256": "372ecb8e3e831abcd3f7198bebaf1eb16aaa23b226386e2a862ee6d2bb230f25",
-    "bytes": 110463
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/figure/output/pdf/sari_differences_from_baseline.png",
+    "sha256": "c3769789ed8bbd3ba6217ee6be238ea23b2503786e31124e2aaec9fc21b0c487",
+    "bytes": 361973,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/reviewer2_concern11/output/pdf/verification.json": {
-    "source": "experiments/reviewer2_concern11/output/pdf/verification.json",
-    "sha256": "24b0d043fba670b8c5f6eafc449aab1f82548fdf3ac7ed0eeb03a6640d2cf42a",
-    "bytes": 470
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/figure/output/pdf/verification.json",
+    "sha256": "c187f5b8b749a270bc5f33eccd5cb8bbb9acf5a9eb9dbd7f098023e335de6070",
+    "bytes": 5313,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "data/README.md": {
     "source": "publication/iso4simplify-paper/data/README.md",
@@ -26770,9 +26813,10 @@
     "bytes": 136
   },
   "results/main_metrics_full_precision.csv": {
-    "source": "experiments/updated_result_tables/delivery/table_values_full_precision.csv",
-    "sha256": "d9199f4d53e691a5784f8622a1b9ee5e7cfe4219741463a88c5cfc386d71bd81",
-    "bytes": 39874
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/results/six_metric_table_values.csv",
+    "sha256": "d7de4aea22574be3be4910aa7f5209bee1d435f136de395c0e3a26396ba731fe",
+    "bytes": 39414,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
   },
   "experiments/error_analysis_revision_20261125/comparisons/index.html": {
     "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/error_analysis/submission_package/comparisons/index.html",
@@ -27016,20 +27060,1562 @@
   },
   "RESULTS_GUIDE.md": {
     "source": "publication/iso4simplify-paper/RESULTS_GUIDE.md",
-    "sha256": "23fd7542c487cfca34c40f39f9778748ed148487af775661e7da56b1d3c869c8",
-    "bytes": 3484,
-    "note": "Qualitative-package navigation or verification."
+    "sha256": "b8d7ccad20cec18734882b775f551a675c6a1015991571732e882b206249ad5b",
+    "bytes": 3637,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
   },
   "README.md": {
     "source": "publication/iso4simplify-paper/README.md",
-    "sha256": "5ee98bf8798f27a551edfc3778dcf5456a7157898b7fb290fd9f0aa86278fdea",
-    "bytes": 4580,
-    "note": "Qualitative-package navigation or verification."
+    "sha256": "3e06bf7bae084615dd2568bd437585c121249721d0f2211ab4d914fdcefdc68a",
+    "bytes": 5067,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
   },
   "qualitative_revision_verification.json": {
     "source": "publication/iso4simplify-paper/qualitative_revision_verification.json",
     "sha256": "1154415e75c02b4dc15ca03eabbaf8b9d0795aba653292caffa4f2ab431081b5",
     "bytes": 602,
     "note": "Qualitative-package navigation or verification."
+  },
+  "RELEASE_STATUS.md": {
+    "source": "publication/iso4simplify-paper/RELEASE_STATUS.md",
+    "sha256": "8f81986d26d0f4651cb6eec948b1c37921d95793e44f88e4827587119947b2dc",
+    "bytes": 1736,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "REPRODUCIBILITY.md": {
+    "source": "publication/iso4simplify-paper/REPRODUCIBILITY.md",
+    "sha256": "47d6194defaa5f38651ebf4318bbfdc33b87aa0963968ed664fb128b4d18ecf0",
+    "bytes": 5029,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "current_results_verification.json": {
+    "source": "publication/iso4simplify-paper/current_results_verification.json",
+    "sha256": "6365160e296505488aa5e1866093c4ee0d4134b310a3dbf9576645181738e266",
+    "bytes": 1142,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/html_reports_20261113/README.md": {
+    "source": "publication/iso4simplify-paper/experiments/html_reports_20261113/README.md",
+    "sha256": "f8be78d22b735c4712b5e4a5d0eabe0b2bda4f35366756a6df670f2d872cb8bf",
+    "bytes": 619,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/check_context.py": {
+    "source": "experiments/metric_chunk_probe/check_context.py",
+    "sha256": "06244ef5e3c9b5ad16c38a2f296b34c4d2a9194be94b3d73c4f689fd395056fc",
+    "bytes": 5995,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/cochrane/comparison.json": {
+    "source": "experiments/metric_chunk_probe/cochrane/comparison.json",
+    "sha256": "9866c1f9ac9f468e222df764f0858ce822c7968de57cc5a656108dd3db4e5304",
+    "bytes": 2281,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/cochrane/notebook_functions.py": {
+    "source": "experiments/metric_chunk_probe/cochrane/notebook_functions.py",
+    "sha256": "5f4dae34123510673542b7e71a2de59a8b7e48758037c5f25f676ecb8d81ef5a",
+    "bytes": 6030,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/cochrane/scored_candidates.csv": {
+    "source": "experiments/metric_chunk_probe/cochrane/scored_candidates.csv",
+    "sha256": "2a78aead217d0a0439577d030cd6ecf01bbbcc89362b3e7901cc0f07de6566b1",
+    "bytes": 3067887,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/cochrane/selected_examples.csv": {
+    "source": "experiments/metric_chunk_probe/cochrane/selected_examples.csv",
+    "sha256": "3915b18ca4c51792a8b6f785204421c52e00ac864f1e43485873cc1bd2ff1336",
+    "bytes": 14517,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluate_mixtral_six.py": {
+    "source": "experiments/metric_chunk_probe/evaluate_mixtral_six.py",
+    "sha256": "167c39e033a25e00bea4cc68732fa98ef900b970361be34e586b07e1be6d1843",
+    "bytes": 8051,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluate_six.py": {
+    "source": "experiments/metric_chunk_probe/evaluate_six.py",
+    "sha256": "e8a0fb252023c4eeee10a1b5dba964f8c5713cc8f2146402b596518048a070af",
+    "bytes": 8037,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/cochrane_iso_examples_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/cochrane_iso_examples_few_metric.json",
+    "sha256": "d34589b40fbf92420b27005f47780319116deb64f62f7435cc651226cb5f7505",
+    "bytes": 3369,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/cochrane_iso_examples_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/cochrane_iso_examples_few_metric_items.csv",
+    "sha256": "fe481b5914b6b83fe5250c50add5c8d5af0c87920026fea846c65690be7a7c1d",
+    "bytes": 316331,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/cochrane_iso_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/cochrane_iso_few_metric.json",
+    "sha256": "2a49c4f8fe372e630691285ab6f3a64b0359a1dd6f12ddedf28c7c2d51172296",
+    "bytes": 3399,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/cochrane_iso_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/cochrane_iso_few_metric_items.csv",
+    "sha256": "ca253ce55e6d6f3f74f79e4f1f5c1cd1f152553f535a767f8b6853bd29660fa6",
+    "bytes": 300543,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/cochrane_minimal_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/cochrane_minimal_few_metric.json",
+    "sha256": "d95052751f530351e1b9a2d95da24509e77d8a0b1ffae9157d7b4a2e8f034380",
+    "bytes": 3391,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/cochrane_minimal_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/cochrane_minimal_few_metric_items.csv",
+    "sha256": "15528493b20a5985c995c2d61e10a882f99252b361b4b60bf237ee105609d55f",
+    "bytes": 280321,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/plaba_iso_examples_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/plaba_iso_examples_few_metric.json",
+    "sha256": "8163032d24fc2c92d3e95fb8b3b1d9c43c272c3f5ac3c82f984bb1e47c427113",
+    "bytes": 3441,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/plaba_iso_examples_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/plaba_iso_examples_few_metric_items.csv",
+    "sha256": "8d967b9733ad275a4886c8c76528267bfd1c1ba3a833fb00e9a7f99742bceff5",
+    "bytes": 359140,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/plaba_iso_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/plaba_iso_few_metric.json",
+    "sha256": "c56f76c67952aaf773ed2174ae0cf6abd08e6ff38c54964796d2ee8e79194b62",
+    "bytes": 3407,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/plaba_iso_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/plaba_iso_few_metric_items.csv",
+    "sha256": "1725e1962689861205f4a0d0b15c74c5b83ab6a6836673e9a2d4dcd3282839a2",
+    "bytes": 359902,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/plaba_minimal_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/plaba_minimal_few_metric.json",
+    "sha256": "9064ece4ae23b0c39ea99cf999382b2efffb98a634adb13977ed850f5cb825d9",
+    "bytes": 3415,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/plaba_minimal_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/plaba_minimal_few_metric_items.csv",
+    "sha256": "1f87b5ffbbc88713208033941a55babfc386109461504701f4cccd140a3b0295",
+    "bytes": 342390,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/scope.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/scope.json",
+    "sha256": "ebb641b25b588c39f39303d1bb4a53b909ab0e6fc8d794cca13fd61206a481dc",
+    "bytes": 468,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/summary.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/summary.csv",
+    "sha256": "b6524ede28bf716f0802edf167bd8841b6862c35a0b0c1a5ef84012d66a91fcf",
+    "bytes": 3223,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/tsar2025_iso_examples_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/tsar2025_iso_examples_few_metric.json",
+    "sha256": "ab47f178bbea3b6a5137c9612f3d5b6f26b95e3b76a8f0507f73976a60214be6",
+    "bytes": 3527,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/tsar2025_iso_examples_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/tsar2025_iso_examples_few_metric_items.csv",
+    "sha256": "07dc9f9f38df81988ef735d066d8af3c40d532c8541289ae5574aff2a11e71b5",
+    "bytes": 131809,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/tsar2025_iso_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/tsar2025_iso_few_metric.json",
+    "sha256": "75049e9d83c4386d1a9d7bcfafef4c6d2ee802b613004943840130ce2fffce92",
+    "bytes": 3448,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/tsar2025_iso_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/tsar2025_iso_few_metric_items.csv",
+    "sha256": "8bedabca53f42365a92d835e75dca9d0633c4d055bb76aff16ec3c2b2476733c",
+    "bytes": 129008,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/tsar2025_minimal_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/tsar2025_minimal_few_metric.json",
+    "sha256": "4f8fee4281014878b4749395f1f94d9d5365ede85157de6afa13c35881516c61",
+    "bytes": 3466,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/llama/tsar2025_minimal_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/llama/tsar2025_minimal_few_metric_items.csv",
+    "sha256": "545acd2e197b5fa2d624f227cb812992aa48f1f132806d31bf4501e27736e126",
+    "bytes": 130571,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/cochrane_iso_examples_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/cochrane_iso_examples_few_metric.json",
+    "sha256": "0de9c35946bdfe0f3d131bd5e53d1d9dd76cf4ac3682526e026895a373cecd58",
+    "bytes": 3425,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/cochrane_iso_examples_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/cochrane_iso_examples_few_metric_items.csv",
+    "sha256": "a40a5eb98bc395ee29183c8544ef7a83c34ef7ab6ebe89f672691f0e095bca85",
+    "bytes": 326482,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/cochrane_iso_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/cochrane_iso_few_metric.json",
+    "sha256": "4e09200e7b3c71e632dae0ff364e3d982cb3563cc070fe15f1359b6553913049",
+    "bytes": 3352,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/cochrane_iso_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/cochrane_iso_few_metric_items.csv",
+    "sha256": "353118a547a5e41aa757f91951b7ba622648215e45d54e5be2a94c16b0035bf6",
+    "bytes": 324053,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/cochrane_minimal_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/cochrane_minimal_few_metric.json",
+    "sha256": "b0259c754e660a406e7eb380e186c1c75db61c49f019a842d5875eb8e6a5e9cc",
+    "bytes": 3408,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/cochrane_minimal_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/cochrane_minimal_few_metric_items.csv",
+    "sha256": "af11e6a9fd1b6e20360ff1b22bf74360f5a718959843e167e15b8812e8ae52d8",
+    "bytes": 317564,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/plaba_iso_examples_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/plaba_iso_examples_few_metric.json",
+    "sha256": "999da4eac655ae59982cdf43b0ad328a494509ed716a89c49f478ed2e48ca337",
+    "bytes": 3450,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/plaba_iso_examples_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/plaba_iso_examples_few_metric_items.csv",
+    "sha256": "28fbe4eb75ece83f18c47dc695d90011a52025985eac7bb56d0fd876c6217dc7",
+    "bytes": 377963,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/plaba_iso_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/plaba_iso_few_metric.json",
+    "sha256": "3c8b63ba21437b9078911cd264671e29b4ea9ec267a5af272cb1c0e899f92c25",
+    "bytes": 3425,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/plaba_iso_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/plaba_iso_few_metric_items.csv",
+    "sha256": "69a92089a4e40e3feab1c6774e562be1b5dd694e8f52f3c7f864f14878dad7f7",
+    "bytes": 360532,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/plaba_minimal_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/plaba_minimal_few_metric.json",
+    "sha256": "eab8dfdc0ea315b9455e0380a0be58ea6f405afa299c229553ad5c7e4ab77089",
+    "bytes": 3439,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/plaba_minimal_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/plaba_minimal_few_metric_items.csv",
+    "sha256": "1ca56abd40a4472d286fb1473d4ca97a0b6566fc5686ca360dd1932e9815e858",
+    "bytes": 367864,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/scope.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/scope.json",
+    "sha256": "ebb641b25b588c39f39303d1bb4a53b909ab0e6fc8d794cca13fd61206a481dc",
+    "bytes": 468,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/summary.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/summary.csv",
+    "sha256": "675ec1e74874a2b710cf6eba803b5a71eaa2b72b9641a1f35ea4e42ee56d76d7",
+    "bytes": 3250,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/tsar2025_iso_examples_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/tsar2025_iso_examples_few_metric.json",
+    "sha256": "7462974f6f5a14fb2f1255097467a3f552163be2d393f02ecbf8606510ce1359",
+    "bytes": 3505,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/tsar2025_iso_examples_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/tsar2025_iso_examples_few_metric_items.csv",
+    "sha256": "dead6479cbb26d09e36cdde55953f30565f80d0264f10bba0aa6b776ac6d4169",
+    "bytes": 132900,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/tsar2025_iso_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/tsar2025_iso_few_metric.json",
+    "sha256": "b11a4a4c894c383de6a90d65fece170014b435cd79c004a6d99e9964dfcfc5d8",
+    "bytes": 3516,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/tsar2025_iso_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/tsar2025_iso_few_metric_items.csv",
+    "sha256": "93f1939eaa356c0d84bc06a222c0474a0cc2eeea8ae93c81c0ece653ee92447e",
+    "bytes": 129788,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/tsar2025_minimal_few_metric.json": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/tsar2025_minimal_few_metric.json",
+    "sha256": "539f9f637a5f1e310972aab6c3bf9ff85ae7bf4a0336fe07474ab277b90614ce",
+    "bytes": 3506,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/tsar2025_minimal_few_metric_items.csv": {
+    "source": "experiments/metric_chunk_probe/evaluation_six_metrics/mixtral/tsar2025_minimal_few_metric_items.csv",
+    "sha256": "190720ca21f5e13a972d4c9ada23bcc2e1bc9339da9aeeed8d76f685ac4b3f1a",
+    "bytes": 136672,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/ANALYSIS_PLAN.md": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/ANALYSIS_PLAN.md",
+    "sha256": "e6bb4a2bc3401fe4d66194267351c73cf8b1348b1dbbf11e5ae88dc09dfa8f6f",
+    "bytes": 2194,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/README.md": {
+    "source": "publication/iso4simplify-paper/experiments/metric_chunk_probe/joint_analysis_20261127/README.md",
+    "sha256": "e614ba319fc2490740a1ca7a0048b1c5538db4c20bcd796cafc9af40c97e8c7e",
+    "bytes": 3381,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/build_s2_tables.py": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/build_s2_tables.py",
+    "sha256": "bb5a8af01fec03a1d7e430ac5f201ea05dcfbb6a1eb09b73f0a5f72dfc05780c",
+    "bytes": 8208,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/build_s3_tables.py": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/build_s3_tables.py",
+    "sha256": "15fbba9c3c548f66589f2555d23c63e1ad89979a3fc7b0b9569e9d0903fe8ae6",
+    "bytes": 9044,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/build_s4_descriptors.py": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/build_s4_descriptors.py",
+    "sha256": "25558da69c1b793796d6992750dc24a304e1f6813681369d4d6baa7357c16a83",
+    "bytes": 22026,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/build_s4_moses.py": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/build_s4_moses.py",
+    "sha256": "bc3231ea343116feb6148d600579e0f0b7d1566113cd246b2e915808c044e4d7",
+    "bytes": 19982,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/build_s4_moses_all.py": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/build_s4_moses_all.py",
+    "sha256": "056345ba353502556b4ce1998332014342e49083f837b72c0adc1bde85e2de5a",
+    "bytes": 19612,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/build_s5_input_lengths.py": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/build_s5_input_lengths.py",
+    "sha256": "1eaeea6e20ae9e58986b8bc9d705ddf4f96ec667e7b19f647a24bcff75978260",
+    "bytes": 20195,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/build_s6_truncation.py": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/build_s6_truncation.py",
+    "sha256": "91704d8de3edcd4ee00137a370fb59305a5a84e90b6b302df06c7e8455dd570f",
+    "bytes": 18281,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/build_s7_screening.py": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/build_s7_screening.py",
+    "sha256": "f23fc324da3542a6e5c31e7154cc03dc2ed50263b2293e515b8393b4172c0ebf",
+    "bytes": 19855,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/build_sari_figure.py": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/build_sari_figure.py",
+    "sha256": "ad3835f714f6060a16b070c803296a1100c5a9007d18c6163480d635350c6564",
+    "bytes": 8764,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/comparison/changed_omnibus_decisions.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/comparison/changed_omnibus_decisions.csv",
+    "sha256": "dea005b276217cf128ea93610e7bfde53e8a1c3996119167b22a9f49a9f3c5ff",
+    "bytes": 335,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/comparison/changed_scalar_decisions.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/comparison/changed_scalar_decisions.csv",
+    "sha256": "53be638c8d1570e30700d31b10c24a016fddacc7eb21c1ebd774bdc50e86ad5f",
+    "bytes": 3839,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/comparison/global_sari_old_vs_new.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/comparison/global_sari_old_vs_new.csv",
+    "sha256": "76089ccb90ea1a5bb9fbbad1b6391fd40216506eb32a4c5f607ed8e2ac2aca71",
+    "bytes": 6168,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/comparison/local_sari_old_vs_new.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/comparison/local_sari_old_vs_new.csv",
+    "sha256": "9903e8a204047b7cbf87abc63af47afbf894bd1b9cebbc2377e9af5fca4ba067",
+    "bytes": 34365,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/comparison/omnibus_old_vs_new.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/comparison/omnibus_old_vs_new.csv",
+    "sha256": "67032b2c7631be29c881d4ba91e008fdae86e877d63a79861c67c7eba75f0f4b",
+    "bytes": 3234,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/comparison/replaced_metric_cells.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/comparison/replaced_metric_cells.csv",
+    "sha256": "0ff52904c32f6c21a43adaca44eadde9e2f97b6b6b7b453b3710f161e82f4cb9",
+    "bytes": 2284,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/current_configurations.csv": {
+    "source": "publication/iso4simplify-paper/experiments/metric_chunk_probe/joint_analysis_20261127/current_configurations.csv",
+    "sha256": "6eefcd43714b5b67aeef1112a831dc300ca3b3ccc66493e0a84231110a62f882",
+    "bytes": 61515,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S2/01_cochrane_llama.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S2/01_cochrane_llama.tex",
+    "sha256": "43ce2a23d1b6b87823fcb80a9054f3a1df1c4d8278f488948ee0c4ca1a24ba34",
+    "bytes": 2424,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S2/02_cochrane_mixtral.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S2/02_cochrane_mixtral.tex",
+    "sha256": "cca831379a0a98210f40ea1788d05e55b30b4078b82dc4388048724332259e85",
+    "bytes": 2729,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S2/03_plaba_llama.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S2/03_plaba_llama.tex",
+    "sha256": "4bc194b4d467dc1e87e3ad1765abc80b46edc16fb8dfcfcc97d57cd47c3a7e01",
+    "bytes": 2429,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S2/04_plaba_mixtral.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S2/04_plaba_mixtral.tex",
+    "sha256": "aa15f94284ecdaf1a3fe253f255a3b66e1c73f499f5be8b74de051a733c54465",
+    "bytes": 2454,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S2/05_tsar2025_llama.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S2/05_tsar2025_llama.tex",
+    "sha256": "7fe501ef15728d45d677bec38c67f49c1b8621b7d2130ad1651fb12a92455ac6",
+    "bytes": 2464,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S2/06_tsar2025_mixtral.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S2/06_tsar2025_mixtral.tex",
+    "sha256": "070c70585e6beddd842aba30939958c70eb7e329ac671e940b57bd05d2d27617",
+    "bytes": 2427,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S2/S2_tablas_completas.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S2/S2_tablas_completas.tex",
+    "sha256": "5de7ed6c1a33414a076a4bcd82771fed519e476b3d5e7b3e7a61a6b1aebf91b1",
+    "bytes": 14658,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S2/verification.json": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S2/verification.json",
+    "sha256": "26415774aa20348d79aa6de25722ab5d0361add7b9bc5f4a53715e0246415b99",
+    "bytes": 9471,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S3/01_global_sari.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S3/01_global_sari.tex",
+    "sha256": "bc2dfdb264298f6704e383974bb013759e0a2dfa40242b430d7a7d9fade75d53",
+    "bytes": 1072,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S3/02_local_sari.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S3/02_local_sari.tex",
+    "sha256": "d6bd0ae2955df29338c4965fca6dd2f832787bca0c1e883f7bb6bf3000544b73",
+    "bytes": 6449,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S3/03_omnibus_sari.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S3/03_omnibus_sari.tex",
+    "sha256": "04c1a6ca411cedad6cbf45739b90371e340dfe3a6dd64acd02cea4989d74b1ab",
+    "bytes": 1299,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S3/S3_tablas_actualizadas.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S3/S3_tablas_actualizadas.tex",
+    "sha256": "aad62750548e254ab72cce250def60e92e4e99737cd36804e2f036919aab91ca",
+    "bytes": 8836,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S3/verification.json": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S3/verification.json",
+    "sha256": "19b97b3887f424a07d17b3d7b9c9c602d69c80fa7e7fe3fd6ef1c8abf12a2a0b",
+    "bytes": 33246,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/01_cochrane_llama.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/01_cochrane_llama.tex",
+    "sha256": "12c564cec3c9f01231b62add08d2117bddae128862136d11bd0d2820d2fa878b",
+    "bytes": 1180,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/02_plaba_llama.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/02_plaba_llama.tex",
+    "sha256": "43e63bcdb91309e43780d7904386d9191bd667984763a8b32aa0c2f2366b2e9d",
+    "bytes": 1173,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/03_tsar2025_llama.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/03_tsar2025_llama.tex",
+    "sha256": "e841851f3e2281605d0a50910a57317d3467a1de4387e7344c2f264a471cf159",
+    "bytes": 1163,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/04_cochrane_mixtral.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/04_cochrane_mixtral.tex",
+    "sha256": "70e834721eab2f7b96a467e2cfc4276457ebafef804ade99105f48b7de8a15e7",
+    "bytes": 1180,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/05_plaba_mixtral.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/05_plaba_mixtral.tex",
+    "sha256": "3ebd23fc94c4d68c6897db1c9ec8f714508898795ffbf424ea77075cc031cee6",
+    "bytes": 1176,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/06_tsar2025_mixtral.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/06_tsar2025_mixtral.tex",
+    "sha256": "76fab26a98a79f7192008342a698e07861a526d6db85c01fc0e8ecb1c75c33b4",
+    "bytes": 1165,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/S4_tablas_actualizadas.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/S4_tablas_actualizadas.tex",
+    "sha256": "9dcb97363704dfae5e0a8061e2a3405ad15c3182955c28813f20d5934cee54e1",
+    "bytes": 7042,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/comparison_with_previous_90.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/comparison_with_previous_90.csv",
+    "sha256": "6c0e4771d962bf825fcc7e6122d357552f25a5418a36760dd08d384ae91d69ef",
+    "bytes": 12330,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/descriptors_90_mean_sd.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/descriptors_90_mean_sd.csv",
+    "sha256": "3482fb22fc27f4a875ba07128885b037995f9b527dbe4db487c4d817be78da17",
+    "bytes": 10618,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/displayed_value_changes.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/displayed_value_changes.csv",
+    "sha256": "d4398cd286abb3e0a92301046a7ed5936e95afd1b6a393ee03df39236acb796f",
+    "bytes": 19522,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/lexical_copy_comparisons.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/lexical_copy_comparisons.csv",
+    "sha256": "adcb74004806b63fbb9a1d06927603e49b1034881021e42eff9f856c45a98e50",
+    "bytes": 2712,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/per_item_descriptors_20142.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/per_item_descriptors_20142.csv",
+    "sha256": "446ed4679ac6d3309491d753bd61ebff13ab82e3269b78491b77838e72408f84",
+    "bytes": 3316558,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/per_selection_descriptors_162.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/per_selection_descriptors_162.csv",
+    "sha256": "45ff6448db94f817622d5ff775a740d866810a2c195d815cbd6f002ded295dbd",
+    "bytes": 20706,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/table_value_verification.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/table_value_verification.csv",
+    "sha256": "545babe9aa597f72107c517f70f725f764d159b555c3e4c0e399e789e8c82efb",
+    "bytes": 15398,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/verification.json": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S4_moses_all/verification.json",
+    "sha256": "b5f2e314bc4f114271e7d463739fa876e26c7c2d583aa745120af0fe9f7940c5",
+    "bytes": 43113,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/S5_tabla_llama.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/S5_tabla_llama.tex",
+    "sha256": "ed958d4df97a6c8dbd254d813b03c593c4a0a8c509653a032750534680191a45",
+    "bytes": 2856,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/S5_tabla_mixtral.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/S5_tabla_mixtral.tex",
+    "sha256": "97dce780fcfbde02cade64d8fd92bc6936f85cef1fbc7f0b7bc5c2a0c2fda52b",
+    "bytes": 2875,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/S5_tablas_actualizadas.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/S5_tablas_actualizadas.tex",
+    "sha256": "8bfc1e05cbf967a55484748f628a0b181da5857d460bbd8f4e731ad2ee18ca8d",
+    "bytes": 5732,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/all_input_lengths_90.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/all_input_lengths_90.csv",
+    "sha256": "4cb2d95a5a2c6946d57cee3e768a1585130df43af2b7cfd86db85c29661aab2b",
+    "bytes": 5292,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/changed_few_metric_rows.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/changed_few_metric_rows.csv",
+    "sha256": "34de23067c47e887c1d650c2ca2027346b5255f29805557d89bbe8982406030f",
+    "bytes": 2149,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/per_output_metadata_20142.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/per_output_metadata_20142.csv",
+    "sha256": "49d982348b544109c66f298bd85f386790203104ff86f82215fd4cc9b05c8921",
+    "bytes": 3368531,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/per_run_input_lengths_162.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/per_run_input_lengths_162.csv",
+    "sha256": "010f30664c4570262bf20e4668d5d39592a026b44526323141488d8d8e7e5262",
+    "bytes": 10068,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/runtime_native_comparison_4476.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/runtime_native_comparison_4476.csv",
+    "sha256": "4183242fd113eece2f686cd5f29da74218b11f53542e1ce614026b8ec59b058e",
+    "bytes": 277984,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/table_value_verification.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/table_value_verification.csv",
+    "sha256": "fee4128fb159b5c56bc4705c9f453ef561ebd136c7506478146f5e9e2badd740",
+    "bytes": 5778,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/verification.json": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S5/verification.json",
+    "sha256": "f6304773eecb36e873c4b8515354124458040ee7a27356d8a921adb933a233a5",
+    "bytes": 55337,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/S6_tabla_llama.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/S6_tabla_llama.tex",
+    "sha256": "a2149f9dabd8df6e6059d4ee4f542e3be1674c7cc47e7f5cbc141f48804d9efc",
+    "bytes": 1405,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/S6_tabla_mixtral.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/S6_tabla_mixtral.tex",
+    "sha256": "f3754ff07201793e1ae89ff3c4f68c30baeba1cd9ab2b4471dc81202e127d65b",
+    "bytes": 2671,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/S6_tablas_actualizadas.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/S6_tablas_actualizadas.tex",
+    "sha256": "111a3d73f908b5e294e264aa496b2bf9ab77f292c75096a534563e3c498314cb",
+    "bytes": 4077,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/few_metric_comparison_18.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/few_metric_comparison_18.csv",
+    "sha256": "bc86a15d9bc74235299e3c85d61d830de2c9c5655781105f54a65a8b1e620dea",
+    "bytes": 880,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/per_configuration_truncation_162.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/per_configuration_truncation_162.csv",
+    "sha256": "1db6f111cce16f536dea69a1de732ab745db41c71ad8d83729c0625063ee4733",
+    "bytes": 8901,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/prompt_totals.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/prompt_totals.csv",
+    "sha256": "0aecf602786707d3c6aad6cd2ec0605d06d5ffcb6a1795efa91404a97dc5f8ea",
+    "bytes": 291,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/table_value_verification.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/table_value_verification.csv",
+    "sha256": "d447621debe712a0a40288cba187cd8eabd79627d3f92be423dd86f24f40606e",
+    "bytes": 3144,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/totals.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/totals.csv",
+    "sha256": "0e7a5ccf20900bfb2d94ca2c671d2d5f292ed6ba563db0b78b4a05cb2ebd890b",
+    "bytes": 367,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/verification.json": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S6/verification.json",
+    "sha256": "1331b86aac98ae849ebe868f283d5216a36461e8152efe778093e03144a6ae5e",
+    "bytes": 59203,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/01_cochrane_llama.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/01_cochrane_llama.tex",
+    "sha256": "9e2b477f6b73468db7345699ea462dd287958bd498d0cee7bdce7aa5464dd20d",
+    "bytes": 1270,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/02_plaba_llama.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/02_plaba_llama.tex",
+    "sha256": "b92a2fc5f2ca5a5080b97e425831fbc1293a773455f3acfc9966cc56dc0ca091",
+    "bytes": 1269,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/03_tsar2025_llama.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/03_tsar2025_llama.tex",
+    "sha256": "334d8af212c8edb501e57728b2d5565070aba56e9ac521500fed6e7cdceff09f",
+    "bytes": 1264,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/04_cochrane_mixtral.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/04_cochrane_mixtral.tex",
+    "sha256": "fc67f52321c6b4d558029e2758b2f427c33fa98dd396546e98956198f105362e",
+    "bytes": 1273,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/05_plaba_mixtral.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/05_plaba_mixtral.tex",
+    "sha256": "7d6390c05ffe9cbcad945c4c5107f030cac74b40abb4d88b68d75ddfb291fb4b",
+    "bytes": 1268,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/06_tsar2025_mixtral.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/06_tsar2025_mixtral.tex",
+    "sha256": "b7b46dd50ec17edb0efe074bc71961c20b690fae19bb35fb45a3f6350f11c2ef",
+    "bytes": 1269,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/S7_tablas_actualizadas.tex": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/S7_tablas_actualizadas.tex",
+    "sha256": "abd14e6a775ceb10bc3ae9a47d31cd31d3137bc6836991af5a74c60165cd2b30",
+    "bytes": 7618,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/all_20142_flags.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/all_20142_flags.csv",
+    "sha256": "f704a1392566292d548fb4eccff49a27acd9a8ff4a0a3f944fade14480918e50",
+    "bytes": 1390306,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/by_configuration_seed_162.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/by_configuration_seed_162.csv",
+    "sha256": "7332473bf7c261b35929b264586dbbdd3a93dcf8ac09f040286bc9b788dacd8f",
+    "bytes": 24224,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/by_model.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/by_model.csv",
+    "sha256": "e9bcd69dcf1f9339d5418cb7b05ec20a8c8880ee8c87e3dcc27e3fc4b9ac1960",
+    "bytes": 1159,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/by_strategy_mean_sd_90.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/by_strategy_mean_sd_90.csv",
+    "sha256": "6b090924835d5c8ae9e49b2a72a149b5bdd3d6d376cd704859f058d466b39382",
+    "bytes": 18578,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/few_metric_display_changes.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/few_metric_display_changes.csv",
+    "sha256": "7c551d6fc390e8462f6b1fc11fbaf8da7a850b38b9646a78c004a0d8500824f4",
+    "bytes": 4738,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/table_value_verification.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/table_value_verification.csv",
+    "sha256": "4a3a05a043cd09024e5fe97750c3456f34906745faca2bc715abe489611f5975",
+    "bytes": 24706,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/verification.json": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/S7/verification.json",
+    "sha256": "7dede6d11fef6d733a5aea2a1736ba1cc3d1dbcb4f2cdd778c738b992eb1afe3",
+    "bytes": 63832,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/figure/output/pdf/sari_differences_data.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/figure/output/pdf/sari_differences_data.csv",
+    "sha256": "f29ca92a4558687468b771a460ab2ae79df95073afea18f0515969d2f2c35421",
+    "bytes": 2910,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/figure/output/pdf/sari_differences_from_baseline.pdf": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/figure/output/pdf/sari_differences_from_baseline.pdf",
+    "sha256": "71b330e46eeb076ab29d650ab926629150f2e72db1d5907d4d86aabe9daefa22",
+    "bytes": 16963,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/figure/output/pdf/sari_differences_from_baseline.png": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/figure/output/pdf/sari_differences_from_baseline.png",
+    "sha256": "c3769789ed8bbd3ba6217ee6be238ea23b2503786e31124e2aaec9fc21b0c487",
+    "bytes": 361973,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/integration/figure/output/pdf/verification.json": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/integration/figure/output/pdf/verification.json",
+    "sha256": "c187f5b8b749a270bc5f33eccd5cb8bbb9acf5a9eb9dbd7f098023e335de6070",
+    "bytes": 5313,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/reanalyse_joint.py": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/reanalyse_joint.py",
+    "sha256": "58bab4f9672f0c674aff42e5a51d28000d3bccd684b908cd79d9f79ef1aafa98",
+    "bytes": 15754,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/reproduce_current.py": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/reproduce_current.py",
+    "sha256": "6138386633392ab125ce29b87c6304851ccb08a91f9275aa37c4c84b408755f2",
+    "bytes": 14315,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/results/all_scalar_contrasts.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/results/all_scalar_contrasts.csv",
+    "sha256": "89246ce88b774233b3ec6c3d2f24e2e23578cf96730ce46d3c78ad619c23f3b6",
+    "bytes": 21112,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/results/bootstrap_contrasts.npy": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/results/bootstrap_contrasts.npy",
+    "sha256": "ece038c1bfcadc605412c559b128fd766a7ef89b8d3bd27f8b04f4b262320560",
+    "bytes": 7360128,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/results/cell_estimates.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/results/cell_estimates.csv",
+    "sha256": "cc834d9a3c27f34ea8c4af3fabb25b2f60d36df085a5ab9a9a4bf2625cd49848",
+    "bytes": 14974,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/results/clusters.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/results/clusters.csv",
+    "sha256": "ee328d94bf4dbd2eb3e0b1e802c2b28051d78bcdf40c4414ca0b85b3ebe8fdf6",
+    "bytes": 8152,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/results/complete.json": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/results/complete.json",
+    "sha256": "2175f0c942a52d53e12e8bae34a9b4615c3dea42399361b6db7217dbbcbd4fb3",
+    "bytes": 123195,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/results/contrast_weights.npy": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/results/contrast_weights.npy",
+    "sha256": "92706f39c5f722a28ad123c701b902b324cb164cba8501e36839e7afb44fdf68",
+    "bytes": 119360,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/results/contrasts.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/results/contrasts.csv",
+    "sha256": "9608337c0d920b5ec611602eaf11fb26fc6e030074dd284a6c5202026df818b5",
+    "bytes": 5610,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/results/global_sari.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/results/global_sari.csv",
+    "sha256": "2e1af52b3d06627102871b27f99349fcfc3fbe7148682a4bc476b85e519d8d53",
+    "bytes": 3105,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/results/local_sari.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/results/local_sari.csv",
+    "sha256": "0c735397552f9878c4371c635b5c9860d224660170686f166bac35b47b07dbc9",
+    "bytes": 18141,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/results/omnibus_sari.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/results/omnibus_sari.csv",
+    "sha256": "83a4d74a0dd25fcb4b648b491aa7b9f1b54780e68d666e8ec9d8a9cb228f3cb1",
+    "bytes": 1450,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/results/six_metric_table_values.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/results/six_metric_table_values.csv",
+    "sha256": "d7de4aea22574be3be4910aa7f5209bee1d435f136de395c0e3a26396ba731fe",
+    "bytes": 39414,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/results/structural_means.csv": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/results/structural_means.csv",
+    "sha256": "91f6e85875048500608f74e17f0d2491badcbbe29a7c7f3566160e6608997a31",
+    "bytes": 4625,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/joint_analysis_20261127/results/sufficient_statistics.npz": {
+    "source": "experiments/metric_chunk_probe/joint_analysis_20261127/results/sufficient_statistics.npz",
+    "sha256": "49e572fa2afa5b7412090868ac4d2e81305292519bd98becc91094939aa466c0",
+    "bytes": 108107,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/native_tokenizer_current.py": {
+    "source": "experiments/metric_chunk_probe/native_tokenizer_current.py",
+    "sha256": "4a28b928a30bcab0ccc3cd353f2083af4f9d967c2e98c62819b2516b1a327df2",
+    "bytes": 3955,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/new_prompts_context/cochrane_iso_examples_few_metric.md": {
+    "source": "experiments/metric_chunk_probe/new_prompts_context/cochrane_iso_examples_few_metric.md",
+    "sha256": "6b7bc05ef377a134e8de0253ae6ca90f797ee078ee25ebff2bb093ff5c7028b4",
+    "bytes": 26856,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/new_prompts_context/cochrane_iso_few_metric.md": {
+    "source": "experiments/metric_chunk_probe/new_prompts_context/cochrane_iso_few_metric.md",
+    "sha256": "dd198b4705c43542bb3c4b5cff7879a0bf39edc059483d29e05074830ae7cc80",
+    "bytes": 16007,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/new_prompts_context/cochrane_minimal_few_metric.md": {
+    "source": "experiments/metric_chunk_probe/new_prompts_context/cochrane_minimal_few_metric.md",
+    "sha256": "b1db82cc4e6626f1b1395eb744df6b08ed58d7570807f5ffe05eb5be7e8f2c76",
+    "bytes": 12838,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/new_prompts_context/cochrane_selected_examples.csv": {
+    "source": "experiments/metric_chunk_probe/new_prompts_context/cochrane_selected_examples.csv",
+    "sha256": "cf6199ee2c870a6c9075dcf5b47a34b565c635fb0e6c9e23a1238685342aa58e",
+    "bytes": 12796,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/new_prompts_context/context_check_calibrated/per_input_token_counts.csv": {
+    "source": "experiments/metric_chunk_probe/new_prompts_context/context_check_calibrated/per_input_token_counts.csv",
+    "sha256": "2c8f206b2c0c1f6c2893ca80988f7e3e6578a57cb5cb2dcfc28c5d2472ee3b6a",
+    "bytes": 122134,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/new_prompts_context/context_check_calibrated/result.json": {
+    "source": "experiments/metric_chunk_probe/new_prompts_context/context_check_calibrated/result.json",
+    "sha256": "40713c8b9beb259f97654552ab01bce3fb3e23d7425a0ce9cb89148b43e12377",
+    "bytes": 420,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/new_prompts_context/context_check_calibrated/summary.csv": {
+    "source": "experiments/metric_chunk_probe/new_prompts_context/context_check_calibrated/summary.csv",
+    "sha256": "56790372f470541385b86d059ec405827348574a379a1e6bb7b737e76680cea0",
+    "bytes": 872,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/new_prompts_context/context_check_calibrated/tokenizer_calibration.csv": {
+    "source": "experiments/metric_chunk_probe/new_prompts_context/context_check_calibrated/tokenizer_calibration.csv",
+    "sha256": "ab57325753df56cbf07ac82d6934742b9d4ccead020b40f9edb9d94fbc307a3d",
+    "bytes": 560,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/new_prompts_context/manifest.json": {
+    "source": "experiments/metric_chunk_probe/new_prompts_context/manifest.json",
+    "sha256": "ef46c2172d3edc611a15c8a5e56202bd5787d8329ffbe195ae507dbe7c59c6ec",
+    "bytes": 7511,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/new_prompts_context/plaba_iso_examples_few_metric.md": {
+    "source": "experiments/metric_chunk_probe/new_prompts_context/plaba_iso_examples_few_metric.md",
+    "sha256": "ffcc1f5ddf85bb2e3228730f7fdef2828c3acf9a6e3dfcd9636e7727b5448a48",
+    "bytes": 26950,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/new_prompts_context/plaba_iso_few_metric.md": {
+    "source": "experiments/metric_chunk_probe/new_prompts_context/plaba_iso_few_metric.md",
+    "sha256": "822c7530d2c9f14ad59a6fc0010f549dd8ed352c3dc92828055408725f5d5b34",
+    "bytes": 16101,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/new_prompts_context/plaba_minimal_few_metric.md": {
+    "source": "experiments/metric_chunk_probe/new_prompts_context/plaba_minimal_few_metric.md",
+    "sha256": "86d597c157ee5f7c58dd8d0af0d6492f888c073205f2dfd32331d4c44410576d",
+    "bytes": 12932,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/new_prompts_context/selection_search.json": {
+    "source": "experiments/metric_chunk_probe/new_prompts_context/selection_search.json",
+    "sha256": "7e3bbba973af1425b80eafeb07a6e825c2c830145c9db8d42ba289a4637e638a",
+    "bytes": 4370,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/new_prompts_context/tsar2025_iso_examples_few_metric.md": {
+    "source": "experiments/metric_chunk_probe/new_prompts_context/tsar2025_iso_examples_few_metric.md",
+    "sha256": "05fe2fefc5ef75b3cb28ac4edd257110808adbcec9b4d6b11e2459f913c2bcab",
+    "bytes": 18247,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/new_prompts_context/tsar2025_iso_few_metric.md": {
+    "source": "experiments/metric_chunk_probe/new_prompts_context/tsar2025_iso_few_metric.md",
+    "sha256": "c904ce5884857e66a5acc6a9076511fdaaa3290bf3c392c29b2ed0adc52eb583",
+    "bytes": 7400,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/new_prompts_context/tsar2025_minimal_few_metric.md": {
+    "source": "experiments/metric_chunk_probe/new_prompts_context/tsar2025_minimal_few_metric.md",
+    "sha256": "803108e503fbb36da366a2cfc329215665703acb4b1deaed8a6919d1d96fcb7b",
+    "bytes": 4231,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/plaba/comparison.json": {
+    "source": "experiments/metric_chunk_probe/plaba/comparison.json",
+    "sha256": "d0a32bc64a58eecc380f6bd373dd3fe38815c48dbb7b9bfcc6162b501ec30af6",
+    "bytes": 2259,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/plaba/notebook_functions.py": {
+    "source": "experiments/metric_chunk_probe/plaba/notebook_functions.py",
+    "sha256": "5f4dae34123510673542b7e71a2de59a8b7e48758037c5f25f676ecb8d81ef5a",
+    "bytes": 6030,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/plaba/scored_candidates.csv": {
+    "source": "experiments/metric_chunk_probe/plaba/scored_candidates.csv",
+    "sha256": "d1f8a7a8a9a4dd05fe31685332032c3528f157dc95fc6be9b2e8ef58e86d5128",
+    "bytes": 470422,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/plaba/selected_examples.csv": {
+    "source": "experiments/metric_chunk_probe/plaba/selected_examples.csv",
+    "sha256": "67a4ad34b2358f8a00ccd8a6c3822d64f38a5cb752511d85bc842bca73cfcf1c",
+    "bytes": 12881,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/prepare_prompts.py": {
+    "source": "experiments/metric_chunk_probe/prepare_prompts.py",
+    "sha256": "e4c3e4161dc5d54ad634cd7fb37819a4167889747baa0c0ea22ab082d924cb92",
+    "bytes": 4362,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/run_llama.py": {
+    "source": "experiments/metric_chunk_probe/run_llama.py",
+    "sha256": "a0ff0292fc597a6c7516cecc8156ce5ce05e42366badea04399e98db7133fafd",
+    "bytes": 10317,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/run_mixtral.py": {
+    "source": "experiments/metric_chunk_probe/run_mixtral.py",
+    "sha256": "f3fdf74fd84b2bac8204bb9c7ec958ef6896ee4be3fb89a50b4bb9a09ea5299f",
+    "bytes": 6585,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/run_probe.py": {
+    "source": "experiments/metric_chunk_probe/run_probe.py",
+    "sha256": "02adcb29147d10589f8b35ca64bab116ecba92e1e01a358ffd667b9f8acbd36c",
+    "bytes": 5865,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/cochrane_iso_examples_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/cochrane_iso_examples_few_metric.complete.json",
+    "sha256": "2d628772e4d82959fb9dba83317f4531b9874ba26fb6666408ef8b1f6f99c8a9",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/cochrane_iso_examples_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/cochrane_iso_examples_few_metric.csv",
+    "sha256": "d5a0ae419239ba0e16568dc8a2a8e398013f58dd0ee71be94549ff20917343eb",
+    "bytes": 612054,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/cochrane_iso_examples_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/cochrane_iso_examples_few_metric.jsonl",
+    "sha256": "200eddcacf52e3f1375ed6fab9634b7451db549550b24ccd1c8366adb9312c38",
+    "bytes": 658052,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/cochrane_iso_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/cochrane_iso_few_metric.complete.json",
+    "sha256": "9af285f97baaaa79f6a393853d3379c536cc8204846e8a3fdea692b0bf378dde",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/cochrane_iso_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/cochrane_iso_few_metric.csv",
+    "sha256": "fbfa1b1cb5c31e2438a0f26ef5e194fc07e86f5138a065183aa6a1f1329def83",
+    "bytes": 596221,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/cochrane_iso_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/cochrane_iso_few_metric.jsonl",
+    "sha256": "e218851b42388edf5eea37a7881497ef1c1f83b9cd510530fea4cdba3aaef283",
+    "bytes": 641911,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/cochrane_minimal_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/cochrane_minimal_few_metric.complete.json",
+    "sha256": "d77dbd24d98b8af0842a8cf6d36c8ff88b5d19527093413de4260d7fcb279fc9",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/cochrane_minimal_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/cochrane_minimal_few_metric.csv",
+    "sha256": "6f0dae6e2dcae200d6494d4ef00b82ac6a20b85e1346662e363f11cd8e789240",
+    "bytes": 576002,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/cochrane_minimal_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/cochrane_minimal_few_metric.jsonl",
+    "sha256": "a17ffb3c953fbdefb3a70d05b1c86b8b210ecf7a9eaec3fe89a4010951d99026",
+    "bytes": 621312,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/plaba_iso_examples_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/plaba_iso_examples_few_metric.complete.json",
+    "sha256": "a5b5cc4f8876f1147e92d192686879241e24593f65f22886e8ce317e50b32af9",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/plaba_iso_examples_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/plaba_iso_examples_few_metric.csv",
+    "sha256": "d98afe9bbe166b7598b0a4bed9c8df3b2abec6a6d2039fb8d4085e664af301d6",
+    "bytes": 585783,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/plaba_iso_examples_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/plaba_iso_examples_few_metric.jsonl",
+    "sha256": "3c0d9a01f0d524730c34f955b3306ac5d16606e741b372cdd91edaf434d1495c",
+    "bytes": 640290,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/plaba_iso_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/plaba_iso_few_metric.complete.json",
+    "sha256": "23b712d88e819d8a443515b96f27693f4e62d4f975470dffdce196f5d78198d5",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/plaba_iso_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/plaba_iso_few_metric.csv",
+    "sha256": "e9cf00c4bad2031818b3b7735eb62cf302acca3503c51daa1d728a063bdb318a",
+    "bytes": 586525,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/plaba_iso_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/plaba_iso_few_metric.jsonl",
+    "sha256": "eb2422fdbdc461632bc83c0ca465b75ff388436a350435a5c80a623b41405563",
+    "bytes": 640754,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/plaba_minimal_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/plaba_minimal_few_metric.complete.json",
+    "sha256": "e39c3e94b36f650294d7f96aee32c5ebbeb72953f5d742046eabb9efdee0477f",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/plaba_minimal_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/plaba_minimal_few_metric.csv",
+    "sha256": "3a6584dd3f9a4b2b3a2fff71b2006eefe5ba23afae434cc62f163c837c4b4ee9",
+    "bytes": 569037,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/plaba_minimal_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/plaba_minimal_few_metric.jsonl",
+    "sha256": "9503efe9f950438ebdc046ac9cf1ee250cd07e22c39e7821bc92eb01983b7ff2",
+    "bytes": 622762,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/run_manifest.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/run_manifest.json",
+    "sha256": "b98c7d6932f93de4f6d0dd6a2bfe9d5d4dc4471489d77869f6ac9e8c316278b0",
+    "bytes": 8849,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/tsar2025_iso_examples_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/tsar2025_iso_examples_few_metric.complete.json",
+    "sha256": "2b0aa27e2e3b5983bc29165d3099b15bdbed7845ab9d7b1e48846d3b59695640",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/tsar2025_iso_examples_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/tsar2025_iso_examples_few_metric.csv",
+    "sha256": "e6eb6ea50a63b805cf64018a59bc5a67df95dd58462049ab944c4f62404a908f",
+    "bytes": 150921,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/tsar2025_iso_examples_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/tsar2025_iso_examples_few_metric.jsonl",
+    "sha256": "2546480139281dc5b3bdb04207d67a7f30b624c2aaff88a5e6063408b4deb8de",
+    "bytes": 187167,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/tsar2025_iso_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/tsar2025_iso_few_metric.complete.json",
+    "sha256": "41176ce4fd82ced92740a3745f89a80e16e8a0903329f6e3027e1f22b3704fce",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/tsar2025_iso_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/tsar2025_iso_few_metric.csv",
+    "sha256": "b1d147a0ac470f9ee4e2d5e0f2a175f7205a07c3a867b1c05f4c15f4b69dcd97",
+    "bytes": 148065,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/tsar2025_iso_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/tsar2025_iso_few_metric.jsonl",
+    "sha256": "2c21d0761e77d7ba15c80b83cf6d15ef4c7596f61e473a3141fab330db095cf8",
+    "bytes": 184212,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/tsar2025_minimal_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/tsar2025_minimal_few_metric.complete.json",
+    "sha256": "7a13c83d1301ed21ee44936ed8dcf4803d3b959dbc81466101bc3e3b03c1003a",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/tsar2025_minimal_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/tsar2025_minimal_few_metric.csv",
+    "sha256": "71a8aad9e7623baf6618b1e10f88da9a43e1bc6781767aa82bd1d036d4813351",
+    "bytes": 149523,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/llama/tsar2025_minimal_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/llama/tsar2025_minimal_few_metric.jsonl",
+    "sha256": "42df7a4170f54edf8d7fb39184434defadeaecc0723256d0051c7056fa311023",
+    "bytes": 185653,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_iso_examples_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_iso_examples_few_metric.complete.json",
+    "sha256": "f48ed750ae7023703d38d7270faec6a8d04499b2c26856a4d64cefde8601384c",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_iso_examples_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_iso_examples_few_metric.csv",
+    "sha256": "e8567fd85dd33724bbc4e06080d0860db7c9e8914a3fd683c59ca55884c737de",
+    "bytes": 623170,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_iso_examples_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_iso_examples_few_metric.jsonl",
+    "sha256": "586312b2bd99ccf47565e1b144605ced91b7c4abac9bcd21992009eac201549e",
+    "bytes": 668854,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_iso_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_iso_few_metric.complete.json",
+    "sha256": "ce1d11fbccfa6e55739267e1f80030fcd7aa77d456aaa1df160a352c96d12255",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_iso_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_iso_few_metric.csv",
+    "sha256": "c8bde5d376e750b15be8c61af2289d2614b6d5b0071afa94e15e749c9c142858",
+    "bytes": 620536,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_iso_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_iso_few_metric.jsonl",
+    "sha256": "a40e005e865d6623ad321036cdcca078b10cc8203586afdfa45fb26a929b970e",
+    "bytes": 666078,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_minimal_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_minimal_few_metric.complete.json",
+    "sha256": "cb3c71ba98dafa3fae25893703dcf0295f022bc5a3b30a52620505388c6cb3d7",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_minimal_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_minimal_few_metric.csv",
+    "sha256": "0128857d98d465055caac9471552147643096cbf702843b8c7661ec2b3d928a1",
+    "bytes": 613915,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_minimal_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/cochrane_minimal_few_metric.jsonl",
+    "sha256": "4215b3df6201ca1f4f1608383d0210876a5ba6d10d194e04c55917c33d0083ae",
+    "bytes": 659374,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/plaba_iso_examples_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/plaba_iso_examples_few_metric.complete.json",
+    "sha256": "7fe5459c8325f4e3f05c3d21a44245ddaf74b62707d671583425d0b2b4d52d2f",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/plaba_iso_examples_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/plaba_iso_examples_few_metric.csv",
+    "sha256": "a4873925e208e58d93753db714b61e3ccde5ebaccfa64886bcdd7f2f7437020c",
+    "bytes": 605715,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/plaba_iso_examples_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/plaba_iso_examples_few_metric.jsonl",
+    "sha256": "04c9c91d0326d78d11dd6c2ebd40c3abe30a09fc6c4302bb3acf240440075225",
+    "bytes": 659703,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/plaba_iso_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/plaba_iso_few_metric.complete.json",
+    "sha256": "826e100b40971f3316db41fba75a7424c8f5c6ff29df8e2a71c8ad245e01b9c7",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/plaba_iso_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/plaba_iso_few_metric.csv",
+    "sha256": "52d3beb4131d93da4f6aa8f2ffe8e3b61d3d53a831e237015ab7b94dfc0d1c74",
+    "bytes": 587997,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/plaba_iso_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/plaba_iso_few_metric.jsonl",
+    "sha256": "481e036ac117cf6fc7286931230febddbfbbd8ba123b85978ec6e5020934498c",
+    "bytes": 641850,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/plaba_minimal_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/plaba_minimal_few_metric.complete.json",
+    "sha256": "b1b5e692d0c0e1b19d46bf50e8b0722235b3b10d4875baa1a531a5889b3b7fd9",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/plaba_minimal_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/plaba_minimal_few_metric.csv",
+    "sha256": "bd48819f6dc396f93a91a785fcb7142aa264ee013cb23f5a8e509f90cdca3e83",
+    "bytes": 595311,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/plaba_minimal_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/plaba_minimal_few_metric.jsonl",
+    "sha256": "3edcbb154c6a561afde6b15a6f1dda2acb85f3520a24fd4cc96d6a2e170d6fc8",
+    "bytes": 649074,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/run_manifest.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/run_manifest.json",
+    "sha256": "95c1b9ff07212f395cdab91a2bb8bf4e84b7566b0f53cb4f891ecbd42eac0343",
+    "bytes": 7367,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_iso_examples_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_iso_examples_few_metric.complete.json",
+    "sha256": "173649f12c9863b3b4ced3661240acbb2ffe6e5c6e32a3902846829a1fcd56dd",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_iso_examples_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_iso_examples_few_metric.csv",
+    "sha256": "32732ab085b82396da029a90f51be3ae773a072b6273e799eca5c372738c9d00",
+    "bytes": 152520,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_iso_examples_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_iso_examples_few_metric.jsonl",
+    "sha256": "040be28edf01efdc184cf93453abad5cc920dca454e1f6c558d457c7c86bade4",
+    "bytes": 188675,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_iso_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_iso_few_metric.complete.json",
+    "sha256": "f2d98d928d1d91b0cd57fc33992360e193886b81773cc8f2b4974c86120f25ca",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_iso_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_iso_few_metric.csv",
+    "sha256": "2da1d799460efccd6af1b9ca01dd2d3e6bffe92aca2dbf1b2837a27319f7af3b",
+    "bytes": 149316,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_iso_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_iso_few_metric.jsonl",
+    "sha256": "743728f47d7bf1a22f678a8fa85e4d42311e8fa34abfb152652bf8f3a4bb34a5",
+    "bytes": 185471,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_minimal_few_metric.complete.json": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_minimal_few_metric.complete.json",
+    "sha256": "5e60647aa3d997954ecd765c1d4d52117dbc35bd6fa4bf35d244226c8666d44b",
+    "bytes": 185,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_minimal_few_metric.csv": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_minimal_few_metric.csv",
+    "sha256": "3ec28cb754f5e2e0fbbc15448067f81e8860c88be8d07672d3b2634090c56607",
+    "bytes": 156188,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_minimal_few_metric.jsonl": {
+    "source": "experiments/metric_chunk_probe/runs_context/mixtral/tsar2025_minimal_few_metric.jsonl",
+    "sha256": "957fc354f0cb6c6f573c53a8e6a088085f9d67be7d9cdc5c540985033da7f091",
+    "bytes": 192365,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/select_context_variant.py": {
+    "source": "experiments/metric_chunk_probe/select_context_variant.py",
+    "sha256": "088e15491e5a4821913ff695341753f3e0ddb14525be812b4150b4ab95f08ba8",
+    "bytes": 7446,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/tsar2025/comparison.json": {
+    "source": "experiments/metric_chunk_probe/tsar2025/comparison.json",
+    "sha256": "fa496f5a88100cdffa48f0d2f2a7ba6311f2c77fffa6ea1e615ee5e590aaf69d",
+    "bytes": 2242,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/tsar2025/notebook_functions.py": {
+    "source": "experiments/metric_chunk_probe/tsar2025/notebook_functions.py",
+    "sha256": "5f4dae34123510673542b7e71a2de59a8b7e48758037c5f25f676ecb8d81ef5a",
+    "bytes": 6030,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/tsar2025/scored_candidates.csv": {
+    "source": "experiments/metric_chunk_probe/tsar2025/scored_candidates.csv",
+    "sha256": "8a5b0324b2cbf1bee7ec7a1920b19b1664684879fa51a540d479dca76430c4a2",
+    "bytes": 12577,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "experiments/metric_chunk_probe/tsar2025/selected_examples.csv": {
+    "source": "experiments/metric_chunk_probe/tsar2025/selected_examples.csv",
+    "sha256": "a7c17626a1ec279c1a4fd297f057cc646006db8464084894812c40e335766577",
+    "bytes": 4178,
+    "note": "Current quantitative artifacts; checked against the active 162-run study."
+  },
+  "ablation_materials_verification.json": {
+    "source": "publication/iso4simplify-paper/ablation_materials_verification.json",
+    "sha256": "f3151b4968289c3aa7d420918c0781635d3774146952ff55fd41096f1d1aef71",
+    "bytes": 3444,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation/combined/README.md": {
+    "source": "publication/iso4simplify-paper/experiments/focused_ablation/combined/README.md",
+    "sha256": "4a0378efefe9c6cae25bd92f4dc86c9f535e91f5fd109a658633d24e04082bde",
+    "bytes": 780,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/PUBLICATION_NOTES.md": {
+    "source": "publication/iso4simplify-paper/experiments/focused_ablation_clustered_20261201/PUBLICATION_NOTES.md",
+    "sha256": "b59b410cc519523aefcca6fbb01fd2ebc15ba320d3bde2e768b6fd19acb5bdb8",
+    "bytes": 2658,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/README.md": {
+    "source": "experiments/focused_ablation_clustered_20261201/README.md",
+    "sha256": "0934e3de43e39e68a0b2dfe7afc40d123a1b3c5ea417d06ce79b8d9e9cba06c5",
+    "bytes": 4896,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/analyze.py": {
+    "source": "experiments/focused_ablation_clustered_20261201/analyze.py",
+    "sha256": "060893da6950361f133baec4a49129691c82b0037a8998df12aaacebece3db46",
+    "bytes": 24813,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/requirements-statistics.txt": {
+    "source": "experiments/focused_ablation_clustered_20261201/requirements-statistics.txt",
+    "sha256": "e056485cb8eedd20c04336a3bb246adeae471bb949d6365366aa02b609d6fe57",
+    "bytes": 162,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/results/REPORT.md": {
+    "source": "experiments/focused_ablation_clustered_20261201/results/REPORT.md",
+    "sha256": "256642838563d4ffcc4b74496cde190ab622dbd113eec8c95439325cac7fbae1",
+    "bytes": 4740,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/results/S6_primary.tex": {
+    "source": "experiments/focused_ablation_clustered_20261201/results/S6_primary.tex",
+    "sha256": "ee18d7d8235e675bc1e3dec27c7fc027c905e690bdcaf09106dbfd429bf701a4",
+    "bytes": 2276,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/results/S6_secondary.tex": {
+    "source": "experiments/focused_ablation_clustered_20261201/results/S6_secondary.tex",
+    "sha256": "205effe2e11189f1223b522dc7c0552799e60a218a928deeab57580f13391d20",
+    "bytes": 2331,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/results/S6_tables_preview.tex": {
+    "source": "experiments/focused_ablation_clustered_20261201/results/S6_tables_preview.tex",
+    "sha256": "c331b208f957a8e768d7f3ddb5a74086db8a7621477da38cdb92ea4981bab55d",
+    "bytes": 202,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/results/all_24_contrasts.csv": {
+    "source": "experiments/focused_ablation_clustered_20261201/results/all_24_contrasts.csv",
+    "sha256": "bbc3e48e6b1b3ccd3dea84dab8e331bb36430c6aa3677f5c4e76840f98a8e746",
+    "bytes": 7064,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/results/bootstrap_contrasts.npy": {
+    "source": "experiments/focused_ablation_clustered_20261201/results/bootstrap_contrasts.npy",
+    "sha256": "d9d657697f84c6fee5798186a937d41e3e204636a190bee3651fcec4293fa64b",
+    "bytes": 1920128,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/results/cell_estimates.csv": {
+    "source": "experiments/focused_ablation_clustered_20261201/results/cell_estimates.csv",
+    "sha256": "22d36c6c81505b0a66590f47bef8f5a04232623be6208fe026964e3f56810257",
+    "bytes": 1828,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/results/clusters.csv": {
+    "source": "experiments/focused_ablation_clustered_20261201/results/clusters.csv",
+    "sha256": "d3025c2921d71ede88d181c29a28890b7f53f1e9c5ae21ccb5641c9b88ad52fb",
+    "bytes": 11265,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/results/comparison_previous_vs_clustered.csv": {
+    "source": "experiments/focused_ablation_clustered_20261201/results/comparison_previous_vs_clustered.csv",
+    "sha256": "342de6e0150e5d785472587a1298d9f376e070cea5d84c69803f508ff55345f1",
+    "bytes": 10373,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/results/complete.json": {
+    "source": "experiments/focused_ablation_clustered_20261201/results/complete.json",
+    "sha256": "c509eb90c811fd85b66ef2302f945b4ae4cc31463f48014e1eabe65bc0c11448",
+    "bytes": 1309,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/results/delivery_validation.json": {
+    "source": "experiments/focused_ablation_clustered_20261201/results/delivery_validation.json",
+    "sha256": "42308e1dfcc554c07f32579ba62b7070a83ebece203d8489202c720c6b3a8480",
+    "bytes": 473,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/results/methodology.json": {
+    "source": "experiments/focused_ablation_clustered_20261201/results/methodology.json",
+    "sha256": "dd4d5c09e637bde752cad02b0be6d600c78d66b6affeacb9cfd8ea35148d64a3",
+    "bytes": 12657,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/results/sufficient_statistics.npz": {
+    "source": "experiments/focused_ablation_clustered_20261201/results/sufficient_statistics.npz",
+    "sha256": "eb79b88f80629dcea47c419c654baf521c6bb2679eacb76854b1a883de1ab579",
+    "bytes": 14171,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/results/verification.json": {
+    "source": "experiments/focused_ablation_clustered_20261201/results/verification.json",
+    "sha256": "bf80842a10381a8291b0cdcbdd10d56ecb92313b8d5f5fc5e00eefedc2a1cab5",
+    "bytes": 44792,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/test_analysis.py": {
+    "source": "experiments/focused_ablation_clustered_20261201/test_analysis.py",
+    "sha256": "6d91e7016f9943f15d7130a4db55e97908e632c41d953e18ecac96b7ba3c8727",
+    "bytes": 3656,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "experiments/focused_ablation_clustered_20261201/verify_materials.py": {
+    "source": "publication/iso4simplify-paper/experiments/focused_ablation_clustered_20261201/verify_materials.py",
+    "sha256": "797fc072ab02167ee0b59825b36ec80e42536ce2fdce238d7d9f471006a1e7e1",
+    "bytes": 3542,
+    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
   }
 }

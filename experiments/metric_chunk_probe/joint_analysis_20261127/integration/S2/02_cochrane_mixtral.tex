@@ -1,0 +1,33 @@
+\begin{table}[p]
+\centering
+\caption{Results on the Cochrane test set for Mixtral~8x7B ($n=125$). Bold values indicate the best score for each metric (lowest for FKGL, highest for the others). \rev{$^\dagger$The ISO+examples zero-shot configuration reached the 512-token generation limit for 29 of 125 outputs (23.2\%). Comparisons involving this configuration should therefore be interpreted cautiously because the generation limit may affect its scores.}}
+\label{tab:cochrane_mixtral}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrr}
+\toprule
+Prompt type & Strategy & BLEU & SARI & BERTScore-F1 & MeaningBERT & FKGL & FRE \\
+\midrule
+\multirow{5}{*}{Baseline} & zero & 10.87 & 38.52 & 86.70 & 73.19 & 11.45 & 41.70 \\
+ & \rev{one} & \rev{10.15 $\pm$ 1.02} & \rev{39.43 $\pm$ 0.15} & \rev{87.28 $\pm$ 0.06} & \rev{73.23 $\pm$ 1.49} & \rev{11.95 $\pm$ 0.03} & \rev{40.39 $\pm$ 0.86} \\
+ & \rev{few-random} & \rev{10.41 $\pm$ 0.65} & \textbf{\rev{39.44}} \rev{$\pm$ 0.14} & \rev{87.38} \rev{$\pm$ 0.04} & \rev{73.91 $\pm$ 1.11} & \rev{12.28 $\pm$ 0.18} & \rev{38.45 $\pm$ 0.16} \\
+ & few-metric & \rev{9.45} & \rev{39.09} & \textbf{\rev{87.39}} & \rev{71.42} & \rev{11.62} & \rev{42.65} \\
+ & \rev{few-retrieval} & \rev{10.56} & \rev{39.07} & \rev{87.16} & \rev{75.01} & \rev{12.22} & \rev{38.19} \\
+ \midrule
+\multirow{5}{*}{ISO} & zero & 8.38 & 36.78 & 85.89 & 74.58 & \textbf{10.42} & 43.66 \\
+ & \rev{one} & \rev{10.03 $\pm$ 0.23} & \rev{38.38 $\pm$ 0.22} & \rev{86.83 $\pm$ 0.12} & \rev{72.62 $\pm$ 1.45} & \rev{11.51 $\pm$ 0.17} & \rev{41.27 $\pm$ 0.88} \\
+ & \rev{few-random} & \rev{10.31 $\pm$ 0.86} & \rev{38.79 $\pm$ 0.52} & \rev{87.10 $\pm$ 0.19} & \rev{73.75 $\pm$ 1.26} & \rev{12.02 $\pm$ 0.12} & \rev{38.62 $\pm$ 1.55} \\
+ & few-metric & \rev{10.04} & \rev{38.66} & \rev{87.12} & \rev{73.31} & \rev{11.55} & \rev{41.94} \\
+ & \rev{few-retrieval} & \rev{10.88} & \rev{38.22} & \rev{86.87} & \rev{75.04} & \rev{11.99} & \rev{37.79} \\
+ \midrule
+\multirow{5}{*}{ISO+examples} & zero$^\dagger$ & 11.20 & 37.12 & 85.91 & \textbf{76.43} & 10.47 & 44.98 \\
+ & \rev{one} & \rev{11.22 $\pm$ 0.62} & \rev{38.10 $\pm$ 0.02} & \rev{86.53 $\pm$ 0.18} & \rev{74.12 $\pm$ 0.31} & \rev{11.08 $\pm$ 0.16} & \rev{43.38 $\pm$ 0.58} \\
+ & \rev{few-random} & \rev{11.82 $\pm$ 0.41} & \rev{38.07 $\pm$ 0.32} & \rev{86.64 $\pm$ 0.17} & \rev{74.45 $\pm$ 0.99} & \rev{11.30 $\pm$ 0.29} & \rev{42.14 $\pm$ 0.69} \\
+ & few-metric & \rev{10.65} & \rev{37.46} & \rev{86.31} & \rev{73.73} & \rev{10.77} & \textbf{\rev{45.48}} \\
+ & \rev{few-retrieval} & \textbf{\rev{12.37}} & \rev{38.16} & \rev{86.46} & \rev{75.44} & \rev{11.43} & \rev{40.63} \\
+ \bottomrule
+\end{tabular}%
+}
+\end{table}
+\clearpage

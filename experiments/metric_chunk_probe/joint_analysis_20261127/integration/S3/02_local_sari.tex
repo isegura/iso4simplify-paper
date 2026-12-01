@@ -1,0 +1,94 @@
+\begingroup
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{lllrrr}
+\caption{SARI comparisons within each model--dataset combination.}\label{tab:unified_local_sari}\\
+\toprule
+Model & Dataset & Contrast & $\Delta$ & 95\% bootstrap CI & $q_{BH}$ \\
+\midrule
+\endfirsthead
+\toprule
+Model & Dataset & Contrast & $\Delta$ & 95\% bootstrap CI & $q_{BH}$ \\
+\midrule
+\endhead
+Llama & Cochrane & ISO -- Baseline & +0.826 & [+0.435, +1.214] & $<0.001$ \\
+Llama & Cochrane & ISO+examples -- Baseline & +0.817 & [+0.191, +1.460] & 0.023 \\
+Llama & Cochrane & ISO+examples -- ISO & -0.009 & [-0.394, +0.387] & 0.965 \\
+Llama & Cochrane & One -- Zero & -0.107 & [-0.480, +0.283] & 0.630 \\
+Llama & Cochrane & Few-random -- Zero & +0.065 & [-0.397, +0.548] & 0.799 \\
+Llama & Cochrane & Few-metric -- Zero & -0.216 & [-0.637, +0.214] & 0.408 \\
+Llama & Cochrane & Retrieval -- Zero & +0.581 & [+0.059, +1.125] & 0.064 \\
+Llama & Cochrane & Few-random -- One & +0.173 & [-0.117, +0.466] & 0.338 \\
+Llama & Cochrane & Few-metric -- One & -0.108 & [-0.439, +0.230] & 0.604 \\
+Llama & Cochrane & Retrieval -- One & +0.688 & [+0.234, +1.185] & 0.011 \\
+Llama & Cochrane & Few-metric -- Few-random & -0.281 & [-0.677, +0.101] & 0.219 \\
+Llama & Cochrane & Retrieval -- Few-random & +0.515 & [+0.056, +0.999] & 0.065 \\
+Llama & Cochrane & Retrieval -- Few-metric & +0.796 & [+0.316, +1.301] & 0.005 \\
+Llama & PLABA & ISO -- Baseline & +1.793 & [+1.346, +2.253] & $<0.001$ \\
+Llama & PLABA & ISO+examples -- Baseline & +2.375 & [+1.771, +2.977] & $<0.001$ \\
+Llama & PLABA & ISO+examples -- ISO & +0.582 & [+0.227, +0.951] & 0.005 \\
+Llama & PLABA & One -- Zero & -0.106 & [-0.532, +0.321] & 0.672 \\
+Llama & PLABA & Few-random -- Zero & +1.546 & [+1.079, +2.009] & $<0.001$ \\
+Llama & PLABA & Few-metric -- Zero & +0.902 & [+0.387, +1.409] & 0.002 \\
+Llama & PLABA & Retrieval -- Zero & +1.921 & [+1.289, +2.573] & $<0.001$ \\
+Llama & PLABA & Few-random -- One & +1.652 & [+1.314, +1.994] & $<0.001$ \\
+Llama & PLABA & Few-metric -- One & +1.008 & [+0.549, +1.471] & $<0.001$ \\
+Llama & PLABA & Retrieval -- One & +2.027 & [+1.501, +2.570] & $<0.001$ \\
+Llama & PLABA & Few-metric -- Few-random & -0.644 & [-1.090, -0.193] & 0.015 \\
+Llama & PLABA & Retrieval -- Few-random & +0.375 & [-0.125, +0.888] & 0.215 \\
+Llama & PLABA & Retrieval -- Few-metric & +1.019 & [+0.345, +1.677] & 0.008 \\
+Llama & TSAR & ISO -- Baseline & -0.240 & [-0.832, +0.385] & 0.544 \\
+Llama & TSAR & ISO+examples -- Baseline & -0.725 & [-1.487, +0.065] & 0.122 \\
+Llama & TSAR & ISO+examples -- ISO & -0.485 & [-0.982, +0.000] & 0.098 \\
+Llama & TSAR & One -- Zero & +0.982 & [+0.490, +1.493] & $<0.001$ \\
+Llama & TSAR & Few-random -- Zero & +1.676 & [+1.079, +2.309] & $<0.001$ \\
+Llama & TSAR & Few-metric -- Zero & +0.599 & [-0.179, +1.394] & 0.203 \\
+Llama & TSAR & Retrieval -- Zero & +0.750 & [-0.055, +1.568] & 0.122 \\
+Llama & TSAR & Few-random -- One & +0.694 & [+0.326, +1.073] & $<0.001$ \\
+Llama & TSAR & Few-metric -- One & -0.382 & [-1.054, +0.270] & 0.338 \\
+Llama & TSAR & Retrieval -- One & -0.231 & [-0.958, +0.508] & 0.605 \\
+Llama & TSAR & Few-metric -- Few-random & -1.077 & [-1.709, -0.461] & 0.003 \\
+Llama & TSAR & Retrieval -- Few-random & -0.926 & [-1.609, -0.261] & 0.016 \\
+Llama & TSAR & Retrieval -- Few-metric & +0.151 & [-0.555, +0.856] & 0.708 \\
+Mixtral & Cochrane & ISO -- Baseline & -0.943 & [-1.266, -0.628] & $<0.001$ \\
+Mixtral & Cochrane & ISO+examples -- Baseline & -1.327 & [-1.810, -0.855] & $<0.001$ \\
+Mixtral & Cochrane & ISO+examples -- ISO & -0.384 & [-0.765, -0.017] & 0.086 \\
+Mixtral & Cochrane & One -- Zero & +1.166 & [+0.637, +1.728] & $<0.001$ \\
+Mixtral & Cochrane & Few-random -- Zero & +1.299 & [+0.741, +1.868] & $<0.001$ \\
+Mixtral & Cochrane & Few-metric -- Zero & +0.934 & [+0.267, +1.586] & 0.012 \\
+Mixtral & Cochrane & Retrieval -- Zero & +1.014 & [+0.344, +1.686] & 0.008 \\
+Mixtral & Cochrane & Few-random -- One & +0.133 & [-0.201, +0.485] & 0.544 \\
+Mixtral & Cochrane & Few-metric -- One & -0.232 & [-0.665, +0.204] & 0.379 \\
+Mixtral & Cochrane & Retrieval -- One & -0.151 & [-0.650, +0.344] & 0.614 \\
+Mixtral & Cochrane & Few-metric -- Few-random & -0.365 & [-0.873, +0.081] & 0.203 \\
+Mixtral & Cochrane & Retrieval -- Few-random & -0.284 & [-0.791, +0.204] & 0.338 \\
+Mixtral & Cochrane & Retrieval -- Few-metric & +0.080 & [-0.501, +0.674] & 0.799 \\
+Mixtral & PLABA & ISO -- Baseline & -0.591 & [-0.989, -0.188] & 0.011 \\
+Mixtral & PLABA & ISO+examples -- Baseline & -0.180 & [-0.693, +0.325] & 0.570 \\
+Mixtral & PLABA & ISO+examples -- ISO & +0.411 & [-0.095, +0.924] & 0.184 \\
+Mixtral & PLABA & One -- Zero & +1.294 & [+0.745, +1.825] & $<0.001$ \\
+Mixtral & PLABA & Few-random -- Zero & +2.484 & [+1.851, +3.123] & $<0.001$ \\
+Mixtral & PLABA & Few-metric -- Zero & +1.659 & [+0.981, +2.349] & $<0.001$ \\
+Mixtral & PLABA & Retrieval -- Zero & +2.330 & [+1.616, +3.049] & $<0.001$ \\
+Mixtral & PLABA & Few-random -- One & +1.190 & [+0.815, +1.569] & $<0.001$ \\
+Mixtral & PLABA & Few-metric -- One & +0.365 & [-0.182, +0.896] & 0.257 \\
+Mixtral & PLABA & Retrieval -- One & +1.036 & [+0.489, +1.573] & $<0.001$ \\
+Mixtral & PLABA & Few-metric -- Few-random & -0.825 & [-1.395, -0.279] & 0.011 \\
+Mixtral & PLABA & Retrieval -- Few-random & -0.153 & [-0.677, +0.357] & 0.622 \\
+Mixtral & PLABA & Retrieval -- Few-metric & +0.672 & [+0.022, +1.337] & 0.088 \\
+Mixtral & TSAR & ISO -- Baseline & -1.600 & [-2.332, -0.859] & $<0.001$ \\
+Mixtral & TSAR & ISO+examples -- Baseline & -0.193 & [-1.015, +0.651] & 0.687 \\
+Mixtral & TSAR & ISO+examples -- ISO & +1.407 & [+0.820, +1.988] & $<0.001$ \\
+Mixtral & TSAR & One -- Zero & +1.695 & [+1.019, +2.381] & $<0.001$ \\
+Mixtral & TSAR & Few-random -- Zero & +2.032 & [+1.380, +2.709] & $<0.001$ \\
+Mixtral & TSAR & Few-metric -- Zero & +2.247 & [+1.459, +3.036] & $<0.001$ \\
+Mixtral & TSAR & Retrieval -- Zero & +2.731 & [+1.830, +3.685] & $<0.001$ \\
+Mixtral & TSAR & Few-random -- One & +0.337 & [-0.116, +0.783] & 0.215 \\
+Mixtral & TSAR & Few-metric -- One & +0.552 & [-0.086, +1.193] & 0.156 \\
+Mixtral & TSAR & Retrieval -- One & +1.036 & [+0.331, +1.769] & 0.013 \\
+Mixtral & TSAR & Few-metric -- Few-random & +0.215 & [-0.373, +0.829] & 0.570 \\
+Mixtral & TSAR & Retrieval -- Few-random & +0.699 & [+0.018, +1.428] & 0.102 \\
+Mixtral & TSAR & Retrieval -- Few-metric & +0.484 & [-0.310, +1.297] & 0.333 \\
+\bottomrule
+\end{longtable}
+\endgroup

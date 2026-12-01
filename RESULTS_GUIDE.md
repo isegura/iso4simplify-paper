@@ -1,40 +1,55 @@
 # Results and artifact map
 
-## Main study
+## Current main study
+
+The active 162 runs are listed in
+`experiments/metric_chunk_probe/joint_analysis_20261127/current_configurations.csv`.
+This manifest excludes the 18 superseded metric-based runs from the active study.
 
 | Material | Location |
 | --- | --- |
-| Current six-metric results for all 90 strategy cells (means/SDs in long form) | `results/main_metrics_full_precision.csv` |
-| Original 72 prediction files | `outputs/llama_512/`, `outputs/mixtral_512/` |
-| Additional 72 prediction files | `experiments/reviewer2_concern2/predictions/{model}/seed_{44,46}/` |
-| Random-condition item metrics and corpus BLEU | `experiments/reviewer2_concern2/evaluation/metrics/` |
-| Retrieval 18 prediction files and item metrics | `experiments/reviewer2_concern5/prepared_retrieval_20261102/predictions/`, `evaluation/` |
-| Retrieval selected demonstrations, reference assignment and token counts | Same retrieval folder: `selected_examples.csv`, `tsar_reference_assignment.csv`, `token_counts.csv` |
-| Current global/local SARI contrasts | `experiments/joint_analysis_all_pairs/results/global_sari.csv`, `local_sari.csv` |
-| Joint-model fit, covariance and Wald tests | `experiments/joint_analysis_final/results/` (parent-fit dependency; scalar contrasts there are superseded by the all-pairs folder) |
-| Output descriptors, 162 runs and 90 mean/SD rows | `experiments/reviewer2_concern3/integration_20261112/` |
-| Input lengths and generation-limit audit | `experiments/reviewer2_concern4/updated_scope_20261110/` |
-| Automatic screening, all 20,142 outputs | `experiments/reviewer2_concern7/integration_20261112/` |
-| Figure and plotted SARI data | `experiments/reviewer2_concern11/output/pdf/` |
-| Full outputs and lowest-15-SARI reports | `experiments/html_reports_20261113/reports/index.html` |
+| All six metrics for the 90 strategy cells | `results/main_metrics_full_precision.csv` |
+| Current analysis, documentation and portable reproduction | `experiments/metric_chunk_probe/joint_analysis_20261127/` |
+| Current 18 metric-based prediction files and run certificates | `experiments/metric_chunk_probe/runs_context/{model}/` |
+| Current metric-based item scores and corpus BLEU summaries | `experiments/metric_chunk_probe/evaluation_six_metrics/{model}/` |
+| Final metric-based prompts, demonstration selections and context checks | `experiments/metric_chunk_probe/new_prompts_context/` |
+| Current global/local SARI contrasts and Wald tests | Current analysis folder: `results/global_sari.csv`, `local_sari.csv`, `omnibus_sari.csv` |
+| Main-study output descriptors (Moses) | Current analysis folder: `integration/S4_moses_all/` |
+| Input lengths, generation-limit audit and screening | Current analysis folder: `integration/S5/`, `S6/`, `S7/` |
+| Current figure and plotted SARI data | Current analysis folder: `integration/figure/output/pdf/` |
+| All saved outputs and lowest-15-SARI reports | `experiments/html_reports_20261113/reports/index.html` |
+| Additional random-selection runs and item scores | `experiments/reviewer2_concern2/predictions/`, `evaluation/metrics/` |
+| Retrieval runs, scores, selected demonstrations and token counts | `experiments/reviewer2_concern5/prepared_retrieval_20261102/` |
+
+The original `outputs/*_512/` folders retain 72 runs for provenance. Only 54 of
+those remain active; their 18 metric-based runs are superseded by the current
+files above. Together with 72 additional seed runs, 18 retrieval runs and 18
+current metric-based runs, the active study still contains 162 configurations
+and 20,142 outputs. Do not combine earlier and current versions as replications.
+
+`joint_analysis_final`, `joint_analysis_all_pairs` and the earlier descriptor,
+input-length and screening folders remain provenance dependencies. Their older
+result files are not the current main-study tables.
 
 ## Separate supporting experiments
 
-- Organization/summary ablation: `experiments/focused_ablation/combined/`; current primary and secondary tests are under `combined/wilcoxon_bh/`. Model-specific raw outputs, per-item scores and earlier permutation/Holm robustness evidence are preserved in the same experiment tree.
-- Repetition-penalty diagnostic: `experiments/reviewer2_concern4/repeat_penalty/cochrane_iso_shared_subset/`. The diagnostic compares selected existing penalty-1.1 outputs against penalty-1.0 reruns. It is not representative of full-test-set failure frequencies or overall quality.
-- Original qualitative error-analysis evidence: `error_analysis_candidates_512/`. These historical selections use the original experiment set. The new complete reports do not redefine the paper's qualitative sample or introduce new qualitative judgments.
-
-The released five item-level metrics exclude BLEU: corpus BLEU is stored with run-level evaluation summaries. The two TSAR references are used jointly where required. Never average sentence BLEU values to reconstruct corpus BLEU.
+- Definitive organization/summary ablation: `experiments/focused_ablation_clustered_20261201/`.
+  The 24 CR1 mean contrasts are in `results/all_24_contrasts.csv`, and their
+  comparison with the previous analysis is in `results/comparison_previous_vs_clustered.csv`.
+  Bootstrap draws, sufficient statistics, methodology, tests and LaTeX table
+  proposals are included. Historical Wilcoxon/BH results remain in
+  `experiments/focused_ablation/combined/wilcoxon_bh/` for provenance and are
+  superseded for definitive inference.
+- Repetition-penalty diagnostic:
+  `experiments/reviewer2_concern4/repeat_penalty/cochrane_iso_shared_subset/`.
+  Its 62 paired outputs cover 31 selected texts and are not part of the main-study totals.
 
 ## Qualitative error analysis
 
 [Selected reports and evidence](experiments/error_analysis_revision_20261125/index.html)
-cover 18 configurations and 270 selected outputs. Mixtral on TSAR uses
-ISO+examples with metric-based few-shot prompting as High-SARI, ISO zero-shot as
-Low-SARI, and baseline retrieval as Comparative. Each report contains complete
-sources, all evaluation references, generated simplifications, metrics and word
-counts. Review notes are AI-assisted and remain subject to author validation.
-
-The package also includes matched random/retrieval reports for the five selected
-model–dataset pairs that share a prompt type. These illustrative cases do not
-establish error frequencies, reader comprehension or ISO adherence.
+cover 18 configurations and 270 selected outputs. Mixtral on TSAR uses ISO+examples
+with metric-based few-shot as High-SARI, ISO zero-shot as Low-SARI, and baseline
+retrieval as Comparative. Five selected same-prompt random/retrieval groups provide
+118 matched input pairs; four have explicitly documented comparison notes.
+AI-assisted examples and screening indicators are not validated error-frequency
+or ISO-adherence estimates.

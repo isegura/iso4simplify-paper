@@ -1,31 +1,94 @@
 # Reproducibility
 
-## Recorded settings
+## Numeric reproduction without inference
 
-Both local instruction-tuned models use an 8,192-token context and a 512-token generation limit. Recorded decoding settings are temperature 0, top-k 1, top-p 1.0, generation seed 42, repetition penalty 1.1 and repeat-last-n 64. The dedicated penalty diagnostic changes repetition penalty to 1.0. Demonstration-selection seeds and the diagnostic-subset sampling seed are separate from generation seed.
-
-Model identifiers are `llama3.1:8b` and `mixtral:latest`; quantization formats reported for the study are Q4_K_M and Q4_0, respectively. Model tags are mutable. Saved provenance and metadata should be consulted when reproducing a particular run; fixed decoding parameters alone do not ensure identical outputs across environments.
-
-The recorded Ollama version for the initial inference environment was v0.23.1.
-
-## Inspect and rebuild reports without inference
-
-Open `experiments/html_reports_20261113/reports/index.html` locally. To rebuild those HTML files from saved predictions and scores:
+Use the versions in `requirements_windows.txt` and run from the repository root:
 
 ```powershell
-python experiments/html_reports_20261113/build_reports.py
+python -B experiments/metric_chunk_probe/joint_analysis_20261127/reproduce_current.py --output reproduction_current
 ```
 
-The builder never runs inference or recomputes metrics. Its manifest and verification file record coverage and source hashes. Source paths are retained from the working analysis tree.
+The output directory must be new. This command reads the active 162 runs and
+their saved item scores, recomputes corpus BLEU, mean/SD tables, the joint SARI
+analysis and bootstrap intervals, Moses output descriptors, input lengths,
+generation-limit counts and automatic screening. It compares the values against
+the published files. It does not call Ollama, download models, or evaluate neural
+metrics again. BERTScore, MeaningBERT and the other saved item metrics remain inputs.
 
-Other descriptive and statistical scripts are provided alongside their frozen inputs and results. The current main statistical entry point is `experiments/joint_analysis_all_pairs/run_analysis.py`; it depends on `joint_analysis_final` and the shared statistics code in `reviewer2_concern2`. Read each program's arguments before execution: `--execute` may run an analysis or, for generation programs, model inference. No command has been run merely by assembling this release candidate. Full end-to-end reproduction has not been tested in a clean environment.
+The authoritative run map is
+`experiments/metric_chunk_probe/joint_analysis_20261127/current_configurations.csv`.
+Earlier fixed metric-based runs are retained as provenance and are not counted again.
 
-## Inference entry points
+## Separate ablation analysis
 
-- Original conditions: root `main.py` and saved `prompts/`.
-- Additional random selections: `experiments/reviewer2_concern2/study.py`, manifests and frozen demonstrations.
-- Retrieval: `experiments/reviewer2_concern5/prepared_study.py` and `prepared_retrieval_20261102/`.
-- Ablation: root `run_focused_ablation.py` and the saved ablation prompts/manifests.
-- Penalty diagnostic: `experiments/reviewer2_concern4/repeat_penalty/cochrane_iso_shared_subset/study.py`.
+The definitive ablation analysis is independent of the 162-configuration main
+study. It fits one joint model of 30 configuration means with source-clustered
+CR1 covariance, two-sided t tests, and BH adjustment separately for 12 primary
+and 12 secondary contrasts. The estimand remains the mean difference across
+source-reference pairs. PLABA has 148 pairs from 110 sources, 38 with two pairs.
+All references and configurations of a source share its bootstrap multiplicity.
+There are 10,000 percentile bootstrap replicates, seed 20261104, with pointwise
+95% intervals. Local t degrees of freedom are 124, 109 and 99 by dataset.
 
-Use a separate output directory when reproducing generation. Some historical scripts contain workstation-specific paths and completion checks; inspect these before execution. Released results can be inspected independently of inference. Do not mix legacy SARI variants or earlier scalar-contrast families with the current all-pairs results.
+The minimal library versions are pinned separately. In a Python 3.11 environment:
+
+```powershell
+python -m pip install -r experiments/focused_ablation_clustered_20261201/requirements-statistics.txt
+python -B experiments/focused_ablation_clustered_20261201/verify_materials.py
+```
+
+The verification command checks existing files, hashes, row counts, source
+counts and recorded decisions only; it does not run inference, metrics, tests
+or bootstrap. To run the statistical tests or reproduce the analysis later:
+
+```powershell
+python -B -m unittest discover -s experiments/focused_ablation_clustered_20261201 -p test_analysis.py -v
+python -B experiments/focused_ablation_clustered_20261201/analyze.py --output experiments/focused_ablation_clustered_20261201/reproduction
+```
+
+The analysis requires a new output directory and uses only saved SARI scores,
+rounded to two decimals as in the main zero-shot analysis. It imports the
+released `experiments/reviewer2_concern2/statistics_core.py`; no GPU or LLM is
+needed. See the [publication notes](experiments/focused_ablation_clustered_20261201/PUBLICATION_NOTES.md)
+for historical-certificate scope and the unchanged significance decisions.
+
+## Reports
+
+Open `experiments/html_reports_20261113/reports/index.html` locally. To rebuild the
+complete output reports from the current saved predictions and item scores:
+
+```powershell
+python -B experiments/html_reports_20261113/build_reports.py
+```
+
+The builder uses the 18 current metric-based runs, retains the other 144 main-study
+runs, and keeps the separate ablation and repetition-penalty reports distinct.
+It never runs inference or recomputes metrics. The selected qualitative package is
+`experiments/error_analysis_revision_20261125/`; rebuilding automatic full-output
+reports does not introduce new qualitative judgments.
+
+## Recorded generation and evaluation
+
+The current metric-based model-run manifests are under
+`experiments/metric_chunk_probe/runs_context/{model}/run_manifest.json`.
+They record the runtime, model digests, prompt hashes and decoding settings.
+Both models use an 8,192-token context, a 512-token generation limit, temperature 0,
+top-k 1, top-p 1.0, generation seed 42, repetition penalty 1.1 and repeat-last-n 64.
+Llama uses Q4_K_M quantization and Mixtral uses Q4_0. Selection seeds are separate
+from the generation seed. The separate repetition diagnostic changes penalty to 1.0.
+
+Generation and six-metric evaluation programs are provided in
+`experiments/metric_chunk_probe/`. These original programs retain recorded paths,
+strict input hashes and model/cache requirements. Inspect their arguments and use
+separate output directories when running new experiments. Training splits and
+pretrained models are external resources; data attribution is in `data/README.md`.
+The frozen extracted selector functions are included in the three dataset folders;
+the final selected demonstrations and context-search certificate are included too.
+
+Five metrics have saved item scores. Corpus BLEU is computed over the complete
+run; TSAR uses both reference simplifications. Do not substitute a different SARI
+implementation, checkpoint or reference protocol when reproducing the evaluation.
+
+The portable numeric replay was checked with the released files. A fresh run of
+all model inference and neural evaluations in a clean environment is a separate
+procedure and is not claimed by that replay.

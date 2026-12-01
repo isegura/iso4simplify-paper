@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "active_configurations": 162,
+  "active_outputs": 20142,
+  "new_metric_configurations": 18,
+  "other_configurations_preserved": 144,
+  "corpus_BLEU_recomputed": true,
+  "numeric_replay": {
+    "status": "reproduced_and_matched",
+    "configurations": 162,
+    "output_rows": 20142,
+    "source_groups": 335,
+    "bootstrap_resamples": 10000,
+    "checks": {
+      "six_metric_numeric_values": 756,
+      "descriptor_numeric_values": 378,
+      "input_length_values": 450,
+      "screening_numeric_values": 1386,
+      "scalar_values": 552,
+      "wald_values": 45,
+      "truncation_values": 6
+    },
+    "corpus_BLEU_recomputed": true,
+    "other_item_metrics_loaded_from_saved_scores": true,
+    "no_inference": true,
+    "no_neural_metric_evaluation": true,
+    "published_files_unchanged": true
+  },
+  "complete_report_pages": 339,
+  "complete_report_local_links": 677,
+  "qualitative_package_preserved": true,
+  "ablation_and_repetition_diagnostic_preserved": true,
+  "private_originals_preserved": true,
+  "no_model_inference": true,
+  "no_new_neural_metric_evaluation": true,
+  "no_release_tag_created": true
+}
