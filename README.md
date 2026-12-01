@@ -40,7 +40,7 @@ Create a Python environment and install `requirements_windows.txt`; install Olla
 
 ## Licensing and citation
 
-Original project code is distributed under the [MIT license](LICENSE). Dataset and third-party-text terms are separate: see [data attribution and licenses](data/README.md), including for texts reproduced in predictions and HTML reports. Citation metadata for the software and manuscript is in CITATION.cff. The expanded study is available on the main branch; the older v1.0.3 tag identifies the earlier artifact set.
+Original project code is distributed under the [MIT license](LICENSE). Dataset and third-party-text terms are separate: see [data attribution and licenses](data/README.md), including for texts reproduced in predictions and HTML reports. Citation metadata for the software and manuscript is in CITATION.cff. The expanded study and corrected ablation analysis are archived in [version v1.1.0](https://github.com/isegura/iso4simplify-paper/tree/v1.1.0), released on 2026-12-01. Use [CITATION.bib](CITATION.bib) for the versioned repository reference. The older v1.0.3 tag identifies the earlier artifact set and remains unchanged. See [v1.1.0 release notes](RELEASE_NOTES_v1.1.0.md).
 
 ## Manuscript citation
 

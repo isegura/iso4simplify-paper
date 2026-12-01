@@ -1,7 +1,9 @@
 cff-version: 1.2.0
-message: "If you use these materials, cite the associated manuscript and identify the repository commit used."
+message: "If you use these materials, cite the associated manuscript and the versioned software reference provided in CITATION.bib."
 title: "ISO4Simplify: Code, Prompts, Results, and Error-Analysis Materials"
 type: software
+version: "1.1.0"
+date-released: 2026-12-01
 authors:
   - family-names: "Segura-Bedmar"
     given-names: "Isabel"

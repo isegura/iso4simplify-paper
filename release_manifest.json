@@ -6,10 +6,11 @@
   },
   "CITATION.cff": {
     "source": "publication/iso4simplify-paper/CITATION.cff",
-    "sha256": "dc15ef8103a959ba1d4f1dc2f537552d7fa8300f24c8b0121e1ffc4b1972ed63",
-    "bytes": 976,
+    "sha256": "50f598d5e009d69dbcdd10b9c65c4a9b9d550dd87a63375088e7d271e6ab0760",
+    "bytes": 1043,
     "original_source_sha256": "40ddacdb815b7ee893932cfe8c1e057bbe5d7190c64bc343c360d830687ba53b",
-    "updated_for_current_release": true
+    "updated_for_current_release": true,
+    "note": "Version v1.1.0 citation and release documentation; scientific results unchanged."
   },
   ".gitignore": {
     "source": "publication/iso4simplify-paper/.gitignore",
@@ -27066,9 +27067,9 @@
   },
   "README.md": {
     "source": "publication/iso4simplify-paper/README.md",
-    "sha256": "3e06bf7bae084615dd2568bd437585c121249721d0f2211ab4d914fdcefdc68a",
-    "bytes": 5067,
-    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+    "sha256": "a9d76c20118942c4fac56c3486072f15a4949f6268924ef393dcffff0bec0e1b",
+    "bytes": 5331,
+    "note": "Version v1.1.0 citation and release documentation; scientific results unchanged."
   },
   "qualitative_revision_verification.json": {
     "source": "publication/iso4simplify-paper/qualitative_revision_verification.json",
@@ -27078,9 +27079,9 @@
   },
   "RELEASE_STATUS.md": {
     "source": "publication/iso4simplify-paper/RELEASE_STATUS.md",
-    "sha256": "8f81986d26d0f4651cb6eec948b1c37921d95793e44f88e4827587119947b2dc",
-    "bytes": 1736,
-    "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+    "sha256": "d070bcf9b4fa7829e085f40733751a8d5145180e673b74a50a3bebbb1a61b127",
+    "bytes": 1947,
+    "note": "Version v1.1.0 citation and release documentation; scientific results unchanged."
   },
   "REPRODUCIBILITY.md": {
     "source": "publication/iso4simplify-paper/REPRODUCIBILITY.md",
@@ -28617,5 +28618,17 @@
     "sha256": "797fc072ab02167ee0b59825b36ec80e42536ce2fdce238d7d9f471006a1e7e1",
     "bytes": 3542,
     "note": "Corrected source-clustered ablation materials; saved results copied without reanalysis."
+  },
+  "CITATION.bib": {
+    "source": "publication/iso4simplify-paper/CITATION.bib",
+    "sha256": "c724c52e3456d72fdee7b98a1b308b48bc20bcf367e562c10cc18dcffcf70516",
+    "bytes": 417,
+    "note": "Version v1.1.0 citation and release documentation; scientific results unchanged."
+  },
+  "RELEASE_NOTES_v1.1.0.md": {
+    "source": "publication/iso4simplify-paper/RELEASE_NOTES_v1.1.0.md",
+    "sha256": "00da86607d3a127b934ce7cbc50bb0acce61e6fd4af74e226755e19b755a10b0",
+    "bytes": 1580,
+    "note": "Version v1.1.0 citation and release documentation; scientific results unchanged."
   }
 }
